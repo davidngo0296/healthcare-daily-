@@ -1,0 +1,1199 @@
+# US Healthcare & Cash-Pay Pharmacy: Daily Top 10 X Posts
+
+The daily top 10 X posts on US cash-pay pharmacy, telehealth, Rx pricing and PBMs, employer benefits, GLP-1s, regulation, and AI distribution.
+
+Newest day first. Each fenced block is the original post text, verbatim. The newline that closes a fence is fence syntax, not part of the post.
+
+- Site: https://davidngo0296.github.io/healthcare-daily-/
+- JSON: https://davidngo0296.github.io/healthcare-daily-/data.json
+- Markdown: https://davidngo0296.github.io/healthcare-daily-/feed.md
+
+## Days
+
+- [2026-12-21](#2026-12-21)
+- [2026-12-20](#2026-12-20)
+- [2026-12-19](#2026-12-19)
+- [2026-12-18](#2026-12-18)
+
+## 2026-12-21
+
+- HTML: https://davidngo0296.github.io/healthcare-daily-/days/2026-12-21.html
+- Markdown: https://davidngo0296.github.io/healthcare-daily-/days/2026-12-21.md
+- Posts: 10
+
+### Rank 1 · @ElectionWiz
+
+- Author: @ElectionWiz
+- Link: https://x.com/ElectionWiz/status/2134638434513830352
+- Date (ICT): 2026-12-20 20:13 ICT
+- Likes: 351
+- Reposts: 48
+- Bookmarks: 16
+- Topics: Rx pricing & PBMs, regulation & policy
+
+#### Full post text
+
+```text
+BREAKING OVERNIGHT: The Senate passed a bipartisan healthcare package sending historic price transparency legislation to President Trump's desk.
+
+It codifies hospital and insurer price disclosure rules, bans Medicaid PBM spread pricing, and stops a Medicare cut for doctors.
+```
+
+### Rank 2 · @mcuban
+
+- Author: @mcuban
+- Link: https://x.com/mcuban/status/2134726444781613105
+- Date (ICT): 2026-12-21 02:03 ICT
+- Likes: 177
+- Reposts: 40
+- Bookmarks: 15
+- Topics: cash-pay pharmacy, employer benefits, Rx pricing & PBMs
+
+#### Full post text
+
+```text
+What’s even crazier is that hospitals , doctors and other providers have to collect those deductibles and OOP. 
+
+For the vast number of patients who can’t pay, the providers have to finance in one form or another (even when they supposedly not allowed to), in hopes of getting access to the insurance or employer money. 
+
+That turns them into sub prime lenders 
+
+If someone can’t afford their deductible , how can they reasonably pay for a loan or credit to cover it ?
+
+So hear me out.  
+
+When we talk about medical debt, it NEVER includes premiums.  You pays those every month till the day you die.  Literally. 
+
+The insurance conglomerates are smart enough to push all of the Out of Pocket risk on hospitals, doctors, clinics, etc.  
+
+All of that debt not only forces people into bankruptcy, but the write offs by providers, all the associated costs.  lead to them having to raise or retain higher prices 
+
+This is one key reason why cash pay and direct contracting is so much cheaper.  
+
+https://t.co/IjW3BsuHXt for examples
+```
+
+### Rank 3 · @Kaiz_294
+
+- Author: @Kaiz_294
+- Link: https://x.com/Kaiz_294/status/2134567728664969250
+- Date (ICT): 2026-12-20 15:32 ICT
+- Likes: 29
+- Reposts: 10
+- Bookmarks: 6
+- Topics: employer benefits, cash-pay pharmacy, Rx pricing & PBMs
+
+#### Full post text
+
+```text
+Mark Cuban found his benefits consultant cost $30 per employee a month and sent him to PBMs with big commissions
+
+“When I finally, when we started Cost Plus, I finally said, okay, it's time for me to understand how I'm paying for my healthcare for my employees and their families.”
+
+“And the first thing I looked at was a lot of these companies use employee benefits consultants.”
+
+“And it turns out I was getting, I was paying $30 per employee per month, which was millions of dollars a year.”
+
+“And they were just sending us to the companies that paid them the biggest commissions.”
+
+“And it turns out we spent $169,000 with that PBM, one of the big three PBMs, and it would have cost us buying from Cost Plus Drugs $19,000.”
+
+w/ @mcuban
+```
+
+### Rank 4 · @giyu_codes
+
+- Author: @giyu_codes
+- Link: https://x.com/giyu_codes/status/2134463287249261053
+- Date (ICT): 2026-12-20 08:37 ICT
+- Likes: 9
+- Reposts: 0
+- Bookmarks: 4
+- Topics: employer benefits, Rx pricing & PBMs
+
+#### Full post text
+
+```text
+Just pulled all 66,189 large U.S. employer health plans from the 2024 DOL Form 5500 filings to see if I can help with what you're talking about:
+
+- 90.4% of large-employer workers (77.2M active employees across 48,694 plans) are in self-insured ERISA plans shielded from state insurance regulators
+
+- Benefits brokers & consultants collected $7.58B in disclosed Schedule A commissions and fees (Mercer $864M, Lockton $481M, Gallagher $459M, WTW $347M, Aon $233M)
+
+- Self-insured trusts paid $13.17B in Schedule C TPA/PBM fees to carriers taking zero claim risk (UnitedHealth/Optum $2.17B, BCBS $1.85B, Cigna/ESI $834M, CVS/Aetna $746M, Elevance $679M)
+
+- On 15,970 contracts across 10,939 plans, carriers literally failed to provide the legally required Schedule A fee data to the employer
+
+And even in CA where state oversight does exist, 68.7% of all 5,435 DMHC fines are for grievance, appeal, claims, or prior auth failures while 5-year fines equal just 0.073% of premiums.
+
+Anyone can look up their employer's plan, broker commissions, and TPA here: 
+
+https://t.co/0mSNmwefZa
+```
+
+### Rank 5 · @investseekers
+
+- Author: @investseekers
+- Link: https://x.com/investseekers/status/2134320920797868305
+- Date (ICT): 2026-12-19 23:12 ICT
+- Likes: 17
+- Reposts: 0
+- Bookmarks: 0
+- Topics: GLP-1 & DTC, competitors, telehealth
+
+#### Full post text
+
+```text
+$HIMS  adds $NVO 's Glemway to its weight-loss offering
+
+Novo Nordisk's newly approved obesity treatment Glemway is now available to order through the Hims & Hers telehealth platform, with shipments beginning in early January.
+
+For self-paying patients, Glemway will cost $149 for the first month, followed by $299 per month for subsequent refills.
+
+Patients will also need to pay a separate monthly fee for ongoing care and support through the platform.
+```
+
+### Rank 6 · @drdarshanpatel
+
+- Author: @drdarshanpatel
+- Link: https://x.com/drdarshanpatel/status/2134653999785623587
+- Date (ICT): 2026-12-20 21:15 ICT
+- Likes: 2
+- Reposts: 0
+- Bookmarks: 1
+- Topics: GLP-1 & DTC, cash-pay pharmacy, Rx pricing & PBMs
+
+#### Full post text
+
+```text
+In a normal free market, the second-best product has to sell for a lower price. In US healthcare, that almost never happens because insurance and pharmacy benefit rebates hide the real price.
+
+Cash-pay obesity drugs are finally breaking that pattern.
+
+Novo's new obesity shot, Glemway (CagriSema), was approved on December 17. It beat Wegovy on weight loss in REDEFINE 1: on its week 68 primary endpoint, average weight loss counting everyone randomized was 20.4% with Glemway vs 14.9% with semaglutide 2.4 mg.
+
+Yet for patients paying cash, Novo priced Glemway below its own Wegovy: $149 for one starter fill, then $299 per fill at every dose, compared with $349 a month for the Wegovy pen and $449 for Zepbound's higher doses (when refilled within 45 days). Novo has not published a list price for Glemway.
+
+Why price a stronger drug below Wegovy? Because Glemway is not really competing against Wegovy. It is competing against Zepbound, and it lost.
+
+In REDEFINE 4, an 84-week open-label head-to-head whose primary endpoint was non-inferiority on weight loss against tirzepatide 15 mg, CagriSema missed: 20.2% vs 23.6% counting everyone randomized. It also brought more nausea than semaglutide alone in REDEFINE 1 (55% vs 44%).
+
+In an insurance-rebate market, a runner-up drug still launches above $1,300 and negotiates discounts behind closed doors. In a transparent cash market, patients and doctors look straight at the data and the price tag. When your product delivers less weight loss than the market leader and more nausea than your own baseline drug, you cannot charge $449.
+
+Price is the one lever Novo still controls. BMO analyst Evan Seigerman called $299 a "pragmatic strategy to drive sales volumes in an increasingly competitive market."
+
+That is what a real free market in healthcare looks like. When patients pay out of pocket, the runner-up clinical product has to clear at a lower price, and the $299 tag is doing the work that the head-to-head trial could not.
+```
+
+### Rank 7 · @Aktieland
+
+- Author: @Aktieland
+- Link: https://x.com/Aktieland/status/2134283862058357112
+- Date (ICT): 2026-12-19 20:45 ICT
+- Likes: 10
+- Reposts: 1
+- Bookmarks: 0
+- Topics: competitors, telehealth, GLP-1 & DTC
+
+#### Full post text
+
+```text
+🚀 HIMS & RO ARE READY FOR GLEMWAY – BUT WHERE IS NOVOCARE?
+
+Both Hims & Hers and Ro already have dedicated Glemway® pages online.
+
+Meanwhile, NovoCare's own website doesn't even list Glemway – and there's not even a waiting list for patients who want to sign up.
+
+Third-party telehealth platforms appear to be moving faster than Novo's own direct-to-patient channel.
+
+Come on, Novo. The commercial launch starts with making the product visible and accessible!
+
+$NVO $HIMS #Ro
+```
+
+### Rank 8 · @chicagobars
+
+- Author: @chicagobars
+- Link: https://x.com/chicagobars/status/2134437376915378299
+- Date (ICT): 2026-12-20 06:55 ICT
+- Likes: 28
+- Reposts: 4
+- Bookmarks: 0
+- Topics: cash-pay pharmacy, competitors
+
+#### Full post text
+
+```text
+Anybody seen the Amazon pharmacy kiosks elsewhere in Chicago? https://t.co/GFKbKsDxK3
+```
+
+### Rank 9 · @investing_note
+
+- Author: @investing_note
+- Link: https://x.com/investing_note/status/2134345386919903389
+- Date (ICT): 2026-12-20 00:49 ICT
+- Likes: 4
+- Reposts: 0
+- Bookmarks: 0
+- Topics: GLP-1 & DTC, competitors, regulation & policy
+
+#### Full post text
+
+```text
+Luma launches compounded tirzepatide at $99/month vs. Zepbound's $299–449/month self-pay pricing.
+
+While FDA restrictions limit the immediate threat, growing competition from compounding pharmacies could pressure $LLY and $NOVO pricing power and profit margins over time.
+```
+
+### Rank 10 · @RoupenMD
+
+- Author: @RoupenMD
+- Link: https://x.com/RoupenMD/status/2134724435555082399
+- Date (ICT): 2026-12-21 01:55 ICT
+- Likes: 2
+- Reposts: 0
+- Bookmarks: 0
+- Topics: AI & distribution, regulation & policy
+
+#### Full post text
+
+```text
+Medicare released the first results from its AI prior authorization pilot this week.
+
+Vendors use AI to review the requests, and a clinician makes the final call on any denial. In the first six months they reviewed about 185,000 requests. 84% were approved.
+
+Then independent clinicians audited the decisions. They agreed with 99% of the denials. But about half of the approvals did not meet Medicare's coverage rules.
+
+So the system is strict when it says no, and loose when it says yes.
+
+As an oncologist, I worry more about the wrong denials. For a cancer patient, a wrong denial means a delayed scan or drug, a peer to peer call, and a worried patient. A wrong approval costs the payer money. These are not the same mistake.
+
+CMS says it can't tell yet if patients were harmed, because the appeals data isn't out.
+
+That's what I want to see next. How many denials were overturned on appeal, and how long did those patients wait?
+
+I'm curious what you think about AI making these calls.
+```
+
+## 2026-12-20
+
+- HTML: https://davidngo0296.github.io/healthcare-daily-/days/2026-12-20.html
+- Markdown: https://davidngo0296.github.io/healthcare-daily-/days/2026-12-20.md
+- Posts: 10
+
+### Rank 1 · @5StarLabs
+
+- Author: @5StarLabs
+- Link: https://x.com/5StarLabs/status/2134090652686356572
+- Date (ICT): 2026-12-19 07:57 ICT
+- Likes: 319
+- Reposts: 13
+- Bookmarks: 542
+- Topics: cash-pay pharmacy, competitors, Rx pricing & PBMs
+
+#### Full post text
+
+```text
+AMAZON PHARMACY GUIDE | 90 Tablets of Tadalafil 5mg for $23.90 | Solco Locked In
+
+Some of you may have already seen this method shared here on X. I just completed the process myself and wanted to provide a simple breakdown for anyone looking to do the same. I paid out of pocket using my Amazon Prime membership. No insurance was used.
+
+STEP 1: Set Up Amazon Pharmacy
+Sign in at https://t.co/qebka1JOmr, complete your health profile and skip adding insurance if paying out of pocket.
+
+STEP 2: Contact Your Doctor
+If you don't already have a prescription, ask your doctor whether tadalafil 5mg, 90 tablets per 90 days, is appropriate for you. Request Solco Healthcare as your preferred manufacturer and have the prescription sent electronically to Amazon Pharmacy. If you already have a prescription, you can request a transfer through Amazon Pharmacy.
+
+STEP 3: Wait for Notification
+Amazon will notify you when your prescription is ready to order.
+
+STEP 4: Lock In Your Manufacturer
+Open the Amazon Pharmacy Assistant and request to speak directly with a pharmacist.
+Here's exactly what to say:
+
+“Could you please verify whether my doctor specified Solco Healthcare on my tadalafil 5mg prescription? If not, please apply a Solco manufacturer lock for this prescription and all associated refills.”
+
+Preferred NDCs:
+• 43547004903
+• 43547003103
+
+Amazon pharmacists confirmed they can apply the lock without an updated prescription. It covers all associated refills until a new prescription is issued.
+
+STEP 5: Place Your Order
+Review your Prime cash price and complete checkout. Enable automatic refills if you don't want to remember to reorder.
+
+MY RESULTS
+
+✓ 90 tablets of tadalafil 5mg
+✓ Solco Healthcare locked in
+✓ NDC 43547004903
+✓ $23.90 total without insurance
+✓ Approximately $0.27 per tablet
+✓ Free delivery and automatic refills available
+
+Note: The white tablets in my order summary are a generic product image. The Solco tablets are yellow, almond shaped and imprinted with 049, as shown in the accompanying reference photo.
+
+Hopefully, this saves someone else some time and money. Hard to beat this price.
+```
+
+### Rank 2 · @mcuban
+
+- Author: @mcuban
+- Link: https://x.com/mcuban/status/2134389988347240472
+- Date (ICT): 2026-12-20 03:46 ICT
+- Likes: 426
+- Reposts: 52
+- Bookmarks: 37
+- Topics: employer benefits, Rx pricing & PBMs, regulation & policy
+
+#### Full post text
+
+```text
+Most healthcare  insurance companies take minimal insurance risk.   More than 150m people get insurance through a self insured employer.  
+
+Those companies hire consultants that are supposed to guide them.  Despite that expert advice, it appears a lot of employees and their families get denied for critically important care. Sometimes it’s for paperwork.  And the sick get sicker. 
+
+Is it time for all denial criteria to be set federally ? 
+
+To set rules of leniency for paperwork errors ? 
+
+And I’m curious , what’s the worst outcomes that you’ve seen as a result of paper work errors ?
+
+Curious what everyone thinks
+```
+
+### Rank 3 · @ManOnThePen
+
+- Author: @ManOnThePen
+- Link: https://x.com/ManOnThePen/status/2133923952359780359
+- Date (ICT): 2026-12-18 20:54 ICT
+- Likes: 126
+- Reposts: 10
+- Bookmarks: 26
+- Topics: GLP-1 & DTC, Rx pricing & PBMs, competitors
+
+#### Full post text
+
+```text
+$NVO just absolutely blew up GLP-1 cash-pay math.
+
+At $299/mo and 20.4% avg trial weight loss, Glemway comes out to $14.66 per 1% of body weight lost.
+
+Next closest: Wegovy HD ($21.34) and Zepbound 15 mg ($21.48).
+
+At $299, $LLY has to do something here on price. https://t.co/HsXkrUv2r3
+```
+
+### Rank 4 · @MikeLongTerm
+
+- Author: @MikeLongTerm
+- Link: https://x.com/MikeLongTerm/status/2134054137817890907
+- Date (ICT): 2026-12-19 05:32 ICT
+- Likes: 21
+- Reposts: 1
+- Bookmarks: 0
+- Topics: GLP-1 & DTC, telehealth, competitors
+
+#### Full post text
+
+```text
+BREAKING $HIMS Adds $NVO Novo's Glemway® to Weight Loss Offering Following FDA Approval 🆕🚀
+
+Hims & Hers today announced that Glemway® (semaglutide and cagrilintide), Novo’s newly FDA-approved weight loss medication, is available on the Hims & Hers platform for eligible customers, with shipments expected to begin in early January.
+The launch is part of the strategic collaboration between the companies and demonstrates how industry leaders are prioritizing near-immediate, direct consumer pathways when new treatments are brought to market.
+
+“The way breakthrough medication reaches people is changing for the better, and we’re proud to work with Novo as they lead the industry in prioritizing access for people everywhere,” said Andrew Dudum, co-founder and CEO. “Today is an example of what we’ll continue to do for our customers: provide the simplest path to an innovative treatment that can help them feel great as it enters the marketplace.”
+
+Across weight loss, Hims & Hers brings together scale, deep customer relationships, and an end-to-end platform that connects intake, treatment, and ongoing care in one experience. Its AI-native tools help providers tailor treatment to each patient and spot other needs that may need attention. With this comprehensive approach, customers receive more personal care, providers get a more complete picture of how their patients are doing, and drugmakers have confidence that new treatments are reaching the people looking for them and that those customers stay engaged in their care.
+
+“Our priority is getting new medicine to people where they are seeking care,” said Tom Scales, Senior Vice President, Market Access and Public Affairs at Novo. “Through Hims & Hers, eligible customers have another convenient way to access Glemway®, helping us bring innovation to more people, faster.”
+
+“More treatment options mean that more people can find the right care option for their lifestyle and goals, and Glemway® represents an important new option,” said Craig Primack, MD, FACP, FAAP, MFOMA, SVP, Head of Weight Loss at Hims & Hers. “With Glemway® alongside other FDA-approved options on Hims & Hers, providers on our platform can treat every patient as an individual, with tailored, personal care, from the first visit to every follow-up that comes after.”
+
+Glemway® joins the full range of FDA-approved weight loss medications available through Hims & Hers, giving customers another option to support their weight loss journey. Self-pay pricing for Glemway® starts at $149 per month1. Every weight loss journey on Hims & Hers is supported by the Care+ Weight Loss experience, which includes care by a licensed provider, access to messaging with doctors and nurses 24/7, ongoing clinical check-ins and comprehensive support with Care Team and AI working together towards a customer’s goals. Care+ Weight Loss members also get access to peer support in the Hims & Hers weight loss communities, as well as exclusive discounts and savings from services like HelloFresh, MyFitnessPal, Ladder Fitness, Prenuvo and more.
+```
+
+### Rank 5 · @MikeLongTerm
+
+- Author: @MikeLongTerm
+- Link: https://x.com/MikeLongTerm/status/2133930111023886337
+- Date (ICT): 2026-12-18 21:19 ICT
+- Likes: 34
+- Reposts: 4
+- Bookmarks: 3
+- Topics: competitors, telehealth
+
+#### Full post text
+
+```text
+BREAKING $HIMS Expands Erectile Dysfunction Care With New Daily Tropical Gummy and On-Demand Oral Spray 👀
+
+SAN FRANCISCO--(BUSINESS WIRE)--Hims & Hers Health, Inc. (NYSE: HIMS) today announced two new erectile dysfunction (ED) treatment formats for eligible men: a daily Tropical Tadalafil Gummy and an on-demand Oral Sildenafil Spray, developed by Aspargo Labs and available exclusively through Hims in the U.S. By reimagining how familiar ED treatments are taken, Hims is offering eligible men access to more choices for managing their sexual health, with options designed to fit more naturally into their lives.
+
+ED affects an estimated 30 million men in the U.S.,¹ yet traditional ED treatment options can feel more clinical than confidence-building. Remembering a prescription bottle, timing a dose and planning ahead can pull men out of the moment. By pairing new formats with provider-guided care, Hims aims to reach men who may have hesitated to seek treatment, while giving existing customers flexible ways to stay on top of their health.
+
+Starting today, eligible customers can choose between two new options.
+
+Tropical Tadalafil Gummy. A once-daily, bright yellow gummy with notes of banana, passion fruit and mango. Each gummy contains 8.5 mg of tadalafil, an ingredient shown to help men get hard and last longer,2 and is simply chewed and swallowed, with no water needed. Because it’s taken every day, there’s no dose to plan around, and 73% of men on a daily treatment through Hims report having more spontaneous sex, compared with 52% of those who take treatment before sex.3
+Oral Sildenafil Spray. An on-demand, mint-flavored spray in a pocket-sized pump. Used much like a breath freshener, it’s applied directly into the mouth and swallowed, with no pill or water needed. Each pump delivers 25 mg of sildenafil, and a licensed provider determines the right dose.
+“Innovation at Hims & Hers means rethinking the entire experience of care, not just what’s in the bottle,” said Andrew Dudum, co-founder and CEO of Hims & Hers. “Many men put off treatment because it doesn’t fit the way they live. By bringing new formats to our platform, we’re reaching more men where they are, with approachable options that make care simple.”
+
+Available exclusively through Hims in the U.S., the Oral Sildenafil Spray marks a new partnership with Aspargo Labs, a commercial-stage pharmaceutical technology company pioneering oral spray delivery formulations. The collaboration brings together Aspargo’s proprietary oral suspension technology and expertise in liquid medication formulation and absorption research with Hims’ clinical care platform. For the spray, Aspargo paired a mint-flavored liquid sildenafil formula with a pocket-sized pump that delivers a measured spray with every press. Aspargo’s sildenafil spray is already available by prescription in several European countries under the brand name HEZKUE®, bringing an established treatment format to men in the U.S. through Hims. In a March 2026 survey by a German health provider, 89% of those who answered said they would recommend the HEZKUE® spray to a friend.⁴
+
+“We believe even the most established medicines can be reimagined to deliver a better patient experience,” said Michael Demurjian, Chairman and CEO of Aspargo Labs. “At Aspargo, we look at everything from how a medicine is formulated and absorbed to what it’s actually like to take it. HEZKUE is a powerful example of that approach, offering the convenience, discretion and flexibility of a pocket-sized oral spray. Partnering with Hims, a leader in telehealth, gives us the reach to bring that innovation to men across the United States.”
+
+Hims & Hers has seen how the right format makes consistency feel effortless. Among Hers Hair Gummy customers who had previously tried other hair loss treatments, 82% say the gummy format made them more likely to take it consistently.⁵ Today’s launch brings that same approachable, habit-friendly design to ED care, with formats built to fit naturally into real life.
+
+“I often tell my patients that the most effective treatment is the one you’ll actually take,” said Pete Stahl, MD, SVP of Men’s Health at Hims. “How a medication looks, tastes and fits into someone’s day can shape whether they stick with it. A daily gummy and an on-demand spray give our partnered providers more ways to match treatment to each man’s routine, so getting ready feels less like a chore.”
+
+Both the Tropical Tadalafil Gummy and the Oral Sildenafil Spray require a prescription. Customers begin with an online medical intake, and a licensed provider reviews their health history to determine whether treatment is appropriate and which option fits best. From there, customers have ongoing access to their Care Team, and providers can adjust treatment over time.
+```
+
+### Rank 6 · @investseekers
+
+- Author: @investseekers
+- Link: https://x.com/investseekers/status/2133962871289561535
+- Date (ICT): 2026-12-18 23:29 ICT
+- Likes: 30
+- Reposts: 0
+- Bookmarks: 2
+- Topics: GLP-1 & DTC, Rx pricing & PBMs, competitors
+
+#### Full post text
+
+```text
+$NVO sets a new Wegovy Pill prescription record as competition intensifies
+
+According to IQVIA data cited by Citi and Jefferies, Wegovy Pill reached a new weekly prescription record of approximately 187.000, surpassing its previous record of 185.000.
+
+Meanwhile, $LLY 's Foundayo continues to hover below 70.000 weekly prescriptions.
+
+However, this could change following its recent FDA approval for type 2 diabetes. According to $JEF , Eli Lilly expects coverage for this indication from two of the three major US pharmacy benefit managers around year-end 2026 or early 2027.
+
+Glemway adds another dimension to the obesity market
+
+Novo Nordisk's newly approved Glemway will be priced considerably below Zepbound for self-paying patients.
+
+• Glemway: $149 introductory price for either of the two starting doses, followed by $299 for all doses.
+
+• Zepbound: $299 for the starting dose and $449 for the highest dose.
+
+Meanwhile, Eli Lilly continues to hold a substantial lead in the overall obesity market, with a market share of approximately 64,6%.
+
+The coming months will reveal whether Glemway's competitive pricing can help Novo Nordisk regain market share, while broader insurance coverage for Foundayo could accelerate its prescription growth.
+```
+
+### Rank 7 · @HatedMoats
+
+- Author: @HatedMoats
+- Link: https://x.com/HatedMoats/status/2133835551753072932
+- Date (ICT): 2026-12-18 15:03 ICT
+- Likes: 57
+- Reposts: 1
+- Bookmarks: 0
+- Topics: regulation & policy, GLP-1 & DTC, Rx pricing & PBMs
+
+#### Full post text
+
+```text
+🚨 NOVO NEWS: FDA approves CagriSema, branded as Glemway
+
+The News
+
+The FDA has approved Glemway (formerly CagriSema), the world's first approved obesity treatment combining a GLP-1 receptor agonist (semaglutide) with an amylin analogue (cagrilintide).
+
+$NVO expects a nationwide US launch in early January 2027, with introductory self-pay pricing of $149 for the first eligible prescription fill, followed by $299 per month across all doses.
+
+My Take
+
+Following the disappointing REDEFINE 4 results against tirzepatide earlier this year, which we all remember painfully, the market has arguably become overly pessimistic about CagriSema's commercial potential. Just because it's "worse" doesn't mean it's worthless, especially with competitive pricing.
+
+People tend to forget, over and over again, that in real life clinical uses, the drug doesn't need to outperform Zepbound in weight loss to become a commercial success. Competitive pricing, accessibility, individual treatment response and long-term treatment persistence will all play substantial roles in determining real life market share...
+
+Perhaps the most interesting aspect is the aggressive $299 pricing strategy, which could help Novo regain market share, albeit at the expense of pricing power and potential cannibalisation of Wegovy sales.
+
+Combined with oral Wegovy, Glemway significantly strengthens Novo's obesity portfolio heading into 2027, despite being perceived as a pipeline failure so far. The thing nobody's talking about is that it establishes Novo's first-mover advantage in the emerging amylin-based obesity treatment market, which is noteworthy.
+
+Regulatory risk has now been eliminated. 
+
+What do you think, how will Novo do with the commercial execution with this one?
+```
+
+### Rank 8 · @costplusdrugs
+
+- Author: @costplusdrugs
+- Link: https://x.com/costplusdrugs/status/2134001504944353780
+- Date (ICT): 2026-12-19 02:03 ICT
+- Likes: 31
+- Reposts: 4
+- Bookmarks: 0
+- Topics: cash-pay pharmacy, competitors, Rx pricing & PBMs
+
+#### Full post text
+
+```text
+🙌 Before we sign off for the weekend... ONE MORE PRICE DROP!
+
+We've lowered the price of Hyoscyamine Sulfate 0.125mg (generic for NuLev) by 37% at Cost Plus Drugs!
+https://t.co/BXehhDuy4d
+📢 Thousands of medications with transparent pricing, seven days a week!
+
+➡️ Find yours at https://t.co/kbxsGxd8Jt
+
+Valid prescription required.
+```
+
+### Rank 9 · @ForestParkPharm
+
+- Author: @ForestParkPharm
+- Link: https://x.com/ForestParkPharm/status/2134338028290113923
+- Date (ICT): 2026-12-20 00:20 ICT
+- Likes: 9
+- Reposts: 3
+- Bookmarks: 1
+- Topics: Rx pricing & PBMs, cash-pay pharmacy, employer benefits
+
+#### Full post text
+
+```text
+$2,271 a month for health insurance. For two people. And that's before a $7,600 deductible.
+
+This guy posted his 2027 quote for him and his wife. He says the premium is $2,271.22 a month.
+
+That's $27,254.64 a year. Add the deductible and he's past $34,800 before his coverage does much.
+
+One couple's numbers. So I went looking for where a premium dollar actually goes.
+
+AHIP, the insurance industry's own trade group, breaks it down. 23.6 cents of every premium dollar goes to prescription drugs. Doctor visits get 12 cents.
+
+If his plan looks like the average, roughly $6,400 of his premium every year is drug spending. That's close to three months of payments.
+
+And a big piece of drug spending runs through the middlemen.
+
+The FTC studied the three biggest PBMs. On 51 specialty generic drugs from 2017 to 2022, their own pharmacies brought in $7.3 billion more than the drugs cost to buy.
+
+One generic was marked up more than 7,700%. The same report found another $1.4 billion from spread pricing, which means billing the plan more than they pay the pharmacy.
+
+Somebody pays for a markup like that, and it isn't the PBM. It comes from plans, and plans get it from premiums like his.
+
+They make more when drugs cost more.
+
+I'm not telling anybody which plan to buy. That's your call.
+
+I'll just show you a price with nobody in the middle. 90 citalopram 20 mg tablets are $12.00. 30 are $10.67. That's what it costs here, start to finish.
+
+https://t.co/PWTHuNrAlM, check the price checker, transfer today to save. See ya.
+```
+
+### Rank 10 · @mattsilv
+
+- Author: @mattsilv
+- Link: https://x.com/mattsilv/status/2133757029181235700
+- Date (ICT): 2026-12-18 09:51 ICT
+- Likes: 1
+- Reposts: 0
+- Bookmarks: 0
+- Topics: AI & distribution, cash-pay pharmacy, competitors
+
+#### Full post text
+
+```text
+mark cubans @costplusdrugs company has a zero auth free MCP that lets you compare drug prices with their API. you can add it to your AI agent with one command https://t.co/VgUJQCSfNg
+```
+
+## 2026-12-19
+
+- HTML: https://davidngo0296.github.io/healthcare-daily-/days/2026-12-19.html
+- Markdown: https://davidngo0296.github.io/healthcare-daily-/days/2026-12-19.md
+- Posts: 10
+
+### Rank 1 · @ManOnThePen
+
+- Author: @ManOnThePen
+- Link: https://x.com/ManOnThePen/status/2133708423212781808
+- Date (ICT): 2026-12-18 06:38 ICT
+- Likes: 132
+- Reposts: 11
+- Bookmarks: 19
+- Topics: GLP-1 & DTC, Rx pricing & PBMs, competitors
+
+#### Full post text
+
+```text
+This is huge. @novonordisk is pricing the high doses of #glemway #cagrisema at $299 a month cash pay. That’s $150 less than the upper doses of #Zepbound for similar efficacy. Let the GLP-1 price wars begin!!! Follow for more updates just like this! #onthepen
+
+$NVO $LLY https://t.co/sVZ4K1XSh5
+```
+
+### Rank 2 · @Investinc_Intel
+
+- Author: @Investinc_Intel
+- Link: https://x.com/Investinc_Intel/status/2133676334110876131
+- Date (ICT): 2026-12-18 04:30 ICT
+- Likes: 46
+- Reposts: 4
+- Bookmarks: 0
+- Topics: GLP-1 & DTC, Rx pricing & PBMs, competitors
+
+#### Full post text
+
+```text
+🚨 $HIMS | $LLY EXTENDS DISCOUNTED FOUNDAYO PRICING THROUGH MARCH 2027
+
+Lilly’s updated self-pay terms list the following monthly prices through March 31, 2027:
+
+• 2.5mg: $149 (normally $199)
+• 5.5mg: $199 (normally $299)
+• 14.5mg & 17.2mg: $299 when refilled within 45 days.
+
+Hims has stated that eligible patients can access Lilly’s self-pay pricing without leaving its platform.
+
+Maintaining lower entry-level pricing will help reduce affordability barriers, improve customer conversion and support retention across Hims’ branded GLP-1 offering.
+```
+
+### Rank 3 · @HEALTHCOSTtruth
+
+- Author: @HEALTHCOSTtruth
+- Link: https://x.com/HEALTHCOSTtruth/status/2133940663615979536
+- Date (ICT): 2026-12-18 22:01 ICT
+- Likes: 22
+- Reposts: 5
+- Bookmarks: 4
+- Topics: Rx pricing & PBMs, employer benefits, regulation & policy
+
+#### Full post text
+
+```text
+The judge gave the carriers another shot!!  Imagine that! 
+
+CVS/Caremark, Express Scripts and UnitedHealth/Optum sued to stop Tennessee's law that keeps one company from owning the insurer, the PBM AND the pharmacy.
+
+The judge threw out their ERISA argument.
+
+Sounds good, right?
+
+Not so fast.
+
+He let them keep fighting on another claim: that the law unfairly targets out-of-state businesses. He said they "just barely" alleged enough for it to continue.
+
+Arkansas passed a similar law. A federal judge there already preliminarily blocked it on that same claim.
+
+Same playbook, different state.
+
+Self-funded employers, listen up! Don't count on a state law or a court to fix this for your plan. At renewal, find out if your drug benefit is tied to the carrier's own PBM and pharmacies.
+
+Spoiler alert: if one company owns all three, you already know whose pharmacy they want your people using and, more often than not, it's not in the best interest of the plan.
+```
+
+### Rank 4 · @MichaelAlbertMD
+
+- Author: @MichaelAlbertMD
+- Link: https://x.com/MichaelAlbertMD/status/2133708399049052410
+- Date (ICT): 2026-12-18 06:38 ICT
+- Likes: 36
+- Reposts: 2
+- Bookmarks: 7
+- Topics: GLP-1 & DTC, regulation & policy
+
+#### Full post text
+
+```text
+The FDA has approved Glemway (CagriSema).
+🔹$149 for one starter fill, then $299/month for all doses (self-pay)
+🔹Once-weekly, dual-chamber prefilled autoinjector
+🔹Anticipated Medicare GLP-1 Bridge inclusion ($50 copay), pending CMS confirmation.
+
+U.S. launch in January 2027.
+https://t.co/zMEykycsXC
+```
+
+### Rank 5 · @stockplaymaker1
+
+- Author: @stockplaymaker1
+- Link: https://x.com/stockplaymaker1/status/2134037098273353858
+- Date (ICT): 2026-12-19 04:24 ICT
+- Likes: 12
+- Reposts: 1
+- Bookmarks: 1
+- Topics: competitors, telehealth, GLP-1 & DTC
+
+#### Full post text
+
+```text
+$LFMD SPIKE ON THIS NEWS
+
+ LifeMD Expands Collaboration with Novo to Offer Newly Approved Glemway® 
+
+NEW YORK, Dec. 18, 2026 (GLOBE NEWSWIRE) -- LifeMD, Inc. (NASDAQ: LFMD), a leading provider of virtual primary care and pharmacy services, today announced that eligible patients can now get Novo’s newly approved Glemway® (semaglutide and cagrilintide) through its telehealth platform. The recently approved Glemway® is the first and only FDA-approved weight-loss medicine that combines semaglutide, which works like the appetite hormone GLP-1, with cagrilintide, which works like amylin, a second hormone that helps regulate appetite and fullness.
+```
+
+### Rank 6 · @SmartScience
+
+- Author: @SmartScience
+- Link: https://x.com/SmartScience/status/2133995579655282989
+- Date (ICT): 2026-12-19 01:39 ICT
+- Likes: 14
+- Reposts: 5
+- Bookmarks: 3
+- Topics: regulation & policy, GLP-1 & DTC
+
+#### Full post text
+
+```text
+Several people died after using knockoff GLP-1s sold online.
+
+The FDA's latest update on unapproved GLP-1 drugs, posted Dec. 2, says that as of Oct. 31 the agency had received more than 1,150 reports of side effects tied to compounded semaglutide, the active ingredient in Ozempic and Wegovy, and more than 900 tied to compounded tirzepatide, the drug in Zepbound and Mounjaro.
+
+ It has also received reports of deaths among people who used retatrutide, an experimental weight-loss drug that isn't approved for any use but is sold online labeled "for research purposes." 
+
+On top of that, NewsNation reported this week that 16 people were hospitalized after dosing errors with compounded semaglutide, which the FDA has said often happen when people draw too much from a multi-dose vial.
+
+Demand for GLP-1 drugs has exploded, and high prices have pushed many people toward cheaper versions sold by telehealth companies, compounding pharmacies, and websites. 
+
+Compounded drugs aren't reviewed by the FDA for safety, quality, or dose, and the agency says it has found fake compounded products whose labels name pharmacies that don't exist, along with counterfeit Ozempic sold outside the legitimate supply chain. Reported problems include severe nausea and vomiting, fainting, dehydration, pancreatitis, and gallstones.
+
+ The agency's advice is clear: get a prescription, fill it at a state-licensed pharmacy, and avoid anything sold without one or labeled "for research purposes," which is the surest way to know what's really in the vial.
+
+source: U.S. Food and Drug Administration. (2026, December 2). FDA's concerns with unapproved GLP-1 drugs used for weight loss.
+```
+
+### Rank 7 · @Benefitsguynick
+
+- Author: @Benefitsguynick
+- Link: https://x.com/Benefitsguynick/status/2133709577665298646
+- Date (ICT): 2026-12-18 06:43 ICT
+- Likes: 10
+- Reposts: 2
+- Bookmarks: 12
+- Topics: employer benefits, Rx pricing & PBMs
+
+#### Full post text
+
+```text
+Benefits Vault | PR Health
+
+PR Health offers employers with 10 to 1,000 employees a turnkey self-insured health plan. They vet and coordinate the vendors for you, with several plan options, including  $0 care options for employees.
+
+The stack:
+
+-TPA: Yuzu Health
+-PBM: Ventegra
+-Care navigation: Alithias
+-Specialty pharmacy support: National Integrative Health
+-Network options: Cigna, First Health, and regional networks
+-Direct Primary Care: Bring your own or they can help find one.
+-Stop Loss: 6 A-rated Stop Loss Carrier options.
+
+What I like about PR Health is how they think about value. Cost matters, but so does where your employees go for care. Alithias looks at quality and price together, then helps employees find providers where they can get the most out of their benefits.
+
+What you’ll need for a proposal:
+
+10–50 employees: Individual medical forms are the usual starting point. 
+
+For groups of 25–50 that are already self-funded, PR Health can use existing claims experience.
+
+More than 50 enrolled employees: A member-level census, current invoice or renewal, and summary of benefits. If you’re already self-insured, PR Health will need two years of claims data.
+```
+
+### Rank 8 · @mcuban
+
+- Author: @mcuban
+- Link: https://x.com/mcuban/status/2133993135675982243
+- Date (ICT): 2026-12-19 01:29 ICT
+- Likes: 210
+- Reposts: 14
+- Bookmarks: 19
+- Topics: cash-pay pharmacy, competitors, Rx pricing & PBMs
+
+#### Full post text
+
+```text
+We don't. They won't sell though us.  I would check the patient assistance program from the manufacturer 
+
+I would also set an appt with a local FQHC, that has a pharmacy.  Ask the doctor if he becomes a regular patient , would they sell it to you at their 340b price , plus a small markup
+```
+
+### Rank 9 · @Investinc_Intel
+
+- Author: @Investinc_Intel
+- Link: https://x.com/Investinc_Intel/status/2133662152317898994
+- Date (ICT): 2026-12-18 03:34 ICT
+- Likes: 123
+- Reposts: 9
+- Bookmarks: 3
+- Topics: competitors, telehealth
+
+#### Full post text
+
+```text
+$HIMS IS PREPARING TO BRING ITS PORTFOLIO TO JAPAN 🇯🇵
+
+Hims-owned Eucalyptus is hiring an Operations Lead in Japan specifically tasked with bringing the Hims & Hers portfolio to the Japanese market.
+
+The role will coordinate commercial, clinical, legal, data and partnership teams to facilitate the launch.
+
+Hims is leveraging Eucalyptus' existing international infrastructure to expand its own portfolio into new markets.
+```
+
+### Rank 10 · @SuiYuanQi
+
+- Author: @SuiYuanQi
+- Link: https://x.com/SuiYuanQi/status/2133862335047721169
+- Date (ICT): 2026-12-18 16:50 ICT
+- Likes: 0
+- Reposts: 0
+- Bookmarks: 0
+- Topics: AI & distribution, regulation & policy, telehealth
+
+#### Full post text
+
+```text
+"Utah renews AI prescription sandbox" is easy to hear as: AI can now prescribe on its own in Utah. It doesn't. The narrow job stays, and less physician review hasn't started.
+
+On December 16, 2026, Doctronic and Utah's Office of Artificial Intelligence Policy (OAIP) announced the renewal of their regulatory mitigation agreement for a second 12-month term. MobiHealthNews reports it was signed October 23; the term runs October 25, 2026, to October 25, 2027.
+
+The job is narrow. Per the agreement as described by Fierce Healthcare, the program allows 30-, 60-, or 90-day renewals of medications already prescribed by licensed providers. Doctronic limited the list to 191 commonly prescribed drugs for chronic conditions, such as hypertension, diabetes, asthma, and mental health management. OAIP says these pilots never let AI prescribe new medications, and new prescriptions or dose or frequency changes need a licensed physician. MobiHealthNews adds it can't prescribe controlled or addictive substances or change a treatment plan.
+
+So it's a refill of an existing prescription, not a first prescription.
+
+It's still phase 1: licensed physicians review and approve 100% of the AI's renewal decisions before any order goes to a pharmacy.
+
+Phase 2 is a plan, not the current setup. Each medication group needs 250 filled prescriptions before it becomes eligible, and moving on still needs OAIP approval. In phase 2, the AI would send refills straight to the pharmacy, and licensed physicians would review the next 1,000 prescriptions afterward. Doctronic president Matt Pavelle expects a start sometime in 2027.
+
+Then the 97%. In OAIP's first public results, released May 2026, Doctronic's AI-approved renewals achieved 97% overall physician concordance. In the other 3%, physicians requested additional information consistent with standard clinical practice; all were reviewed and classified as low risk.
+
+Now how 97% was counted. MobiHealthNews says the first reviewing physician agreed in 91% of cases where the AI recommended renewal, rising to 97% when agreement by either the first or a second reviewer counted. The state noted the sample was limited and the data came from Doctronic physicians reviewing interactions.
+
+For 2027, Fierce Healthcare reports Utah is bringing the Utah Department of Health and Human Services, Intermountain Health, University of Utah Health, medical licensing officials, and outside experts into the state's AI policy process.
+
+I'm a TCM clinician who builds health tools at night. A refill asks a different question from a first prescription: is it still right to continue what a licensed clinician started? Someone still has to notice if the patient's situation changes. That's why the gate before phase 2 matters more to me than the renewal headline.
+
+Next time you see AI refill news:
+1. Renewal of an existing prescription, or a new one?
+2. Which drugs are allowed? Are controlled substances excluded?
+3. Who reviews the order, and before or after it reaches the pharmacy?
+4. Which phase is running now, and what must happen before the next?
+5. For a concordance figure, who reviewed, and did a second reviewer count?
+6. Is a 2027 plan being described as if it runs today?
+
+Renewing the sandbox keeps a supervised pilot going. It doesn't hand prescribing to AI.
+
+Sources
+Doctronic and Utah's Office of Artificial Intelligence Policy Renew Regulatory Sandbox. Business Wire. December 16, 2026.
+https://t.co/9zgKcnBQhK
+
+Doctronic renews Utah AI sandbox deal, eyes greater AI autonomy in 2027. Fierce Healthcare. December 16, 2026.
+https://t.co/YSpkvh6yfk
+
+Doctronic, Utah renew AI prescription pilot. MobiHealthNews. December 16, 2026.
+https://t.co/s5fPHsuuPl
+
+Doctronic AI Regulatory Mitigation Agreement. Utah OAIP.
+https://t.co/dLiMTxtz3x
+```
+
+## 2026-12-18
+
+- HTML: https://davidngo0296.github.io/healthcare-daily-/days/2026-12-18.html
+- Markdown: https://davidngo0296.github.io/healthcare-daily-/days/2026-12-18.md
+- Posts: 10
+
+### Rank 1 · @costplusdrugs
+
+- Author: @costplusdrugs
+- Link: https://x.com/costplusdrugs/status/2133634638278979821
+- Date (ICT): 2026-12-18 01:45 ICT
+- Likes: 169
+- Reposts: 16
+- Bookmarks: 22
+- Topics: cash-pay pharmacy, competitors, AI & distribution
+
+#### Full post text
+
+```text
+🚀 BIG NEWS! Cost Plus Drugs is officially on @Google  Gemini!
+
+We're bringing transparent prescription pricing to a whole new platform. You can now check cash pricing for 2,500+ medications directly in your Gemini chat, with options for home delivery through Cost Plus Drugs (https://t.co/HixgZoTxWB) or local pharmacy pickup with your Team Cuban Card (https://t.co/oHZCI6bwIU).
+
+And it's as simple as asking a question!
+1️⃣ Open Google @GeminiApp
+2️⃣ Type @CostPlusDrugs
+3️⃣ Ask how much your medication costs
+
+We're making it easier than ever to put prescription pricing information right where it belongs: in your hands.
+
+➕ Give it a try today at https://t.co/LOHuY7AoHS
+
+Learn more: https://t.co/2EVfld38x9
+```
+
+### Rank 2 · @KleosOperator
+
+- Author: @KleosOperator
+- Link: https://x.com/KleosOperator/status/2133630594005233917
+- Date (ICT): 2026-12-18 01:29 ICT
+- Likes: 497
+- Reposts: 17
+- Bookmarks: 793
+- Topics: competitors, cash-pay pharmacy, telehealth
+
+#### Full post text
+
+```text
+Tadalafil Hack:
+
+I learned yesterday that if you go through One Medical & have Amazon Pharmacy fill it you can REQUEST it to be filled by SOLCO which should give you the below Tadalafil.  
+
+Prior to this I was getting the round ones & they just did not work for me whatsoever.  
+
+The below is what I was buying from HIMS for $35 a month.  I just got 90 days of them for $27.  Insane come up.  Shout out to the legend that told me this yesterday.  Saving me $$$
+```
+
+### Rank 3 · @BetTheDecadeTV
+
+- Author: @BetTheDecadeTV
+- Link: https://x.com/BetTheDecadeTV/status/2133701034023305705
+- Date (ICT): 2026-12-18 06:09 ICT
+- Likes: 1
+- Reposts: 0
+- Bookmarks: 0
+- Topics: GLP-1 & DTC, telehealth, competitors
+
+#### Full post text
+
+```text
+Lilly's weight-loss medicines are now available directly through Hims & Hers.
+
+Eligible customers can now:
+1. Consult a licensed provider on Hims & Hers
+2. Get a prescription, if the provider decides it is medically appropriate
+3. Have an FDA-approved Lilly medicine, Zepbound or Foundayo, shipped home
+
+Self-pay prices for the medicine start at $149 a month for Foundayo, Lilly's daily pill, and $299 a month for Zepbound, at the lowest doses. The Hims & Hers membership is extra: $39 for the first month, then $149 a month.
+
+This is the branded, FDA-approved route. Q3 2026 revenue was $890.4M, up 49%, with 2.79 million subscribers.
+
+In my base case, Hims & Hers revenue reaches $68B by 2036. In my bull case, $98B. Those are scenarios from my 10-year model, not forecasts of the share price.
+
+$HIMS
+```
+
+### Rank 4 · @topsecretstocks
+
+- Author: @topsecretstocks
+- Link: https://x.com/topsecretstocks/status/2133743365984268380
+- Date (ICT): 2026-12-18 08:57 ICT
+- Likes: 27
+- Reposts: 1
+- Bookmarks: 1
+- Topics: GLP-1 & DTC, telehealth, competitors
+
+#### Full post text
+
+```text
+The FDA approved Novo's Glemway® yesterday.
+
+$HIMS says it will have it the day it hits the market. 
+
+The detail most people will miss:
+
+→ Select telehealth platforms: late December
+→ Retail pharmacies: early January
+
+Telehealth gets it BEFORE the pharmacy counter.
+
+In February, $NVO was suing Hims.
+In December, Hims is lining up for day-one access to its newest obesity drug.
+
+That's what distribution power looks like.
+```
+
+### Rank 5 · @MikeLongTerm
+
+- Author: @MikeLongTerm
+- Link: https://x.com/MikeLongTerm/status/2133591571857650166
+- Date (ICT): 2026-12-17 22:54 ICT
+- Likes: 31
+- Reposts: 2
+- Bookmarks: 3
+- Topics: telehealth, GLP-1 & DTC, AI & distribution
+
+#### Full post text
+
+```text
+$HIMS  Hims & Hers Integrates Apple Health to Deliver Smarter Access to Personal Weight Loss Care 🆕
+
+Better AI starts with better context. Our platform already captures high-fidelity clinical signals, including prescriptions, titrations, side effects, and outcomes. But a customer's progress is also shaped by what happens between visits, and those signals, like activity, sleep and steps live in fragmented tools outside our system. That’s why we believe third-party data ecosystems are essential to building AI that truly understands each person.
+
+Today, we’re taking a meaningful step forward for Hims & Hers weight loss customers, by expanding our AI-native care platform to integrate Apple HealthKit data and insights. Rolling out now, weight loss customers on iOS can seamlessly connect their daily HealthKit signals to unlock deeper, personalized insights and provide the AI model additional context to inform the interaction with the customer, alongside continuous clinical support from their Care Team.
+
+Hims & Hers has the clinical picture, including each customer’s prescription, titration schedule, side effects, and outcomes. Apple HealthKit adds the context around it, bringing data from eight fundamental health metrics, including steps, active energy, exercise minutes, distance, flights climbed, resting energy, sleep patterns, and weight, into the Hims and Hers apps. Anyone can read a step count. What matters is placing those signals on the same timeline as the treatment plan.
+
+A weight stall a few weeks after a dose change reads very differently if activity and sleep held steady than if both dropped. The AI can reason over that difference, checking in with the customer to ask how they’re feeling, offering guidance on the habits around their plan. If everything looks steady and progress is still stalled, that’s more likely a treatment question, and that’s where customers may direct questions to a provider to get involved. In one case, it may point to a conversation with a provider about the treatment plan, and in the other, to the habits around it. And for those making meaningful lifestyle changes, like adding an extra daily walk, they can watch those steps add up alongside their weight loss progress. Seeing their effort pay off makes it easier to stay motivated and focused.
+
+‍Here's how it works. HealthKit data flows into each customer's health profile, and weight syncs directly into the patient chart, so the Care Team and the AI always see the same trend. When the AI needs more context, it can draw on recent weight and activity or make a tool call to pull the longer history. That means the AI understands what data it needs for each conversation, rather than working from a fixed snapshot, so every interaction draws on the right context at the right moment.
+
+This also helps strengthen the information customers choose to share with their providers. Unlike traditional check-ins that start from scratch, every interaction now carries continuous context, so the AI and Care Team understand how a customer's week is unfolding. That moves care from episodic check-ins to longitudinal care, making it easier to track holistic progress, spot plateaus early, and support providers in making more informed treatment decisions.
+
+For iOS users enrolled in our weight loss programs, setup takes just a few steps. Customers can connect through account settings or the Customer Care tab to enable background syncing. Customers who opt in will have their Apple Health data sync directly into the app, which supports our Progress tab, AI-driven chats, and tailored check-ins while keeping the experience simple and smooth. Health data syncs daily. Insights and trends are generated weekly and monthly. To honor customers’ privacy, integration is entirely voluntary, and permissions are granted per data category, so customers choose exactly what they share and can adjust or revoke access at any time in their iOS settings.
+
+True proactive personalization isn't built on static intake forms or snapshot moments; it requires understanding patterns over time, and that’s what third-party ecosystems like Apple Health make possible. This integration is a milestone in our strategy to build an intelligent operating system for healthcare, where AI is embedded throughout the customer journey, understands each person’s care plan, delivers contextual guidance and loops in a clinician whenever expert judgment is needed. Manual logging remains fully supported, so customers can track their health in the way that works best for them.
+
+Apple Health is the first source on a pipeline we built to scale. The ingestion layer isn't tied to any one device or app. We look forward to integrating other platforms soon. Every new source makes our AI smarter and our care more connected for customers. The result is a shift from fragmented transactions to continuous, proactive support, where personalized health is a daily reality instead of a future promise.
+```
+
+### Rank 6 · @A_Ciaccia
+
+- Author: @A_Ciaccia
+- Link: https://x.com/A_Ciaccia/status/2133790141768487358
+- Date (ICT): 2026-12-18 12:03 ICT
+- Likes: 18
+- Reposts: 6
+- Bookmarks: 3
+- Topics: employer benefits, Rx pricing & PBMs, cash-pay pharmacy
+
+#### Full post text
+
+```text
+Reminder: Cost-based pricing models can slash the costs of pharmacy benefits for employers @mcuban @costplusdrugs https://t.co/CHsCAL2YMK https://t.co/AnYJPvPxDv
+```
+
+### Rank 7 · @TheSFInvestor
+
+- Author: @TheSFInvestor
+- Link: https://x.com/TheSFInvestor/status/2133487380384579988
+- Date (ICT): 2026-12-17 16:00 ICT
+- Likes: 2
+- Reposts: 0
+- Bookmarks: 0
+- Topics: Rx pricing & PBMs, regulation & policy
+
+#### Full post text
+
+```text
+UnitedHealth ($UNH) expects its pharmacy benefit manager's operating margin to fall from 4.1% to 2.3% next year, and targets just 2% long term. That looks like a choice, not a slump.
+
+My pick: 𝗨𝗻𝗶𝘁𝗲𝗱𝗛𝗲𝗮𝗹𝘁𝗵 𝗶𝘀 𝗿𝗲𝘀𝗲𝘁𝘁𝗶𝗻𝗴 𝗢𝗽𝘁𝘂𝗺 𝗥𝘅 𝗮𝘀 𝗮 𝗹𝗼𝘄-𝗺𝗮𝗿𝗴𝗶𝗻, 𝗺𝗼𝗿𝗲 𝘁𝗿𝗮𝗻𝘀𝗽𝗮𝗿𝗲𝗻𝘁 𝗺𝗶𝗱𝗱𝗹𝗲𝗺𝗮𝗻 𝗮𝗻𝗱 𝘀𝗵𝗶𝗳𝘁𝗶𝗻𝗴 𝗵𝗶𝗴𝗵𝗲𝗿-𝘃𝗮𝗹𝘂𝗲 𝘀𝗲𝗿𝘃𝗶𝗰𝗲𝘀 𝘁𝗼 𝗢𝗽𝘁𝘂𝗺 𝗛𝗲𝗮𝗹𝘁𝗵. 𝗧𝗵𝗲 𝗿𝗶𝗴𝗵𝘁 𝗮𝗻𝘀𝘄𝗲𝗿 𝘁𝗼 𝗿𝗲𝗴𝘂𝗹𝗮𝘁𝗼𝗿𝘀, 𝗯𝘂𝘁 𝗶𝘁 𝗺𝗮𝗸𝗲𝘀 𝗢𝗽𝘁𝘂𝗺 𝗛𝗲𝗮𝗹𝘁𝗵 𝘁𝗵𝗲 𝘄𝗵𝗼𝗹𝗲 𝘀𝘁𝗼𝗿𝘆.
+
+𝗪𝗛𝗔𝗧 𝗛𝗔𝗣𝗣𝗘𝗡𝗘𝗗
+UnitedHealth will 𝘀𝗲𝗽𝗮𝗿𝗮𝘁𝗲 𝗶𝘁𝘀 𝗽𝗵𝗮𝗿𝗺𝗮𝗰𝘆 𝗯𝗲𝗻𝗲𝗳𝗶𝘁 𝗺𝗮𝗻𝗮𝗴𝗲𝗿 𝗶𝗻𝘁𝗼 𝗮 𝘀𝘁𝗮𝗻𝗱𝗮𝗹𝗼𝗻𝗲 𝗯𝘂𝘀𝗶𝗻𝗲𝘀𝘀 𝘂𝗻𝗱𝗲𝗿 𝗢𝗽𝘁𝘂𝗺 𝗥𝘅.
+It will move 𝗶𝘁𝘀 𝘀𝗽𝗲𝗰𝗶𝗮𝗹𝘁𝘆 𝗽𝗵𝗮𝗿𝗺𝗮𝗰𝘆 𝗯𝘂𝘀𝗶𝗻𝗲𝘀𝘀, 𝗶𝗻𝗰𝗹𝘂𝗱𝗶𝗻𝗴 𝗶𝗻𝗳𝘂𝘀𝗶𝗼𝗻 𝘀𝗲𝗿𝘃𝗶𝗰𝗲𝘀, 𝗶𝗻𝘁𝗼 𝗢𝗽𝘁𝘂𝗺 𝗛𝗲𝗮𝗹𝘁𝗵.
+The company says combining clinical services will 𝗶𝗺𝗽𝗿𝗼𝘃𝗲 𝗽𝗮𝘁𝗶𝗲𝗻𝘁 𝗼𝘂𝘁𝗰𝗼𝗺𝗲𝘀, and standalone reporting will give 𝗺𝗼𝗿𝗲 𝘃𝗶𝘀𝗶𝗯𝗶𝗹𝗶𝘁𝘆 𝗶𝗻𝘁𝗼 𝘁𝗵𝗲 𝗣𝗕𝗠.
+Last month, CVS ($CVS) said it would 𝘀𝗲𝗽𝗮𝗿𝗮𝘁𝗲 𝗶𝘁𝘀 𝗽𝗵𝗮𝗿𝗺𝗮𝗰𝘆 𝗰𝗵𝗮𝗶𝗻 𝗳𝗿𝗼𝗺 𝘁𝗵𝗲 𝗿𝗲𝘀𝘁 𝗼𝗳 𝘁𝗵𝗲 𝗰𝗼𝗺𝗽𝗮𝗻𝘆, 𝗶𝗻𝗰𝗹𝘂𝗱𝗶𝗻𝗴 𝗶𝘁𝘀 𝗖𝗮𝗿𝗲𝗺𝗮𝗿𝗸 𝗣𝗕𝗠.
+
+𝗧𝗛𝗘 𝗠𝗔𝗥𝗚𝗜𝗡𝗦
+UnitedHealth expects 𝗢𝗽𝘁𝘂𝗺 𝗛𝗲𝗮𝗹𝘁𝗵'𝘀 𝗼𝗽𝗲𝗿𝗮𝘁𝗶𝗻𝗴 𝗺𝗮𝗿𝗴𝗶𝗻 𝘁𝗼 𝗿𝗶𝘀𝗲 𝘁𝗼 𝟰% 𝗶𝗻 𝟮𝟬𝟮𝟳 𝗳𝗿𝗼𝗺 𝟯%, with a long-term target of 𝟲% 𝘁𝗼 𝟴%.
+It expects 𝗢𝗽𝘁𝘂𝗺 𝗥𝘅'𝘀 𝗺𝗮𝗿𝗴𝗶𝗻 𝘁𝗼 𝗳𝗮𝗹𝗹 𝘁𝗼 𝟮.𝟯% 𝗳𝗿𝗼𝗺 𝟰.𝟭%, with a long-term target of 𝟮%.
+By my arithmetic, that is 𝗮 𝗱𝗿𝗼𝗽 𝗼𝗳 𝟭.𝟴 𝗽𝗼𝗶𝗻𝘁𝘀, 𝗼𝗿 𝗮𝗯𝗼𝘂𝘁 𝟰𝟰%.
+A JP Morgan analyst said the realignment 𝗰𝗹𝗼𝘂𝗱𝗲𝗱 𝘀𝗲𝗴𝗺𝗲𝗻𝘁 𝗰𝗼𝗺𝗽𝗮𝗿𝗶𝘀𝗼𝗻𝘀.
+
+𝗧𝗛𝗘 𝗣𝗥𝗘𝗦𝗦𝗨𝗥𝗘
+Lawmakers and the Trump administration have pressed PBMs to show 𝗵𝗼𝘄 𝘁𝗵𝗲𝘆 𝗼𝗽𝗲𝗿𝗮𝘁𝗲 𝗮𝘀 𝗺𝗶𝗱𝗱𝗹𝗲𝗺𝗲𝗻 between drugmakers and health plans.
+Optum Rx pledged more visibility into how it negotiates prices and charges fees, 𝗮𝗵𝗲𝗮𝗱 𝗼𝗳 𝗮 𝗽𝗿𝗼𝗽𝗼𝘀𝗲𝗱 𝘀𝗲𝘁𝘁𝗹𝗲𝗺𝗲𝗻𝘁 𝘄𝗶𝘁𝗵 𝘁𝗵𝗲 𝗙𝗧𝗖 over insulin pricing allegations.
+
+My read, a hypothesis: 𝗺𝘂𝗰𝗵 𝗼𝗳 𝘁𝗵𝗲 𝗢𝗽𝘁𝘂𝗺 𝗥𝘅 𝗺𝗮𝗿𝗴𝗶𝗻 𝗱𝗿𝗼𝗽 𝗿𝗲𝗳𝗹𝗲𝗰𝘁𝘀 𝘀𝗽𝗲𝗰𝗶𝗮𝗹𝘁𝘆 𝗽𝗵𝗮𝗿𝗺𝗮𝗰𝘆 𝗺𝗼𝘃𝗶𝗻𝗴 𝗼𝘂𝘁, 𝗻𝗼𝘁 𝗷𝘂𝘀𝘁 𝗹𝗼𝘀𝘁 𝗽𝗿𝗼𝗳𝗶𝘁.
+
+𝗧𝗛𝗘 𝗖𝗔𝗦𝗘 𝗔𝗚𝗔𝗜𝗡𝗦𝗧 𝗠𝗬 𝗣𝗜𝗖𝗞
+First, because the realignment blurs comparisons, the margin shift may be mostly accounting. The underlying economics may barely change.
+Second, a standalone PBM with its own reporting is easier to sell or spin off later, much as CVS is now separating its pharmacy chain.
+Third, Optum Health had a medical cost surge in 2025 that led to UnitedHealth's first quarterly earnings miss since 2008. Moving profit there adds risk, not just upside.
+
+I change my pick if 𝗨𝗻𝗶𝘁𝗲𝗱𝗛𝗲𝗮𝗹𝘁𝗵 𝗮𝗻𝗻𝗼𝘂𝗻𝗰𝗲𝘀 𝗮 𝘀𝗮𝗹𝗲 𝗼𝗿 𝘀𝗽𝗶𝗻-𝗼𝗳𝗳 𝗼𝗳 𝗢𝗽𝘁𝘂𝗺 𝗥𝘅.
+
+My pick stands: 𝗮 𝗰𝗵𝗲𝗮𝗽𝗲𝗿 𝗺𝗶𝗱𝗱𝗹𝗲𝗺𝗮𝗻, 𝗮𝗻𝗱 𝗮 𝗯𝗶𝗴𝗴𝗲𝗿 𝗯𝗲𝘁 𝗼𝗻 𝗢𝗽𝘁𝘂𝗺 𝗛𝗲𝗮𝗹𝘁𝗵.
+
+Pharma stock investors: will UnitedHealth spin off Optum Rx by 2028, yes or no?
+
+Not financial advice. I do not hold UNH or CVS.
+```
+
+### Rank 8 · @DroppedMemo
+
+- Author: @DroppedMemo
+- Link: https://x.com/DroppedMemo/status/2133203533348364381
+- Date (ICT): 2026-12-16 21:12 ICT
+- Likes: 0
+- Reposts: 0
+- Bookmarks: 0
+- Topics: regulation & policy, Rx pricing & PBMs, employer benefits
+
+#### Full post text
+
+```text
+Memo #008: The House voted 358-6 for health care "relief." The bill's own start dates say wait.
+
+On Monday night, the House passed a bipartisan health care package, the Health Care Extenders and Improvement Act, by a vote of 358-6, The Hill reported.
+
+The sales pitch was relief. Senate HELP Committee Chairman Bill Cassidy said, "Families need relief from the high cost of health care." House Ways and Means Chairman Jason Smith said, "This bill puts patients back in charge."
+
+That's the headline. Now the bill text.
+
+The hospital price transparency rules in the bill begin "January 1, 2028." Not next month. The year after next.
+
+The health plan transparency rules come later still. The bill applies them "for plan years beginning on or after January 1, 2029."
+
+A key employer provision runs on its own clock. Large employer health plans would get access to claims data from insurers, administrators and pharmacy benefit managers. The bill says that applies "beginning with the first plan year that begins on or after the date that is 1 year after the date of enactment."
+
+And the ban on pharmacy benefit managers charging Medicaid managed care plans more than they pay pharmacies? It applies to contracts "that have an effective date beginning on or after the date that is 18 months after the date of enactment."
+
+And none of this is law yet. The Senate hasn't passed the package. The Hill reported that moving it would likely take unanimous consent, which any one senator can block. On Tuesday, Majority Leader John Thune said he was hopeful the Senate would "get consent to move on" it.
+
+To be fair, the package does more than post prices. It extends funding for community health centers, gives doctors a temporary Medicare pay increase for 2027, and would write the transparency rules into law, with each hospital's compliance reviewed at least every three years. Hospitals would also have to publish the discounted cash price, the price for someone paying cash. Those are useful steps. But a posted price is not a lower price, and a start date in 2028 is not relief on this year's bill.
+
+If families need relief from the high cost of health care now, why do the bill's price rules wait until 2028 and 2029?
+```
+
+### Rank 9 · @PsychiatricNews
+
+- Author: @PsychiatricNews
+- Link: https://x.com/PsychiatricNews/status/2133598096735043644
+- Date (ICT): 2026-12-17 23:20 ICT
+- Likes: 0
+- Reposts: 0
+- Bookmarks: 0
+- Topics: regulation & policy, telehealth
+
+#### Full post text
+
+```text
+After years of periodic extensions, the U.S. Drug Enforcement Administration has finalized a rule creating a permanent pathway for qualified clinicians to prescribe controlled substances via telehealth, without requiring an in-person visit first. This has been a long time coming, according to Dr. Shabana Khan. APA members can learn more about the new rule during a webinar on December 17 at 1 p.m. ET. @APApsychiatric
+```
+
+### Rank 10 · @Josh_Marko_99
+
+- Author: @Josh_Marko_99
+- Link: https://x.com/Josh_Marko_99/status/2133334463195299994
+- Date (ICT): 2026-12-17 05:52 ICT
+- Likes: 0
+- Reposts: 0
+- Bookmarks: 0
+- Topics: regulation & policy, GLP-1 & DTC, telehealth
+
+#### Full post text
+
+```text
+28 warning letters in one day. That's how many the FDA posted on Dec 8 about how compounded GLP1 telehealth companies market themselves, per a health law firm that went through them. The letters are dated Nov 24.
+
+The firm's headline was basically "your website is the inspection." The FDA didn't need to walk into a pharmacy. They read the pages.
+
+I read one of the letters end to end, because the problems in it are the same ones I see on affiliate pages every week:
+
+"Clinically proven" on compounded semaglutide and tirzepatide. The trials were run on the brand name drugs, not the compounded versions.
+
+"FDA-registered labs." Sounds official. The FDA said it makes it look like the product itself is FDA approved. It isn't.
+
+A disclaimer at the bottom. The FDA said it didn't fix anything, because the overall impression was still misleading.
+
+That last one is the part affiliates should sit with. A lot of presell pages put the big claim in the headline and the fine print in the footer and figure they're covered. Per this letter, they're not.
+
+And when a brand gets nervous about claims, affiliate pages are the first thing they check.
+
+What I tell partners on GLP1 now:
+Say compounded when it's compounded
+No "same as" a brand name drug
+No "FDA approved" anywhere near a compounded product
+No trial numbers borrowed from the brand name drug
+Price and plan that match the brand's page exactly
+
+A softer headline costs you a little CTR. A pulled page costs you the whole campaign.
+```
