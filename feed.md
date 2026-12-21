@@ -10,10 +10,391 @@ Newest day first. Each fenced block is the original post text, verbatim. The new
 
 ## Days
 
+- [2026-12-22](#2026-12-22)
 - [2026-12-21](#2026-12-21)
 - [2026-12-20](#2026-12-20)
 - [2026-12-19](#2026-12-19)
 - [2026-12-18](#2026-12-18)
+
+## 2026-12-22
+
+- HTML: https://davidngo0296.github.io/healthcare-daily-/days/2026-12-22.html
+- Markdown: https://davidngo0296.github.io/healthcare-daily-/days/2026-12-22.md
+- Posts: 10
+
+### Rank 1 · @mcuban
+
+- Author: @mcuban
+- Link: https://x.com/mcuban/status/2135059835485827416
+- Date (ICT): 2026-12-22 00:08 ICT
+- Likes: 408
+- Reposts: 60
+- Bookmarks: 36
+- Topics: cash-pay pharmacy, Rx pricing & PBMs, regulation & policy
+
+#### Full post text
+
+```text
+We are so close with the new rules and laws on how PBMs disclose pricing.   I still question their ability to enforce the rules.  But we are still looking at the symptoms more than the problem. 
+
+The next step should be for states to require brand pharmaceutical manufacturers to disclose their commercial net revenues per drug.  By customer size. 
+
+That's the only way for us to know if the PBMs are telling the truth. 
+
+And it's the only way to get those manufacturers to sell at or near their current net revenue to distribution
+
+Which in turn will cut the cost for the uninsured and high deductible patients to buy at a much  lower price 
+
+And, it will allow pharmacies to buy at a much lower price 
+
+Distribution will lose some float dollars, but they can charge a margin that more than makes up for it , while still selling for far less. 
+
+Who loses ? 
+
+The PBMs and their conglomerate owner.   
+
+If PBMs truly believe they will be selling at net , they would be pushing for net pricing because it fits admin costs.  
+
+But they arent.  They want all that margin between what brands sell to wholesalers for now (list price -~5%) and the net revenue the manufacturers receive (list price - 40 to 50 %).  
+
+If states start to require net pricing disclosure by drug for commercial sales , by customer size , then the opacity of brand drug pricing comes really close to disappearing for pharmacy benefits 
+
+Thoughts ?
+```
+
+### Rank 2 · @DrugChannels
+
+- Author: @DrugChannels
+- Link: https://x.com/DrugChannels/status/2135057715924004995
+- Date (ICT): 2026-12-22 00:00 ICT
+- Likes: 5
+- Reposts: 3
+- Bookmarks: 2
+- Topics: Rx pricing & PBMs, regulation & policy
+
+#### Full post text
+
+```text
+Pharmacist provider status, a more accurate NADAC survey, no more spread pricing, and biosimilar interchangeability.
+What a bill that just passed Congress!
+
+---
+
+The Health Care Extenders and Improvement Act has passed the House and Senate early Sunday morning. It now goes to the president's desk.
+
+Here are the provisions that matter for the drug channel:
+
+🩺 Pharmacists become providers
+
+Beginning in 2029, Medicare Part B would cover certain pharmacist evaluation and management visits for testing or treatment of COVID-19, flu, RSV, and strep throat, subject to state scope-of-practice laws.
+
+While coverage is limited to specified visit codes and conditions, this IS pharmacist provider status that pharmacists have pursued for decades!
+
+📊 Drug acquisition cost surveys become more accurate
+
+Pharmacies participating in Medicaid would be REQUIRED to respond to acquisition cost surveys, with penalties for noncompliance.
+
+The bill also would create a separate non-retail benchmark covering applicable mail and specialty pharmacies. States could not use non-retail survey pricing to set retail community pharmacy payment methods.
+
+This is exactly like what I mentioned in my cost-plus section of our outlook webinar on 12/11/26. I expect broader survey participation to drive down the "cost" in many NADAC-based cost-plus reimbursement contracts.
+
+When I compared Minnesota's acquisition cost benchmark (which already requires pharmacies to participate in its survey) with NADAC across nearly 29,000 matched NDCs, Minnesota's rates were 26.5% lower at the median, unweighted by prescription volume. That's significant for pharmacies.
+
+💊 Medicaid pharmacy reimbursement
+
+The bill would require Medicaid managed care plans and PBMs to use a pass-through pricing model for covered outpatient drugs. I.e., no more spread pricing is allowed.
+
+Pharmacies generally would be paid the applicable NADAC benchmark plus the state’s Medicaid fee-for-service professional dispensing fee. PBM administrative compensation would be limited to a fair-market-value fee.
+
+🧬 Biosimilars
+
+FDA-licensed biosimilars generally would be deemed interchangeable with their reference products (making them much closer to how generic drugs work at the pharmacy), subject to a transition period and certain existing exclusivity protections. State substitution requirements would still matter.
+
+The bill also limits when FDA may require additional clinical studies to demonstrate biosimilarity, while retaining that authority when the agency finds more studies necessary.
+
+---
+
+Any of these provisions would be impactful to the drug channel on their own.
+
+Not everyone will benefit (as is always the case), but I think these are real improvements to aligning incentives for a better drug channel.
+
+🔗 Source: Health Care Extenders and Improvement Act https://t.co/3CA9emfP4G
+```
+
+### Rank 3 · @CS_X_Marketing
+
+- Author: @CS_X_Marketing
+- Link: https://x.com/CS_X_Marketing/status/2134730587634081938
+- Date (ICT): 2026-12-21 02:20 ICT
+- Likes: 65
+- Reposts: 8
+- Bookmarks: 0
+- Topics: competitors, GLP-1 & DTC, AI & distribution
+
+#### Full post text
+
+```text
+Hims & Hers Health Inc
+NYSE: $HIMS
+
+Hims & Hers has added Glemway, Novo ($NVO)'s newly FDA-approved combination of semaglutide and cagrilintide, to its weight loss platform. Shipments are expected to begin in early January.
+
+The launch is part of a strategic collaboration between the two companies. Hims & Hers says its AI-native tools help providers tailor treatment to each patient across the weight loss category.
+
+The partnership illustrates how drugmakers are increasingly working with direct-to-consumer health platforms to accelerate patient access to newly approved treatments.
+
+Read more: https://t.co/DLWBLTJrgU
+
+@wearehims @novonordisk
+#WeightLoss #DTCHealth #HIMS
+```
+
+### Rank 4 · @costplusdrugs
+
+- Author: @costplusdrugs
+- Link: https://x.com/costplusdrugs/status/2135072276357775584
+- Date (ICT): 2026-12-22 00:57 ICT
+- Likes: 17
+- Reposts: 3
+- Bookmarks: 2
+- Topics: cash-pay pharmacy, competitors
+
+#### Full post text
+
+```text
+🆕 Evamist® is now available at https://t.co/HixgZoTxWB!
+
+With growing demand for estradiol products and increased attention surrounding women's health, expanding access to prescription options is more important than ever.
+
+We're excited to add Evamist® (estradiol transdermal spray) to our growing lineup of brand-name medications.
+
+Evamist® comes in an 8.1 mL metered-dose pump delivering 1.53 mg of estradiol per spray: https://t.co/3CTBqNmk5h
+
+Thank you to @padagis for working with us to bring this medication to our platform with clear, upfront pricing of $69.54 to patients!
+
+➡️ Get started today at https://t.co/HixgZoTxWB
+
+Valid prescription required.
+```
+
+### Rank 5 · @ogwithsauce
+
+- Author: @ogwithsauce
+- Link: https://x.com/ogwithsauce/status/2135072935387767013
+- Date (ICT): 2026-12-22 01:00 ICT
+- Likes: 42
+- Reposts: 0
+- Bookmarks: 55
+- Topics: telehealth, competitors
+
+#### Full post text
+
+```text
+A telehealth founder hit me up for a valuation reality check on a ~$50M ARR women's health brand.
+
+The snapshot:
+• US women's health / hormone therapy subscription
+• Targeting ~$50M ARR at ~60% gross margin
+• Roughly day-1 payback and ~50% 12-month patient retention
+• Lean team running on third-party pharmacy and doctor networks, with a custom formula and a patent-pending delivery device
+
+Everyone keeps saying the telehealth exit window slammed shut after the post-2023 boom and the GLP-1 crackdown.
+
+Nonsense.
+
+Nine-and ten-figure telehealth deals are closing right now!
+
+First thing most founders get wrong: 
+
+Unlike clinics or home services, telehealth is not a PE roll-up market.
+
+Private equity is only about 9% of US telehealth deals. 
+
+Almost all the real checks come from strategic buyers who want clinical networks, multi-state licenses, and sticky patients they don't want to spend years building from scratch.
+
+Look at who is actually writing checks right now:
+
+• Big DTC consolidators: 
+
+Hims & Hers bought Zava in Europe (June 2025), Canada's Livewell (Dec 2025), and Australia's Eucalyptus for up to $1.15B (Feb 2026, ~$240M cash upfront plus deferred payments and earnouts through early 2029). Teladoc closed three deals in 2025 (Catapult Health, UpLift, Telecare).
+
+• Consumer tech and wearables: 
+Oura just paid $625M all-cash for AI virtual primary care platform Counsel Health this month. Grindr closed a $250M deal in Nov 2026 ($190M cash, $60M stock, plus up to $70M in earnouts) for PrEP telehealth brand Freddie/PurposeMed.
+
+• Health systems and payers: 
+Universal Health Services bought Talkspace for $835M in Aug 2026, while major payers and virtual-care platforms keep picking off specialty, in-network providers.
+
+That's why the market split straight down the middle:
+
+• Broad telehealth M&A median is around 1.4x revenue. Pure US compounded GLP-1 and paid-ads arbitrage is getting smoked by FDA and Novo Nordisk crackdowns.
+
+• Profitable specialty, in-network, or IP-backed platforms (women's health, behavioral health, HIV/PrEP, chronic care) still clear 3x to 5x+ revenue and low-teens EBITDA. 
+
+And on Jan 1, 2027, the new DEA remote-prescribing rules give compliant TRT, ADHD, and addiction platforms a clear framework to operate under, which is a real tailwind for clean operators.
+
+So what does this ~$50M ARR women's health brand actually sell for?
+
+Assuming those numbers are real over the last 12 months (nobody pays on projections):
+
+• 1.5x to 3.0x ARR ($75M to $150M) if they still rely on third-party pharmacy/doctor networks and paid social.
+
+• 3.0x to 4.5x+ ARR (or 8x to 14x EBITDA) if they own the payment rails and patient relationships, show clean retention across channels, and lock down IP and compliance.
+
+Why strategics pay up: plug a $50M ARR brand into your own pharmacy and doctor network and you add 10 to 20 points of gross margin on day one.
+
+Four things decide whether you walk away with 75% to 85% cash or get buried in earnouts:
+
+1. Real trailing numbers. 
+
+Buyers pay for the last 12 months of clean, audited books, not a forecast deck.
+
+2. Owning the patients and payment rails. 
+
+If a third-party pharmacy or doctor network controls your patients, buyers haircut your price fast.
+
+3. Clean compliance and IP. No gray-area compounding risk, clear FDA status on the device, and real patents.
+
+4.Retention across channels. 
+Proof your patients actually stick around and the business isn't propped up by one ad account.
+
+This whole telehealth space is going to be crazy over the next year. 
+
+It's a super specific industry with super specific buyers, and you don't sell a business like this through some generic process.
+
+If your whole business is paid traffic wrapped around a regulatory loophole, nobody is writing you a big cash check. 
+
+If you built sticky patients, real clinical rails, and defensible IP, you are in for a wife changing money.
+
+If you're running a real telehealth brand and looking to sell - hit me up
+```
+
+### Rank 6 · @ThomasSowell
+
+- Author: @ThomasSowell
+- Link: https://x.com/ThomasSowell/status/2134664871774126145
+- Date (ICT): 2026-12-20 21:59 ICT
+- Likes: 37
+- Reposts: 4
+- Bookmarks: 3
+- Topics: employer benefits, cash-pay pharmacy, Rx pricing & PBMs
+
+#### Full post text
+
+```text
+Mark Cuban exposes how employee benefits consultants can steer companies toward PBMs paying the biggest commissions. 
+
+
+
+He says one $169K drug bill could have cost just $19K through Cost Plus Drugs. https://t.co/FWBM7QALVJ
+```
+
+### Rank 7 · @statnews
+
+- Author: @statnews
+- Link: https://x.com/statnews/status/2134704285791273422
+- Date (ICT): 2026-12-21 00:35 ICT
+- Likes: 12
+- Reposts: 2
+- Bookmarks: 2
+- Topics: employer benefits, Rx pricing & PBMs
+
+#### Full post text
+
+```text
+A STAT examination reveals how the nation’s largest health insurers and pharmacy benefit managers constructed a system that entangles employers in restrictive contracts. https://t.co/tWvrbeaQHC https://t.co/oABWj493aP
+```
+
+### Rank 8 · @investseekers
+
+- Author: @investseekers
+- Link: https://x.com/investseekers/status/2134954656639979829
+- Date (ICT): 2026-12-21 17:10 ICT
+- Likes: 32
+- Reposts: 0
+- Bookmarks: 0
+- Topics: GLP-1 & DTC, telehealth
+
+#### Full post text
+
+```text
+$NVO  launches Wegovy Pill in Denmark, with doctors reporting strong initial demand
+
+Speaking to Børsen, doctors from Danish online weight-loss clinics report interest from both existing Wegovy patients looking to switch from injections and new patients who would only consider treatment if a pill were available.
+
+Wegovy Pill could attract more male patients
+
+Clinical professor Peter Gæde and Yazen physician Felix Wittström believe the pill could be particularly attractive to men, who may be more reluctant to use injectable treatments.
+
+Approximately 70% of Yazen's patients are currently women.
+
+Pricing remains the biggest barrier
+
+Novo Nordisk estimates that approximately 1,2 million Danes meet the eligibility criteria for Wegovy Pill.
+
+However, with a starting price of DKK 1.374,40 per month and no public reimbursement, annual treatment costs will amount to at least DKK 16.500.
+
+Peter Gæde believes pricing remains a greater barrier to initiating treatment than the choice between an injection and a pill.
+
+Competition from Eli Lilly
+
+Peter Gæde believes Novo Nordisk's strong brand recognition in Denmark could give Wegovy Pill an advantage in its home market.
+
+Globally, however, he believes Foundayo's more convenient dosing requirements could give $LLY  an advantage, despite Wegovy Pill appearing to deliver greater weight loss.
+
+Felix Wittström sees no clear winner, emphasizing that the choice of treatment will depend on individual patient needs and preferences.
+
+Peter Gæde has previously worked as an adviser and speaker for Novo Nordisk and received DKK 6.000 from Eli Lilly this year for educational activities. Felix Wittström reports no professional engagements with either company.
+
+Link: https://t.co/VLedoRUrAb
+```
+
+### Rank 9 · @DailyDarkWeb
+
+- Author: @DailyDarkWeb
+- Link: https://x.com/DailyDarkWeb/status/2135044489878106239
+- Date (ICT): 2026-12-21 23:07 ICT
+- Likes: 14
+- Reposts: 5
+- Bookmarks: 3
+- Topics: telehealth, regulation & policy
+
+#### Full post text
+
+```text
+🇺🇸 🚨 ALLEGED US E-PRESCRIBING PLATFORM DUMP: 900K+ PATIENT PRESCRIPTIONS & 6.1M PRESCRIBER RECORDS OFFERED FOR SALE
+
+A threat actor on an underground forum (bf[.]st) claims to be selling an alleged dump from an unnamed US e-prescribing and pharmacy software platform said to be connected to the Surescripts network, purportedly reflecting 2026 prescription traffic.
+
+The actor claims the dataset includes:
+* 900,000+ US patient prescription records (names, dates of birth, contact details, medical record numbers, home addresses, drug/NDC codes, diagnosis codes, and fill dates, including controlled substances, GLP-1, and psychiatric medications)
+* 6.1 million US prescriber records (names, Surescripts Provider Identifiers, NPI/DEA numbers, and clinic details)
+* 808 MB of raw NCPDP SCRIPT e-prescribing transaction logs
+
+The actor is asking 0.5 BTC for an exclusive sale. The victim organization is not named, and the claim has not been independently verified.
+
+⚠️ Analyst Note:
+The advertised fields—SPI values, DEA numbers, NCPDP IDs, and raw NCPDP SCRIPT logs—are consistent with data handled by an e-prescribing software vendor or routing layer rather than a single clinic. If authentic, the exposure of sensitive prescription histories alongside prescriber DEA/NPI identifiers poses major HIPAA, identity-theft, and prescription-fraud risks.
+
+Full source & details are in our Subscribers-only post (or subscribe here: https://t.co/O5fslMgfuw)
+
+#DDW #DarkWeb #Healthcare #CyberSecurity
+```
+
+### Rank 10 · @megasigler
+
+- Author: @megasigler
+- Link: https://x.com/megasigler/status/2134623932716061017
+- Date (ICT): 2026-12-20 19:16 ICT
+- Likes: 23
+- Reposts: 1
+- Bookmarks: 1
+- Topics: telehealth
+
+#### Full post text
+
+```text
+🚨 AdvancedMD just extended the shutdown — again. The platform, offline since Thursday over a "security concern," will now likely stay down through at least the end of today, Sunday, the company said in a late Saturday update. That is a fourth day with electronic health records, e-prescribing, telehealth, scheduling and patient portals unavailable for 14,000+ U.S. practices and about 65,000 practitioners. AdvancedMD still has no restoration time, and still has not said whether patient data was accessed. At what point does "precaution" become the emergency itself?
+```
 
 ## 2026-12-21
 
