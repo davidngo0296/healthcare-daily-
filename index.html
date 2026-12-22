@@ -415,6 +415,8 @@ a:focus-visible, select:focus-visible {
   .post, .panel { box-shadow: none; }
 }
 
+    html.js[data-day="2026-12-23"] .day-panel { display: none; }
+    html.js[data-day="2026-12-23"] #day-2026-12-23 { display: block; }
     html.js[data-day="2026-12-22"] .day-panel { display: none; }
     html.js[data-day="2026-12-22"] #day-2026-12-22 { display: block; }
     html.js[data-day="2026-12-21"] .day-panel { display: none; }
@@ -452,7 +454,8 @@ a:focus-visible, select:focus-visible {
             <div class="picker">
               <label for="day-picker">Select a day</label>
               <select id="day-picker">
-              <option value="2026-12-22" selected>2026-12-22 · 10 posts</option>
+              <option value="2026-12-23" selected>2026-12-23 · 10 posts</option>
+              <option value="2026-12-22">2026-12-22 · 10 posts</option>
               <option value="2026-12-21">2026-12-21 · 10 posts</option>
               <option value="2026-12-20">2026-12-20 · 10 posts</option>
               <option value="2026-12-19">2026-12-19 · 10 posts</option>
@@ -461,14 +464,15 @@ a:focus-visible, select:focus-visible {
             </div>
           <nav class="day-nav" aria-label="Archived days">
             <ul>
-            <li><a href="#day-2026-12-22" data-day-link="2026-12-22" aria-current="date">2026-12-22 · 10 posts</a></li>
+            <li><a href="#day-2026-12-23" data-day-link="2026-12-23" aria-current="date">2026-12-23 · 10 posts</a></li>
+            <li><a href="#day-2026-12-22" data-day-link="2026-12-22">2026-12-22 · 10 posts</a></li>
             <li><a href="#day-2026-12-21" data-day-link="2026-12-21">2026-12-21 · 10 posts</a></li>
             <li><a href="#day-2026-12-20" data-day-link="2026-12-20">2026-12-20 · 10 posts</a></li>
             <li><a href="#day-2026-12-19" data-day-link="2026-12-19">2026-12-19 · 10 posts</a></li>
             <li><a href="#day-2026-12-18" data-day-link="2026-12-18">2026-12-18 · 10 posts</a></li>
             </ul>
           </nav>
-        <p class="legend">5 days archived.</p>
+        <p class="legend">6 days archived.</p>
       </section>
       <section class="panel" aria-labelledby="cal-heading">
         <h2 id="cal-heading">Calendar</h2>
@@ -481,7 +485,7 @@ a:focus-visible, select:focus-visible {
               <tr><td class="is-out"></td><td class="is-out"></td><td><span class="cal-day">1</span></td><td><span class="cal-day">2</span></td><td><span class="cal-day">3</span></td><td><span class="cal-day">4</span></td><td><span class="cal-day">5</span></td></tr>
               <tr><td><span class="cal-day">6</span></td><td><span class="cal-day">7</span></td><td><span class="cal-day">8</span></td><td><span class="cal-day">9</span></td><td><span class="cal-day">10</span></td><td><span class="cal-day">11</span></td><td><span class="cal-day">12</span></td></tr>
               <tr><td><span class="cal-day">13</span></td><td><span class="cal-day">14</span></td><td><span class="cal-day">15</span></td><td><span class="cal-day">16</span></td><td><span class="cal-day">17</span></td><td><a class="cal-day has-posts" href="#day-2026-12-18" data-day-link="2026-12-18" aria-label="December 18, 2026, has a top 10 list">18</a></td><td><a class="cal-day has-posts" href="#day-2026-12-19" data-day-link="2026-12-19" aria-label="December 19, 2026, has a top 10 list">19</a></td></tr>
-              <tr><td><a class="cal-day has-posts" href="#day-2026-12-20" data-day-link="2026-12-20" aria-label="December 20, 2026, has a top 10 list">20</a></td><td><a class="cal-day has-posts" href="#day-2026-12-21" data-day-link="2026-12-21" aria-label="December 21, 2026, has a top 10 list">21</a></td><td><a class="cal-day has-posts" href="#day-2026-12-22" data-day-link="2026-12-22" aria-current="date" aria-label="December 22, 2026, has a top 10 list">22</a></td><td><span class="cal-day">23</span></td><td><span class="cal-day">24</span></td><td><span class="cal-day">25</span></td><td><span class="cal-day">26</span></td></tr>
+              <tr><td><a class="cal-day has-posts" href="#day-2026-12-20" data-day-link="2026-12-20" aria-label="December 20, 2026, has a top 10 list">20</a></td><td><a class="cal-day has-posts" href="#day-2026-12-21" data-day-link="2026-12-21" aria-label="December 21, 2026, has a top 10 list">21</a></td><td><a class="cal-day has-posts" href="#day-2026-12-22" data-day-link="2026-12-22" aria-label="December 22, 2026, has a top 10 list">22</a></td><td><a class="cal-day has-posts" href="#day-2026-12-23" data-day-link="2026-12-23" aria-current="date" aria-label="December 23, 2026, has a top 10 list">23</a></td><td><span class="cal-day">24</span></td><td><span class="cal-day">25</span></td><td><span class="cal-day">26</span></td></tr>
               <tr><td><span class="cal-day">27</span></td><td><span class="cal-day">28</span></td><td><span class="cal-day">29</span></td><td><span class="cal-day">30</span></td><td><span class="cal-day">31</span></td><td class="is-out"></td><td class="is-out"></td></tr>
             </tbody>
           </table>
@@ -495,7 +499,394 @@ a:focus-visible, select:focus-visible {
         </style>
         <p class="noscript-note">Every archived day is expanded below, newest first, with the full text of each post.</p>
       </noscript>
-        <section class="day-panel is-selected" id="day-2026-12-22" data-date="2026-12-22">
+        <section class="day-panel is-selected" id="day-2026-12-23" data-date="2026-12-23">
+          <header class="day-header">
+            <h2><time datetime="2026-12-23">2026-12-23</time></h2>
+            <p class="day-count">10 posts</p>
+            <p class="day-files"><a href="days/2026-12-23.html">Day page</a><a href="days/2026-12-23.md">Day markdown</a></p>
+          </header>
+          <div class="post-list">
+        <article class="post" id="post-2026-12-23-rank-1" data-rank="1" data-author="@Investinc_Intel" data-likes="86" data-reposts="10" data-bookmarks="10">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">1</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/Investinc_Intel/status/2135391599001571794">@Investinc_Intel</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-22T22:06:00+07:00">2026-12-22 22:06 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/Investinc_Intel/status/2135391599001571794">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/Investinc_Intel/status/2135391599001571794">https://x.com/Investinc_Intel/status/2135391599001571794</a></p>
+          <ul class="metrics">
+            <li><strong>86</strong> likes</li>
+            <li><strong>10</strong> reposts</li>
+            <li><strong>10</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>competitors</li>
+            <li>telehealth</li>
+            <li>regulation &amp; policy</li>
+          </ul>
+          <div class="post-text">🚨 PEPTIDES ARE HERE! 
+
+The U.S. Department of Health and Human Services has finalized its enforcement discretion policy allowing licensed pharmacies to compound six previously restricted peptides under specified conditions:
+
+• BPC-157
+• TB-500
+• Epitalon
+• KPV
+• MOTS-c
+• Semax
+
+This is MASSIVE for Hims, which has already launched Peptides+ and explicitly outlined plans to manufacture BPC-157 and TB-500 APIs at its Menlo Park facility.
+
+When I asked Andrew Dudum about peptides during the Q3 earnings call, he emphasized the company's domestic manufacturing capabilities and the importance of controlling the quality of its supply chain.
+
+Today's decision removes another layer of regulatory uncertainty surrounding the expansion.
+This is not FDA approval or permanent authorization, it brings Hims one step closer to commercializing two of its most anticipated peptide offerings.
+
+2027 is shaping up to be a pivotal year for $HIMS.
+ 
+Source: https://t.co/qY5baZgcmQ</div>
+        </article>
+        <article class="post" id="post-2026-12-23-rank-2" data-rank="2" data-author="@himshouse" data-likes="79" data-reposts="3" data-bookmarks="3">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">2</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/himshouse/status/2135466588509794771">@himshouse</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-23T03:04:00+07:00">2026-12-23 03:04 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/himshouse/status/2135466588509794771">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/himshouse/status/2135466588509794771">https://x.com/himshouse/status/2135466588509794771</a></p>
+          <ul class="metrics">
+            <li><strong>79</strong> likes</li>
+            <li><strong>3</strong> reposts</li>
+            <li><strong>3</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>regulation &amp; policy</li>
+            <li>competitors</li>
+            <li>telehealth</li>
+          </ul>
+          <div class="post-text">$HIMS 
+
+HHS PEPTIDE POLICY: "HHS believes that there is significant interest in the use of these peptides in compounding."
+
+"HHS also believes that information from the July 2026 PCAC meeting and public comments received after the original interim enforcement discretion was posted may provide additional evidence for FDA to consider in rulemaking addressing some or all of the substances."
+
+"Therefore, to expand and improve patient access while FDA reviews these substances, in the circumstances described in the policy available, HHS does not intend to take enforcement action against a state-licensed pharmacy compounding a drug product using a bulk drug substance listed in the policy."</div>
+        </article>
+        <article class="post" id="post-2026-12-23-rank-3" data-rank="3" data-author="@UnHideA" data-likes="9" data-reposts="3" data-bookmarks="3">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">3</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/UnHideA/status/2135300559225626830">@UnHideA</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-22T16:04:00+07:00">2026-12-22 16:04 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/UnHideA/status/2135300559225626830">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/UnHideA/status/2135300559225626830">https://x.com/UnHideA/status/2135300559225626830</a></p>
+          <ul class="metrics">
+            <li><strong>9</strong> likes</li>
+            <li><strong>3</strong> reposts</li>
+            <li><strong>3</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>GLP-1 &amp; DTC</li>
+            <li>Rx pricing &amp; PBMs</li>
+            <li>cash-pay pharmacy</li>
+          </ul>
+          <div class="post-text">Jefferies: Eli Lilly GLP-1 prescriptions rise across the board week-over-week, oral Foundayo still lags Novo Nordisk
+
+Prescriptions for the week ending 4 December jumped across Eli Lilly ($LLY) products: Mounjaro about 937k, Zepbound auto-injectors 431k, KwikPen 308k and vials 134k. Week-over-week, Mounjaro rose 21% (+162k), KwikPen 26% (+65k), auto-injectors 25% (+86k) and vials 13% (+15k). Novo Nordisk ($NVO) also grew: Ozempic about 583k (+24%), Wegovy injectable 339k (+25%) and oral Wegovy 185k (+22%).
+
+Lilly's obesity market share is about 64.2% versus Novo's 35.8%, and in type 2 diabetes about 64.4% versus 35.6%, with Lilly still rising in both.
+
+The oral segment is where Lilly lags. As of Q3 2026, Foundayo had captured about 40% of new oral weight-loss prescriptions and ~45% of oral market growth, yet Lilly's oral share is only about 27.2% against Novo's 72.8%, and oral is just 17.3% of the overall obesity market. Foundayo is primarily cash-pay, ~75% of patients remain on the starting dose, and only ~25% have moved to maintenance doses. Converting early prescriptions to maintenance and winning payer coverage are key to revenue realization; starting-dose prices fall to $149/$149/$199 from 1 September.
+
+Medicare GLP-1 Bridge, launched 1 July, added about 20 million potentially eligible patients and expanded the covered US obesity population by ~35%. With about 1.1 million beneficiaries enrolled by 7 October and an assumed 70% Lilly share, Jefferies calculates an exit annualized revenue run rate of about $4 billion.
+
+Jefferies maintains Buy on Lilly with a $1,700 target, about 24% above the prior close of $1,369.98, supported by DCF.
+
+https://t.co/uwoZL76y1x
+
+#GLP1 #Obesity #Pharma</div>
+        </article>
+        <article class="post" id="post-2026-12-23-rank-4" data-rank="4" data-author="@topsecretstocks" data-likes="9" data-reposts="0" data-bookmarks="3">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">4</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/topsecretstocks/status/2134952021425787328">@topsecretstocks</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-21T17:00:00+07:00">2026-12-21 17:00 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/topsecretstocks/status/2134952021425787328">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/topsecretstocks/status/2134952021425787328">https://x.com/topsecretstocks/status/2134952021425787328</a></p>
+          <ul class="metrics">
+            <li><strong>9</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>3</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>competitors</li>
+            <li>telehealth</li>
+            <li>AI &amp; distribution</li>
+          </ul>
+          <div class="post-text">$HIMS heading into 2027
+
+The market still prices Hims &amp; Hers like a compounder. But the 2026 build-out tells a different story. Three pillars:
+
+• Q3 revenue $890M, +49% YoY
+• FY26 guide $3.13–3.15B (+33–34%)
+• 2.8M subscribers (+13% YoY, but -100k QoQ)
+• Hers on track for $1B in revenue
+• FY26 adj. EBITDA guide cut to $257–277M
+
+1. VERTICAL CROSS-SELLING
+
+Testosterone, the fastest-growing specialty outside weight loss:
+→ Enclomiphene, compounded subQ injections, generic cypionate, FDA-approved oral Kyzatrex
+→ Heading toward a $100M run rate
+→ UK launch in Nov
+
+Peptides+, launched Nov 18:
+→ Sermorelin, NAD+, Glutathione, B12, L-Carnitine
+→ BPC-157 &amp; TB-500 waiting on FDA rulemaking, the biggest 2027 swing factor
+→ About 9% of US adults already use peptides, mostly from the gray market
+
+The funnel: at-home lab test → diagnosis → recurring Rx → the next specialty.
+
+2. PATIENT DATA
+
+Apple HealthKit live since Dec 17 (steps, energy, sleep, weight) 
+Wearables "coming soon" (Dudum)
+Goal: integrate all platforms, long term its own devices at near cost
+The AI care experience reaches about 70% of weight-loss subs and will roll out to hair, sexual health and TRT
+
+Wearables + labs + Rx in one record = retention and LTV.
+
+3. PARTNER DISTRIBUTION
+
+Lilly (Zepbound, Foundayo) AND Novo (Wegovy pen + pill, CagriSema next) on one platform
+International: ≥$650M in FY26, a &gt;$1B run rate targeted for 2027
+→ Eucalyptus about $135M in Q3, Canada orders +50%
+
+Pharma needs a DTC channel. Hims owns the customer.
+
+RISKS
+
+• Regulatory: compounding, enclomiphene, peptides
+• Margin pressure from the UK/DE price war
+• Subscriber dip while marketing was throttled
+• About $20M of revenue moves from Dec into Jan (accounting only)
+
+2027 CATALYSTS
+
+✅ Feb: Q4 earnings + the first 2027 guide
+✅ Q1: marketing back on → subscriber re-acceleration
+✅ FDA peptide decision
+✅ International &gt;$1B
+
+Not financial advice.</div>
+        </article>
+        <article class="post" id="post-2026-12-23-rank-5" data-rank="5" data-author="@AlphaMetrics_1" data-likes="26" data-reposts="2" data-bookmarks="3">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">5</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/AlphaMetrics_1/status/2135011431653274058">@AlphaMetrics_1</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-21T20:56:00+07:00">2026-12-21 20:56 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/AlphaMetrics_1/status/2135011431653274058">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/AlphaMetrics_1/status/2135011431653274058">https://x.com/AlphaMetrics_1/status/2135011431653274058</a></p>
+          <ul class="metrics">
+            <li><strong>26</strong> likes</li>
+            <li><strong>2</strong> reposts</li>
+            <li><strong>3</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>competitors</li>
+            <li>GLP-1 &amp; DTC</li>
+            <li>telehealth</li>
+          </ul>
+          <div class="post-text">$HIMS is expanding its partnership with $NOVO.NE . And this is BIG.
+
+Hims &amp; Hers is adding Glemway, Novo’s newly FDA-approved weight-loss treatment, to its platform.
+
+Why does this matter?
+
+→ More FDA-approved treatment options.
+→ More opportunities to acquire and retain patients.
+→ Direct access to products from pharmaceutical giants.
+→ A stronger weight-loss ecosystem.
+
+The bigger picture?
+
+HIMS doesn’t need to develop every breakthrough drug itself.
+
+It can become the platform connecting millions of patients with the companies that do.
+
+More partnerships. More products. More monetization opportunities.
+
+HIMS is building something much bigger than a telehealth company.
+
+NFA.</div>
+        </article>
+        <article class="post" id="post-2026-12-23-rank-6" data-rank="6" data-author="@HEALTHCOSTtruth" data-likes="8" data-reposts="1" data-bookmarks="0">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">6</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/HEALTHCOSTtruth/status/2135012303493853575">@HEALTHCOSTtruth</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-21T20:59:00+07:00">2026-12-21 20:59 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/HEALTHCOSTtruth/status/2135012303493853575">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/HEALTHCOSTtruth/status/2135012303493853575">https://x.com/HEALTHCOSTtruth/status/2135012303493853575</a></p>
+          <ul class="metrics">
+            <li><strong>8</strong> likes</li>
+            <li><strong>1</strong> reposts</li>
+            <li><strong>0</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>employer benefits</li>
+            <li>Rx pricing &amp; PBMs</li>
+            <li>cash-pay pharmacy</li>
+          </ul>
+          <div class="post-text">Everyone rushed to bury the J&amp;J drug lawsuit last week. Not so fast.
+
+Here is where Lewandowski v. Johnson &amp; Johnson actually stands:
+
+• Employees sued J&amp;J (the employer, not the PBM) for signing a bad PBM contract and overpaying for specialty drugs.
+
+• Headlines said the appeals court sounded skeptical at last week's hearing, and self-funded employers breathed a sigh of relief.
+
+• Right after that hearing, the Third Circuit ordered both sides to file extra briefs by January 8 on one big question: can a court force a plan fiduciary to pay money to make up for a breach?
+
+CEOs and CFOs - It isn't the PBM on the hot seat. It's  YOUR company and YOU on the hot seat!
+
+If the court says yes, every self-funded company that rubber-stamped a PBM contract without auditing the pricing, rebates, and terms has a target on its back.
+
+My focus is protecting self-funded employers from fiduciary liability, from medical claims and hospital mark-ups to auditing vendor contracts. On the pharmacy side, employers ought to at least be looking at transparent options like Cost Plus Drugs. @mcuban has already done the heavy lifting on showing what drugs actually cost.
+
+It's your plan, your money, and your fiduciary duty. "Our broker picked the PBM" is not a legal defense - unless your broker actually assumes fiduciary duty in their broker contract.  If you happen to have a contract like that, I'd love to see it.</div>
+        </article>
+        <article class="post" id="post-2026-12-23-rank-7" data-rank="7" data-author="@HEALTHCOSTtruth" data-likes="5" data-reposts="2" data-bookmarks="0">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">7</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/HEALTHCOSTtruth/status/2135431627463393637">@HEALTHCOSTtruth</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-23T00:45:00+07:00">2026-12-23 00:45 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/HEALTHCOSTtruth/status/2135431627463393637">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/HEALTHCOSTtruth/status/2135431627463393637">https://x.com/HEALTHCOSTtruth/status/2135431627463393637</a></p>
+          <ul class="metrics">
+            <li><strong>5</strong> likes</li>
+            <li><strong>2</strong> reposts</li>
+            <li><strong>0</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>employer benefits</li>
+            <li>Rx pricing &amp; PBMs</li>
+            <li>regulation &amp; policy</li>
+          </ul>
+          <div class="post-text">Self-funded and level-funded employers have 9 days left until the December 31 CMS deadline for the annual Gag Clause Attestation. Most employers don't even know what it is. (I've literally heard 'thank you for whatever that was that you did' after one went through.)
+
+Your TPA can file it for you under a written agreement, but if they miss it, the liability stays on you. Under federal tax rules, the penalty runs up to $100 per day, per covered individual. That doesn't just mean employees. It means belly buttons: every employee, spouse, and dependent on the plan.
+
+And it's not just about checking a box and filing a form. You are attesting to the federal government that your TPA, PBM, and network contracts do not restrict access to your own cost and claims data. Filing a false attestation without actual proof that you can get all of your data can land an employer in deep trouble. If a vendor won't remove a restriction, federal rules require you to report them in the portal, not rubber-stamp it.
+
+Before the holidays hit, ask whoever runs your plan two things:
+
+Show me proof that we have unrestricted access to all of our claims and pricing data.
+
+Send me the CMS confirmation for our 2026 Gag Clause Attestation.
+
+"We usually handle that" is not compliance.</div>
+        </article>
+        <article class="post" id="post-2026-12-23-rank-8" data-rank="8" data-author="@mcuban" data-likes="287" data-reposts="53" data-bookmarks="7">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">8</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/mcuban/status/2135464517932847559">@mcuban</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-23T02:56:00+07:00">2026-12-23 02:56 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/mcuban/status/2135464517932847559">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/mcuban/status/2135464517932847559">https://x.com/mcuban/status/2135464517932847559</a></p>
+          <ul class="metrics">
+            <li><strong>287</strong> likes</li>
+            <li><strong>53</strong> reposts</li>
+            <li><strong>7</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>Rx pricing &amp; PBMs</li>
+            <li>regulation &amp; policy</li>
+          </ul>
+          <div class="post-text">What a shocker ! 
+Break them up !
+
+Drug middlemen work through business orgs like the Ohio Chamber to fight change https://t.co/76hYgZKBaq</div>
+        </article>
+        <article class="post" id="post-2026-12-23-rank-9" data-rank="9" data-author="@_APCI" data-likes="14" data-reposts="1" data-bookmarks="1">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">9</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/_APCI/status/2135072991109120319">@_APCI</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-22T01:00:00+07:00">2026-12-22 01:00 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/_APCI/status/2135072991109120319">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/_APCI/status/2135072991109120319">https://x.com/_APCI/status/2135072991109120319</a></p>
+          <ul class="metrics">
+            <li><strong>14</strong> likes</li>
+            <li><strong>1</strong> reposts</li>
+            <li><strong>1</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>Rx pricing &amp; PBMs</li>
+            <li>regulation &amp; policy</li>
+          </ul>
+          <div class="post-text">Early Sunday morning, Congress passed reforms independent pharmacies have pushed for years: an end to PBM spread pricing in Medicaid managed care and Medicare payment for pharmacist testing and treatment of flu, COVID-19, RSV, and strep. Next stop: the President's desk. 
+
+Thank you to every pharmacist who contacted their lawmakers!
+https://t.co/70Ne0xAKvm</div>
+        </article>
+        <article class="post" id="post-2026-12-23-rank-10" data-rank="10" data-author="@InHealthPolicy" data-likes="0" data-reposts="0" data-bookmarks="0">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">10</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/InHealthPolicy/status/2135126392106815847">@InHealthPolicy</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-22T04:32:00+07:00">2026-12-22 04:32 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/InHealthPolicy/status/2135126392106815847">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/InHealthPolicy/status/2135126392106815847">https://x.com/InHealthPolicy/status/2135126392106815847</a></p>
+          <ul class="metrics">
+            <li><strong>0</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>0</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>GLP-1 &amp; DTC</li>
+            <li>telehealth</li>
+            <li>regulation &amp; policy</li>
+          </ul>
+          <div class="post-text">IHP Review: Some Telehealth Firms Retain GLP-1 Marketing Claims Flagged By FDA https://t.co/xwD9o37CRg</div>
+        </article>
+          </div>
+        </section>
+        <section class="day-panel" id="day-2026-12-22" data-date="2026-12-22">
           <header class="day-header">
             <h2><time datetime="2026-12-22">2026-12-22</time></h2>
             <p class="day-count">10 posts</p>
