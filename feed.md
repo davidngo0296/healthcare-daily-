@@ -10,12 +10,349 @@ Newest day first. Each fenced block is the original post text, verbatim. The new
 
 ## Days
 
+- [2026-12-24](#2026-12-24)
 - [2026-12-23](#2026-12-23)
 - [2026-12-22](#2026-12-22)
 - [2026-12-21](#2026-12-21)
 - [2026-12-20](#2026-12-20)
 - [2026-12-19](#2026-12-19)
 - [2026-12-18](#2026-12-18)
+
+## 2026-12-24
+
+- HTML: https://davidngo0296.github.io/healthcare-daily-/days/2026-12-24.html
+- Markdown: https://davidngo0296.github.io/healthcare-daily-/days/2026-12-24.md
+- Posts: 10
+
+### Rank 1 · @PariPassu_Rx
+
+- Author: @PariPassu_Rx
+- Link: https://x.com/PariPassu_Rx/status/2135589193308917775
+- Date (ICT): 2026-12-23 11:11 ICT
+- Likes: 20
+- Reposts: 2
+- Bookmarks: 4
+- Topics: Rx pricing & PBMs, competitors, regulation & policy
+
+#### Full post text
+
+```text
+UnitedHealth Group Separates Optum Rx and Optum Health
+
+Last week, UnitedHealth Group said they would carve out Optum Rx to be a standalone pharmacy benefit manager while moving their specialty, home delivery, infusion, and behavioral health pharmacy operations into Optum Health.
+
+This news follows a similar move from CVS Health, in which they decided to split off their retail drugstores, mail-order pharmacy operations, MinuteClinics, and digital health tools into a separate company that will be publicly traded, called CVS Pharmacy.
+
+These moves are a response to legislative scrutiny, which was seeking to break up the vertically integrated healthcare conglomerates who control more than 80% of the industry.
+
+This change will begin in January 2027, with the PBM Optum Rx operating on its own while pharmacies move into another division.
+```
+
+### Rank 2 · @investseekers
+
+- Author: @investseekers
+- Link: https://x.com/investseekers/status/2135750684377072098
+- Date (ICT): 2026-12-23 21:53 ICT
+- Likes: 12
+- Reposts: 0
+- Bookmarks: 1
+- Topics: competitors, GLP-1 & DTC, telehealth
+
+#### Full post text
+
+```text
+Telehealth executives highlight the importance of $NVO 's Glemway launch
+
+Beyond $HIMS , Ro, and Noom, Glemway will also be available through $LFMD  and Push Health, further expanding its reach across the US telehealth market.
+
+Several telehealth executives have shared their perspectives on the launch, highlighting both the innovation behind the treatment and Novo Nordisk's approach to patient access.
+
+Andrew Dudum, co-founder and CEO of Hims & Hers:
+
+"The way breakthrough medication reaches people is changing for the better, and we're proud to work with Novo as they lead the industry in prioritizing access for people everywhere."
+
+Zach Reitano, co-founder and CEO of Ro, believes Novo Nordisk's decision to make Glemway available through its platform:
+
+"Shows their innovation does not stop at inventing new medicine but extends to how their medicine reaches patients."
+
+Meanwhile, LifeMD CEO Justin Schreiber describes Glemway as "an important step forward in obesity care," highlighting its potential appeal to both new patients and those already receiving GLP-1 treatments who are considering their next treatment option.
+
+The growing number of telehealth platforms offering Glemway illustrates how direct-to-patient distribution is becoming an increasingly important part of Novo Nordisk's commercial strategy in the US.
+```
+
+### Rank 3 · @100janovicpharm
+
+- Author: @100janovicpharm
+- Link: https://x.com/100janovicpharm/status/2135822873608503635
+- Date (ICT): 2026-12-24 02:40 ICT
+- Likes: 17
+- Reposts: 3
+- Bookmarks: 3
+- Topics: GLP-1 & DTC, Rx pricing & PBMs, cash-pay pharmacy
+
+#### Full post text
+
+```text
+Obesity Battle #2: Glemway ($NVO ) vs Zepbound ($LLY ).
+ Idea from @ManOnThePen 🙏
+
+Same result on the scale. Very different price.
+
+Weight loss, if taken as prescribed:
+Glemway: 22.7%
+Zepbound: 22.5%
+
+Rough math, self-pay maintenance dose:
+Glemway: $299 a month → ~$13 per 1% lost
+Zepbound: $449 a month → ~$20 per 1% lost
+
+Doctor's view: price wins the first prescription. Track record and supply win the next ones. Zepbound has been used since 2023. Glemway is brand new.
+
+Final score: Zepbound 2, Glemway 1, tie 2.
+
+Would you switch for $150 a month less? 
+
+NFA.
+```
+
+### Rank 4 · @Krysia830073
+
+- Author: @Krysia830073
+- Link: https://x.com/Krysia830073/status/2135525439879962876
+- Date (ICT): 2026-12-23 06:58 ICT
+- Likes: 8
+- Reposts: 1
+- Bookmarks: 2
+- Topics: regulation & policy, telehealth
+
+#### Full post text
+
+```text
+🇺🇸 HHS Finalises Peptide Compounding Policy; But What About 503B Facilities and Licensed Physicians?
+
+On 22 December 2026, HHS announced its final enforcement discretion policy covering six peptides, with Federal Register publication scheduled for 23 December:
+BPC-157
+Epitalon
+KPV
+MOTS-c
+Semax
+TB-500
+
+Whilst the six peptides remain unchanged from October, the final policy narrows who is covered and introduces more detailed requirements for manufacturers, testing laboratories and compounding pharmacies.
+
+Who is covered?
+The October policy explicitly included state-licensed pharmacies, federal facilities and licensed physicians. The December policy refers only to state-licensed pharmacies.
+503A pharmacies remain covered.
+503B outsourcing facilities remain outside the policy.
+Licensed physicians and federal facilities are no longer expressly covered when compounding independently.
+
+HHS hasn't explained this change in the final policy or accompanying notice.
+
+What else has changed?
+Testing laboratories: Explicit expectations for ISO 17025 accreditation, FDA inspection history and compliance with applicable cGMP laboratory requirements.
+
+Manufacturers: Evidence of cGMP compliance based on inspections by the FDA or a recognised authority.
+
+Repackers and resellers: More detailed manufacturer verification, including identity testing of each lot in the US before distribution and provision of the unaltered original COA.
+
+Telehealth platforms: Pharmacies must identify the platforms offering their compounded products in twice-yearly reports.
+
+Product labelling: Expanded requirements identifying the original API manufacturer, compounder and product batch.
+
+Adverse events: More detailed reporting and investigation procedures, with records retained for ten years.
+
+The final policy provides greater regulatory clarity but doesn't permanently add these six peptides to the 503A bulks list or constitute FDA approval.
+
+HHS is maintaining conditional access to these peptides while narrowing who can compound them under the policy and tightening oversight of the pharmaceutical supply chain.
+
+Sources:
+https://t.co/1VnupF6o3z
+```
+
+### Rank 5 · @TravisHoium
+
+- Author: @TravisHoium
+- Link: https://x.com/TravisHoium/status/2135557704487759879
+- Date (ICT): 2026-12-23 09:06 ICT
+- Likes: 63
+- Reposts: 3
+- Bookmarks: 8
+- Topics: GLP-1 & DTC, competitors, regulation & policy
+
+#### Full post text
+
+```text
+So, early in 2026, @wearehims got in trouble for over-subscribing compounded GLP-1s and launching a compounded GLP-1 pill.
+
+In December 2026, @joinfridays, @superpower, Science & Co, Embody, and on and on are selling semaglutide and tirzepatide willy-nilly and we don't care? 
+
+I don't get it. @novonordisk @EliLillyandCo @FDA
+```
+
+### Rank 6 · @DrTomsLens
+
+- Author: @DrTomsLens
+- Link: https://x.com/DrTomsLens/status/2135810926389428616
+- Date (ICT): 2026-12-24 01:53 ICT
+- Likes: 25
+- Reposts: 3
+- Bookmarks: 4
+- Topics: competitors, telehealth, cash-pay pharmacy
+
+#### Full post text
+
+```text
+I think $HIMS has one huge, underrated competitive advantage over its private competitors: 
+
+None of them have been slapped hard in the face by public markets, or slapped at all.
+
+For these private DTC pharmacies, it’s been all sunshine and rainbows so far. 
+
+No public scrutiny, nobody grilling them on marketing spend, CAC, or retention, no angry short sellers, no brutal drawdowns, and no timeline telling them every day that the whole business is junk, that Apple, Lilly, and Novo are clueless, that they have no moat, and that they’re going to zero. 
+
+And my favorite part of it all: a few months ago, these guys even paraded out a two person telehealth business they said was going to disrupt Hims. Don’t know what happened to them, haven’t heard a word since.
+
+Back to Hims: taking those hits early hardens a business fast and forces a culture of excellence obsessed with the customer. At this point, the only way for Hims to reaccelerate and win the market back is to simply be better than everyone else. Even incrementally, because at this scale, with low switching costs, a tiny edge in value per dollar can translate into exponentially more adoption.
+
+And for Hims, this is no longer optional. It’s probably a matter of survival, or at least of returning any value to shareholders. They raised zero coupon convertibles in 2025 and 2026 to accelerate the buildout, and the last thing you want heading into maturity is a depressed stock forcing you to pay cash out of pocket or refinance on ugly terms.
+
+So I think the company now leaves no stone unturned in its quest for excellence:
+
+• Building an AI native care platform
+
+• Collecting biomarker data, tracking patient outcomes, and pulling in external data from Apple Health (and eventually maybe Garmin, Oura, and Whoop)
+
+• Bringing world class branded medicine onto the platform: Novo’s Wegovy (pen and pill), Ozempic (injectable and pill), and newly approved Glemway, plus Lilly’s Zepbound and Foundayo
+
+• Launching Peptides+ with US compounded treatments while building a vertically integrated American peptide supply chain, including its own manufacturing facility to synthesize raw ingredients domestically
+
+• Rolling out better delivery formats to boost adherence and retention, like last week’s daily tropical tadalafil gummy, US exclusive oral sildenafil spray, and Headstart daily hair chew
+
+• Translating the latest medical research straight into care (see CMO Anant Vinjamoori’s latest post on injectable L carnitine for testosterone and male fertility)
+
+• Improving distribution, customer service, and increasingly personalizing care to each individual
+
+Put very simply, the game now is: better patient outcomes and value per dollar. Better than anyone else.
+```
+
+### Rank 7 · @ironDPC
+
+- Author: @ironDPC
+- Link: https://x.com/ironDPC/status/2135470744863654131
+- Date (ICT): 2026-12-23 03:21 ICT
+- Likes: 8
+- Reposts: 1
+- Bookmarks: 0
+- Topics: employer benefits, Rx pricing & PBMs, regulation & policy
+
+#### Full post text
+
+```text
+Credit where it is due: codifying hospital price transparency and forcing PBMs and third-party administrators to hand employers their claims data are steps in the right direction.
+
+Calling this bill "better healthcare for every American" is not.
+
+Look at what Congress actually passed in the Health Care Extenders and Improvement Act:
+
+The hospital transparency rules do not even take effect until 2028, and the insurer and employer data rules wait until 2029 after more than half of hospitals still are not fully compliant with rules written in 2021.
+
+Doctors get another one-year 2.365% Medicare payment patch instead of permanent reform. Rural hospitals and clinics get another one-year extension. Medicare Advantage prior-authorization reform waits until 2029.
+
+And nothing in this bill lowers a single working family's monthly health insurance premium, deductible, or copay.
+
+Both parties are stuck. The left wants Medicare for All, and Washington Republicans keep passing temporary patches that leave the insurance-hospital cartel completely intact.
+
+Clinicians need to lead a real third path. That is why we drafted the Florida Direct Care and Catastrophic Health Freedom Act a clean two-lane system that actually fixes the incentives:
+
+Lane 1: Direct care for routine medicine. Patients pay clinicians directly through Direct Primary Care and cash-pay clinics at posted prices, funded by Direct Care Accounts and federal HSAs (which can finally pair with DPC as of January 2026). Hospitals and local imaging centers post binding cash prices, and state wholesale pharmacies cut out PBM markups with international reference pricing for brand-name drugs.
+
+Lane 2: True catastrophic insurance. Insurance goes back to what it was meant to be—a simple, low-cost plan (targeting $150 a month for an adult with $0 deductible and $0 coinsurance) covering emergency care, surgery, and cancer, not routine checkups.
+
+Pair that with clinician-run hospitals governed by physicians and physician associates, plus real ER triage that screens every patient and redirects non-emergencies to cash-pay urgent care or DPC.
+
+Americans do not need another round of 2029 effective dates and one-year Medicare patches. We need to go direct and build a new system.
+
+@Dr_Haridopolos @MikeHaridopolos @BrianHodgers @MarshallRawson @AAPAorg
+```
+
+### Rank 8 · @kpharmd12
+
+- Author: @kpharmd12
+- Link: https://x.com/kpharmd12/status/2135556154860183568
+- Date (ICT): 2026-12-23 09:00 ICT
+- Likes: 74
+- Reposts: 19
+- Bookmarks: 2
+- Topics: Rx pricing & PBMs, employer benefits
+
+#### Full post text
+
+```text
+Pharmacy reimbursements for identical medications should be identical across all retail, mail order, and specialty pharmacies. 
+
+Shouldn’t matter if it’s commercial insurance, Medicare, Medicaid, Tricare, self-insured employer based insurance, etc. 
+
+No more “preferred pharmacy” bullshit. 
+
+If I’m dispensing 90 days of atorvastatin, I should be expected to be paid the same as the big box pharmacy down the road or the mail order pharmacy 2 states away. 
+
+It would eliminate all insurance/PBM self-dealing. 
+
+Once we have reimbursement neutrality across the board, then patients can really have the deciding factor of which pharmacy they want to patronize. 
+
+Truly survival of the fittest, so to speak, as the pharmacies who are truly taking care of their patients the best through superior customer service ultimately win the business.
+```
+
+### Rank 9 · @costplusdrugs
+
+- Author: @costplusdrugs
+- Link: https://x.com/costplusdrugs/status/2135516254001652204
+- Date (ICT): 2026-12-23 06:22 ICT
+- Likes: 23
+- Reposts: 4
+- Bookmarks: 2
+- Topics: cash-pay pharmacy, competitors, Rx pricing & PBMs
+
+#### Full post text
+
+```text
+🎁 Unwrapping more savings just in time for the holidays!
+
+We've dropped the price of Travoprost (BAK Free) 0.004% (generic for Travatan Z) by 34%, bringing a 5mL bottle down to $18.42!
+https://t.co/huHfaLaog1
+
+Lower prescription prices are something worth celebrating all year long.
+
+🔎 Search your medications at https://t.co/kbxsGxcATV
+
+Valid prescription required.
+```
+
+### Rank 10 · @SerrahL
+
+- Author: @SerrahL
+- Link: https://x.com/SerrahL/status/2135474037782675963
+- Date (ICT): 2026-12-23 03:34 ICT
+- Likes: 9
+- Reposts: 3
+- Bookmarks: 9
+- Topics: AI & distribution
+
+#### Full post text
+
+```text
+US health plan AI sits on a ~$168B administrative cost base, and right now, legacy rules engines still carry most of the workload.
+
+By 2030, I believe point solutions collapse into two core bundles:
+
+Clinical intelligence: Chart review, quality reporting, and care gap closure merge into one continuous stack.
+
+Pre-pay financial operations: Prior authorization, claims adjudication, and payment integrity converge before dollars ever leave the door.
+
+The winners won't sell another standalone workflow tool. They'll own the merged stack.
+
+Those of you working in this space, what do you think?
+```
 
 ## 2026-12-23
 
