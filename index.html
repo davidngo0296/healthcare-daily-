@@ -415,6 +415,8 @@ a:focus-visible, select:focus-visible {
   .post, .panel { box-shadow: none; }
 }
 
+    html.js[data-day="2026-12-25"] .day-panel { display: none; }
+    html.js[data-day="2026-12-25"] #day-2026-12-25 { display: block; }
     html.js[data-day="2026-12-24"] .day-panel { display: none; }
     html.js[data-day="2026-12-24"] #day-2026-12-24 { display: block; }
     html.js[data-day="2026-12-23"] .day-panel { display: none; }
@@ -456,7 +458,8 @@ a:focus-visible, select:focus-visible {
             <div class="picker">
               <label for="day-picker">Select a day</label>
               <select id="day-picker">
-              <option value="2026-12-24" selected>2026-12-24 · 10 posts</option>
+              <option value="2026-12-25" selected>2026-12-25 · 10 posts</option>
+              <option value="2026-12-24">2026-12-24 · 10 posts</option>
               <option value="2026-12-23">2026-12-23 · 10 posts</option>
               <option value="2026-12-22">2026-12-22 · 10 posts</option>
               <option value="2026-12-21">2026-12-21 · 10 posts</option>
@@ -467,7 +470,8 @@ a:focus-visible, select:focus-visible {
             </div>
           <nav class="day-nav" aria-label="Archived days">
             <ul>
-            <li><a href="#day-2026-12-24" data-day-link="2026-12-24" aria-current="date">2026-12-24 · 10 posts</a></li>
+            <li><a href="#day-2026-12-25" data-day-link="2026-12-25" aria-current="date">2026-12-25 · 10 posts</a></li>
+            <li><a href="#day-2026-12-24" data-day-link="2026-12-24">2026-12-24 · 10 posts</a></li>
             <li><a href="#day-2026-12-23" data-day-link="2026-12-23">2026-12-23 · 10 posts</a></li>
             <li><a href="#day-2026-12-22" data-day-link="2026-12-22">2026-12-22 · 10 posts</a></li>
             <li><a href="#day-2026-12-21" data-day-link="2026-12-21">2026-12-21 · 10 posts</a></li>
@@ -476,7 +480,7 @@ a:focus-visible, select:focus-visible {
             <li><a href="#day-2026-12-18" data-day-link="2026-12-18">2026-12-18 · 10 posts</a></li>
             </ul>
           </nav>
-        <p class="legend">7 days archived.</p>
+        <p class="legend">8 days archived.</p>
       </section>
       <section class="panel" aria-labelledby="cal-heading">
         <h2 id="cal-heading">Calendar</h2>
@@ -489,7 +493,7 @@ a:focus-visible, select:focus-visible {
               <tr><td class="is-out"></td><td class="is-out"></td><td><span class="cal-day">1</span></td><td><span class="cal-day">2</span></td><td><span class="cal-day">3</span></td><td><span class="cal-day">4</span></td><td><span class="cal-day">5</span></td></tr>
               <tr><td><span class="cal-day">6</span></td><td><span class="cal-day">7</span></td><td><span class="cal-day">8</span></td><td><span class="cal-day">9</span></td><td><span class="cal-day">10</span></td><td><span class="cal-day">11</span></td><td><span class="cal-day">12</span></td></tr>
               <tr><td><span class="cal-day">13</span></td><td><span class="cal-day">14</span></td><td><span class="cal-day">15</span></td><td><span class="cal-day">16</span></td><td><span class="cal-day">17</span></td><td><a class="cal-day has-posts" href="#day-2026-12-18" data-day-link="2026-12-18" aria-label="December 18, 2026, has a top 10 list">18</a></td><td><a class="cal-day has-posts" href="#day-2026-12-19" data-day-link="2026-12-19" aria-label="December 19, 2026, has a top 10 list">19</a></td></tr>
-              <tr><td><a class="cal-day has-posts" href="#day-2026-12-20" data-day-link="2026-12-20" aria-label="December 20, 2026, has a top 10 list">20</a></td><td><a class="cal-day has-posts" href="#day-2026-12-21" data-day-link="2026-12-21" aria-label="December 21, 2026, has a top 10 list">21</a></td><td><a class="cal-day has-posts" href="#day-2026-12-22" data-day-link="2026-12-22" aria-label="December 22, 2026, has a top 10 list">22</a></td><td><a class="cal-day has-posts" href="#day-2026-12-23" data-day-link="2026-12-23" aria-label="December 23, 2026, has a top 10 list">23</a></td><td><a class="cal-day has-posts" href="#day-2026-12-24" data-day-link="2026-12-24" aria-current="date" aria-label="December 24, 2026, has a top 10 list">24</a></td><td><span class="cal-day">25</span></td><td><span class="cal-day">26</span></td></tr>
+              <tr><td><a class="cal-day has-posts" href="#day-2026-12-20" data-day-link="2026-12-20" aria-label="December 20, 2026, has a top 10 list">20</a></td><td><a class="cal-day has-posts" href="#day-2026-12-21" data-day-link="2026-12-21" aria-label="December 21, 2026, has a top 10 list">21</a></td><td><a class="cal-day has-posts" href="#day-2026-12-22" data-day-link="2026-12-22" aria-label="December 22, 2026, has a top 10 list">22</a></td><td><a class="cal-day has-posts" href="#day-2026-12-23" data-day-link="2026-12-23" aria-label="December 23, 2026, has a top 10 list">23</a></td><td><a class="cal-day has-posts" href="#day-2026-12-24" data-day-link="2026-12-24" aria-label="December 24, 2026, has a top 10 list">24</a></td><td><a class="cal-day has-posts" href="#day-2026-12-25" data-day-link="2026-12-25" aria-current="date" aria-label="December 25, 2026, has a top 10 list">25</a></td><td><span class="cal-day">26</span></td></tr>
               <tr><td><span class="cal-day">27</span></td><td><span class="cal-day">28</span></td><td><span class="cal-day">29</span></td><td><span class="cal-day">30</span></td><td><span class="cal-day">31</span></td><td class="is-out"></td><td class="is-out"></td></tr>
             </tbody>
           </table>
@@ -503,7 +507,344 @@ a:focus-visible, select:focus-visible {
         </style>
         <p class="noscript-note">Every archived day is expanded below, newest first, with the full text of each post.</p>
       </noscript>
-        <section class="day-panel is-selected" id="day-2026-12-24" data-date="2026-12-24">
+        <section class="day-panel is-selected" id="day-2026-12-25" data-date="2026-12-25">
+          <header class="day-header">
+            <h2><time datetime="2026-12-25">2026-12-25</time></h2>
+            <p class="day-count">10 posts</p>
+            <p class="day-files"><a href="days/2026-12-25.html">Day page</a><a href="days/2026-12-25.md">Day markdown</a></p>
+          </header>
+          <div class="post-list">
+        <article class="post" id="post-2026-12-25-rank-1" data-rank="1" data-author="@jbm_1992" data-likes="90" data-reposts="6" data-bookmarks="20">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">1</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/jbm_1992/status/2135773635881132170">@jbm_1992</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-23T23:24:00+07:00">2026-12-23 23:24 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/jbm_1992/status/2135773635881132170">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/jbm_1992/status/2135773635881132170">https://x.com/jbm_1992/status/2135773635881132170</a></p>
+          <ul class="metrics">
+            <li><strong>90</strong> likes</li>
+            <li><strong>6</strong> reposts</li>
+            <li><strong>20</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>competitors</li>
+            <li>telehealth</li>
+            <li>GLP-1 &amp; DTC</li>
+          </ul>
+          <div class="post-text">A lot of people keep telling me $HIMS has no moat because Ro just raised $2B and sells the same GLP-1s.
+
+Just look at what both companies actually shipped in the last 30 days.
+
+Yes, both added Novo's newly approved Glemway, and $HIMS also made Lilly's Zepbound and Foundayo live on its platform. On branded weight-loss access, they are in the same place.
+
+After that, the gap is huge. Ro's big moves were securing up to $2B from General Catalyst to fund customer acquisition and launching a Mindy Kaling ad campaign. In the exact same month, $HIMS launched a daily ED gummy, an exclusive US oral ED spray, a preventative hair chew, Apple Health syncing for weight-loss patients, Peptides+, and new UK offerings in testosterone and women's health.
+
+That difference tells you a lot about the business models. If you only sell branded GLP-1s, you are fighting pharma on margins and paying up for ads to win a customer who might churn as soon as they stop the drug. Raising $2B to buy customers doesn't fix that.
+
+$HIMS is building a multi-condition health membership where your data follows you across categories. Every new format and vertical gives an existing member another reason to stay, raises lifetime value, and lets them bring in customers through several entry points instead of fighting over the same GLP-1 ad clicks.</div>
+        </article>
+        <article class="post" id="post-2026-12-25-rank-2" data-rank="2" data-author="@cpgwire" data-likes="36" data-reposts="1" data-bookmarks="15">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">2</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/cpgwire/status/2136174972775096690">@cpgwire</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-25T01:59:00+07:00">2026-12-25 01:59 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/cpgwire/status/2136174972775096690">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/cpgwire/status/2136174972775096690">https://x.com/cpgwire/status/2136174972775096690</a></p>
+          <ul class="metrics">
+            <li><strong>36</strong> likes</li>
+            <li><strong>1</strong> reposts</li>
+            <li><strong>15</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>competitors</li>
+            <li>telehealth</li>
+            <li>AI &amp; distribution</li>
+          </ul>
+          <div class="post-text">NOHO, a fully integrated peptide care platform, secured $20M in seed funding led by 8VC and Diffusion.
+
+Verified Capital, Elad Gil, K5 Global, and Next Ventures also participated in the round.
+
+Co-founded by Matt Mazzeo &amp; Tina Wu, MD, MBA, NOHO offers consumers an end-to-end experience, including licensed clinicians, its own flagship pharmacy, and AI-enabled software.
+
+Hims &amp; Hers entered the peptides category in November, and several other startups in the space recently raised funding:
+
+- System raised $20M
+- Feel Peptides secured $3M
+- Protocole raised $6M</div>
+        </article>
+        <article class="post" id="post-2026-12-25-rank-3" data-rank="3" data-author="@10foldinvestor" data-likes="149" data-reposts="8" data-bookmarks="16">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">3</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/10foldinvestor/status/2135724415157440843">@10foldinvestor</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-23T20:09:00+07:00">2026-12-23 20:09 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/10foldinvestor/status/2135724415157440843">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/10foldinvestor/status/2135724415157440843">https://x.com/10foldinvestor/status/2135724415157440843</a></p>
+          <ul class="metrics">
+            <li><strong>149</strong> likes</li>
+            <li><strong>8</strong> reposts</li>
+            <li><strong>16</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>competitors</li>
+            <li>telehealth</li>
+            <li>GLP-1 &amp; DTC</li>
+          </ul>
+          <div class="post-text">$HIMS is already approaching $100M in annualized revenue from testosterone care alone. They only entered that market in 2025.
+
+More than half of their US revenue in Q3 came from products other than GLP 1 medications. Now they have testosterone, peptides, menopause care and blood testing all growing on the same platform.
+
+With nearly 2.8M subscribers already, imagine how much more revenue Hims could generate from its existing customers as these newer businesses mature. There's a lot more to Hims than weight loss.</div>
+        </article>
+        <article class="post" id="post-2026-12-25-rank-4" data-rank="4" data-author="@giandoserra" data-likes="34" data-reposts="4" data-bookmarks="1">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">4</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/giandoserra/status/2135733169173209237">@giandoserra</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-23T20:44:00+07:00">2026-12-23 20:44 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/giandoserra/status/2135733169173209237">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/giandoserra/status/2135733169173209237">https://x.com/giandoserra/status/2135733169173209237</a></p>
+          <ul class="metrics">
+            <li><strong>34</strong> likes</li>
+            <li><strong>4</strong> reposts</li>
+            <li><strong>1</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>regulation &amp; policy</li>
+            <li>telehealth</li>
+            <li>competitors</li>
+          </ul>
+          <div class="post-text">🚨 BREAKING: $HIMS
+
+HHS has released its final peptide policy, confirming the inclusion of BPC-157 and TB-500 acetate and explicitly addressing telehealth platforms.
+
+A major regulatory milestone for Peptides+ heading into 2027.
+
+Enforcement discretion, not FDA approval. Bullish. https://t.co/TngyT5sMax</div>
+        </article>
+        <article class="post" id="post-2026-12-25-rank-5" data-rank="5" data-author="@PharmaWireNews" data-likes="7" data-reposts="1" data-bookmarks="2">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">5</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/PharmaWireNews/status/2136024090695671817">@PharmaWireNews</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-24T16:00:00+07:00">2026-12-24 16:00 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/PharmaWireNews/status/2136024090695671817">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/PharmaWireNews/status/2136024090695671817">https://x.com/PharmaWireNews/status/2136024090695671817</a></p>
+          <ul class="metrics">
+            <li><strong>7</strong> likes</li>
+            <li><strong>1</strong> reposts</li>
+            <li><strong>2</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>Rx pricing &amp; PBMs</li>
+            <li>regulation &amp; policy</li>
+          </ul>
+          <div class="post-text">Massachusetts' first pharmacy benefit manager (PBM) transparency report found the data too unreliable to use for anything beyond profiling the market. The state's Center for Health Information and Analysis collected 2024 data from 42 licensed PBMs, and nearly every one had to resubmit at least once.
+
+CVS $CVS (Caremark), Cigna $CI (Express Scripts) and UnitedHealth $UNH (Optum Rx) together covered 92.4% of commercial member months, with Caremark alone at 57.3%. Spread pricing came back negative in aggregate for Caremark and Optum Rx, which is inconsistent with how the practice works, and the three largest PBMs reported $0 in administrative fees from plans before acknowledging such fees exist.
+https://t.co/VTFRQ19ahv</div>
+        </article>
+        <article class="post" id="post-2026-12-25-rank-6" data-rank="6" data-author="@techtoby__" data-likes="71" data-reposts="2" data-bookmarks="51">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">6</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/techtoby__/status/2135834605936607455">@techtoby__</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-24T03:27:00+07:00">2026-12-24 03:27 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/techtoby__/status/2135834605936607455">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/techtoby__/status/2135834605936607455">https://x.com/techtoby__/status/2135834605936607455</a></p>
+          <ul class="metrics">
+            <li><strong>71</strong> likes</li>
+            <li><strong>2</strong> reposts</li>
+            <li><strong>51</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>cash-pay pharmacy</li>
+            <li>competitors</li>
+            <li>telehealth</li>
+          </ul>
+          <div class="post-text">I have no idea why men waste their money on companies like Hims, Voy etc
+
+You can buy everything from an Online Pharmacy for at minimum 50% cheaper or just speak to a Private GP for a prescription 
+
+Marketing is preying on peoples lack of ability to do basic research 
+
+All the Hairloss stuff, TRT etc is way, way cheaper elsewhere</div>
+        </article>
+        <article class="post" id="post-2026-12-25-rank-7" data-rank="7" data-author="@arthritisfinger" data-likes="47" data-reposts="2" data-bookmarks="1">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">7</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/arthritisfinger/status/2135759924500070898">@arthritisfinger</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-23T22:30:00+07:00">2026-12-23 22:30 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/arthritisfinger/status/2135759924500070898">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/arthritisfinger/status/2135759924500070898">https://x.com/arthritisfinger/status/2135759924500070898</a></p>
+          <ul class="metrics">
+            <li><strong>47</strong> likes</li>
+            <li><strong>2</strong> reposts</li>
+            <li><strong>1</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>competitors</li>
+            <li>telehealth</li>
+            <li>AI &amp; distribution</li>
+          </ul>
+          <div class="post-text">$HIMS just made a great move with Apple Health.
+
+For anyone unfamiliar: Apple Health collects health and fitness data from your iPhone, Apple Watch and connected apps.
+
+Hims customers can now share 8 metrics, including steps, activity, sleep and weight directly with their care team.
+
+Think about that for a second.
+
+More data. More context. Better personalization. A much deeper understanding of each customer.
+
+This is how you build a healthcare platform, not just an online pharmacy.
+
+And I think we’re still early.</div>
+        </article>
+        <article class="post" id="post-2026-12-25-rank-8" data-rank="8" data-author="@HEALTHCOSTtruth" data-likes="6" data-reposts="2" data-bookmarks="4">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">8</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/HEALTHCOSTtruth/status/2135769039481733262">@HEALTHCOSTtruth</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-23T23:06:00+07:00">2026-12-23 23:06 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/HEALTHCOSTtruth/status/2135769039481733262">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/HEALTHCOSTtruth/status/2135769039481733262">https://x.com/HEALTHCOSTtruth/status/2135769039481733262</a></p>
+          <ul class="metrics">
+            <li><strong>6</strong> likes</li>
+            <li><strong>2</strong> reposts</li>
+            <li><strong>4</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>employer benefits</li>
+            <li>cash-pay pharmacy</li>
+          </ul>
+          <div class="post-text">After 30 years, there’s not enough time to tell you but… show me a broker that:
+1.  gets paid by the employer and not the insurance company - flat fee and not commission 
+2.  Will accept fiduciary liability for decisions made 
+3.  Can tell an employer what % of Medicare any given hospital charges the insurance companies
+4.  Can carve out DPC, cash pay alternatives, independent imaging, independent labs, independent ASCs and be able to include steerage to those facilities in the plan document. 
+5.  Never uses the words “PPO discounts”
+6.  Doesn’t make more money when premiums go up. 
+
+Show me a broker like that and I may partially change my mind.</div>
+        </article>
+        <article class="post" id="post-2026-12-25-rank-9" data-rank="9" data-author="@HeyMaxJustice" data-likes="1" data-reposts="0" data-bookmarks="1">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">9</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/HeyMaxJustice/status/2135539433328070916">@HeyMaxJustice</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-23T07:54:00+07:00">2026-12-23 07:54 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/HeyMaxJustice/status/2135539433328070916">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/HeyMaxJustice/status/2135539433328070916">https://x.com/HeyMaxJustice/status/2135539433328070916</a></p>
+          <ul class="metrics">
+            <li><strong>1</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>1</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>regulation &amp; policy</li>
+            <li>Rx pricing &amp; PBMs</li>
+            <li>employer benefits</li>
+          </ul>
+          <div class="post-text">Believe it or not, Congress actually accomplished something bipartisan on the Sunday before Christmas.
+
+The Health Care Extenders and Improvement Act includes several meaningful healthcare reforms that deserve more attention:
+
+▪️ Greater hospital and insurance company price transparency.
+
+▪️ Access for employers to their own health plan claims data.
+
+▪️ Reforms to Medicare Advantage prior authorization.
+
+▪️ A ban on PBM spread pricing in Medicaid.
+
+▪️ Greater competition in the prescription drug market.
+
+▪️ Protection against scheduled Medicare physician payment cuts.
+
+I’m particularly encouraged by the transparency provisions.
+
+It’s absurd that Americans are expected to be responsible healthcare consumers while being denied access to the information necessary to make informed purchasing decisions.
+
+And employers shouldn’t have to fight insurance companies to obtain data about healthcare claims they’re paying for.
+
+Will this legislation fix our broken healthcare system? Absolutely not.
+
+Will it give patients and employers more tools to hold the healthcare industry accountable? Potentially.
+
+The real test will be implementation and enforcement.
+
+Transparency without accountability is just another administrative exercise.
+
+Source: https://t.co/xt7RxfWgrs
+
+#Healthcare #HealthInsurance #PriceTransparancy</div>
+        </article>
+        <article class="post" id="post-2026-12-25-rank-10" data-rank="10" data-author="@5StarLabs" data-likes="4" data-reposts="0" data-bookmarks="2">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">10</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/5StarLabs/status/2136214547631603826">@5StarLabs</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-25T04:36:00+07:00">2026-12-25 04:36 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/5StarLabs/status/2136214547631603826">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/5StarLabs/status/2136214547631603826">https://x.com/5StarLabs/status/2136214547631603826</a></p>
+          <ul class="metrics">
+            <li><strong>4</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>2</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>cash-pay pharmacy</li>
+            <li>competitors</li>
+          </ul>
+          <div class="post-text">COST PLUS DRUGS | FACT CHECK
+
+Several commenters claimed that obtaining Solco tadalafil through Cost Plus Drugs was both easily achievable with a DAW 1 prescription and cheaper than my method outlined below. After repeatedly requesting verification without success, I went directly to the source.
+
+This morning, Cost Plus Drugs confirmed in writing that a specific manufacturer cannot be guaranteed, even with a DAW 1 prescription.
+
+The discussion was never about finding the cheapest generic tadalafil. It was about obtaining a specific manufacturer's product.
+
+Attached is their official written response.
+
+At Five Star Labs, we believe in independently verifying claims before accepting them as fact. We encourage everyone to do the same.</div>
+        </article>
+          </div>
+        </section>
+        <section class="day-panel" id="day-2026-12-24" data-date="2026-12-24">
           <header class="day-header">
             <h2><time datetime="2026-12-24">2026-12-24</time></h2>
             <p class="day-count">10 posts</p>
