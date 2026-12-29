@@ -415,6 +415,10 @@ a:focus-visible, select:focus-visible {
   .post, .panel { box-shadow: none; }
 }
 
+    html.js[data-day="2026-12-30"] .day-panel { display: none; }
+    html.js[data-day="2026-12-30"] #day-2026-12-30 { display: block; }
+    html.js[data-day="2026-12-27"] .day-panel { display: none; }
+    html.js[data-day="2026-12-27"] #day-2026-12-27 { display: block; }
     html.js[data-day="2026-12-26"] .day-panel { display: none; }
     html.js[data-day="2026-12-26"] #day-2026-12-26 { display: block; }
     html.js[data-day="2026-12-25"] .day-panel { display: none; }
@@ -460,7 +464,9 @@ a:focus-visible, select:focus-visible {
             <div class="picker">
               <label for="day-picker">Select a day</label>
               <select id="day-picker">
-              <option value="2026-12-26" selected>2026-12-26 · 10 posts</option>
+              <option value="2026-12-30" selected>2026-12-30 · 10 posts</option>
+              <option value="2026-12-27">2026-12-27 · 10 posts</option>
+              <option value="2026-12-26">2026-12-26 · 10 posts</option>
               <option value="2026-12-25">2026-12-25 · 10 posts</option>
               <option value="2026-12-24">2026-12-24 · 10 posts</option>
               <option value="2026-12-23">2026-12-23 · 10 posts</option>
@@ -473,7 +479,9 @@ a:focus-visible, select:focus-visible {
             </div>
           <nav class="day-nav" aria-label="Archived days">
             <ul>
-            <li><a href="#day-2026-12-26" data-day-link="2026-12-26" aria-current="date">2026-12-26 · 10 posts</a></li>
+            <li><a href="#day-2026-12-30" data-day-link="2026-12-30" aria-current="date">2026-12-30 · 10 posts</a></li>
+            <li><a href="#day-2026-12-27" data-day-link="2026-12-27">2026-12-27 · 10 posts</a></li>
+            <li><a href="#day-2026-12-26" data-day-link="2026-12-26">2026-12-26 · 10 posts</a></li>
             <li><a href="#day-2026-12-25" data-day-link="2026-12-25">2026-12-25 · 10 posts</a></li>
             <li><a href="#day-2026-12-24" data-day-link="2026-12-24">2026-12-24 · 10 posts</a></li>
             <li><a href="#day-2026-12-23" data-day-link="2026-12-23">2026-12-23 · 10 posts</a></li>
@@ -484,7 +492,7 @@ a:focus-visible, select:focus-visible {
             <li><a href="#day-2026-12-18" data-day-link="2026-12-18">2026-12-18 · 10 posts</a></li>
             </ul>
           </nav>
-        <p class="legend">9 days archived.</p>
+        <p class="legend">11 days archived.</p>
       </section>
       <section class="panel" aria-labelledby="cal-heading">
         <h2 id="cal-heading">Calendar</h2>
@@ -497,8 +505,8 @@ a:focus-visible, select:focus-visible {
               <tr><td class="is-out"></td><td class="is-out"></td><td><span class="cal-day">1</span></td><td><span class="cal-day">2</span></td><td><span class="cal-day">3</span></td><td><span class="cal-day">4</span></td><td><span class="cal-day">5</span></td></tr>
               <tr><td><span class="cal-day">6</span></td><td><span class="cal-day">7</span></td><td><span class="cal-day">8</span></td><td><span class="cal-day">9</span></td><td><span class="cal-day">10</span></td><td><span class="cal-day">11</span></td><td><span class="cal-day">12</span></td></tr>
               <tr><td><span class="cal-day">13</span></td><td><span class="cal-day">14</span></td><td><span class="cal-day">15</span></td><td><span class="cal-day">16</span></td><td><span class="cal-day">17</span></td><td><a class="cal-day has-posts" href="#day-2026-12-18" data-day-link="2026-12-18" aria-label="December 18, 2026, has a top 10 list">18</a></td><td><a class="cal-day has-posts" href="#day-2026-12-19" data-day-link="2026-12-19" aria-label="December 19, 2026, has a top 10 list">19</a></td></tr>
-              <tr><td><a class="cal-day has-posts" href="#day-2026-12-20" data-day-link="2026-12-20" aria-label="December 20, 2026, has a top 10 list">20</a></td><td><a class="cal-day has-posts" href="#day-2026-12-21" data-day-link="2026-12-21" aria-label="December 21, 2026, has a top 10 list">21</a></td><td><a class="cal-day has-posts" href="#day-2026-12-22" data-day-link="2026-12-22" aria-label="December 22, 2026, has a top 10 list">22</a></td><td><a class="cal-day has-posts" href="#day-2026-12-23" data-day-link="2026-12-23" aria-label="December 23, 2026, has a top 10 list">23</a></td><td><a class="cal-day has-posts" href="#day-2026-12-24" data-day-link="2026-12-24" aria-label="December 24, 2026, has a top 10 list">24</a></td><td><a class="cal-day has-posts" href="#day-2026-12-25" data-day-link="2026-12-25" aria-label="December 25, 2026, has a top 10 list">25</a></td><td><a class="cal-day has-posts" href="#day-2026-12-26" data-day-link="2026-12-26" aria-current="date" aria-label="December 26, 2026, has a top 10 list">26</a></td></tr>
-              <tr><td><span class="cal-day">27</span></td><td><span class="cal-day">28</span></td><td><span class="cal-day">29</span></td><td><span class="cal-day">30</span></td><td><span class="cal-day">31</span></td><td class="is-out"></td><td class="is-out"></td></tr>
+              <tr><td><a class="cal-day has-posts" href="#day-2026-12-20" data-day-link="2026-12-20" aria-label="December 20, 2026, has a top 10 list">20</a></td><td><a class="cal-day has-posts" href="#day-2026-12-21" data-day-link="2026-12-21" aria-label="December 21, 2026, has a top 10 list">21</a></td><td><a class="cal-day has-posts" href="#day-2026-12-22" data-day-link="2026-12-22" aria-label="December 22, 2026, has a top 10 list">22</a></td><td><a class="cal-day has-posts" href="#day-2026-12-23" data-day-link="2026-12-23" aria-label="December 23, 2026, has a top 10 list">23</a></td><td><a class="cal-day has-posts" href="#day-2026-12-24" data-day-link="2026-12-24" aria-label="December 24, 2026, has a top 10 list">24</a></td><td><a class="cal-day has-posts" href="#day-2026-12-25" data-day-link="2026-12-25" aria-label="December 25, 2026, has a top 10 list">25</a></td><td><a class="cal-day has-posts" href="#day-2026-12-26" data-day-link="2026-12-26" aria-label="December 26, 2026, has a top 10 list">26</a></td></tr>
+              <tr><td><a class="cal-day has-posts" href="#day-2026-12-27" data-day-link="2026-12-27" aria-label="December 27, 2026, has a top 10 list">27</a></td><td><span class="cal-day">28</span></td><td><span class="cal-day">29</span></td><td><a class="cal-day has-posts" href="#day-2026-12-30" data-day-link="2026-12-30" aria-current="date" aria-label="December 30, 2026, has a top 10 list">30</a></td><td><span class="cal-day">31</span></td><td class="is-out"></td><td class="is-out"></td></tr>
             </tbody>
           </table>
         <p class="legend"><span class="swatch" aria-hidden="true"></span> Date with a list</p>
@@ -511,7 +519,582 @@ a:focus-visible, select:focus-visible {
         </style>
         <p class="noscript-note">Every archived day is expanded below, newest first, with the full text of each post.</p>
       </noscript>
-        <section class="day-panel is-selected" id="day-2026-12-26" data-date="2026-12-26">
+        <section class="day-panel is-selected" id="day-2026-12-30" data-date="2026-12-30">
+          <header class="day-header">
+            <h2><time datetime="2026-12-30">2026-12-30</time></h2>
+            <p class="day-count">10 posts</p>
+            <p class="day-files"><a href="days/2026-12-30.html">Day page</a><a href="days/2026-12-30.md">Day markdown</a></p>
+          </header>
+          <div class="post-list">
+        <article class="post" id="post-2026-12-30-rank-1" data-rank="1" data-author="@investseekers" data-likes="25" data-reposts="0" data-bookmarks="1">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">1</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/investseekers/status/2137563684838817829">@investseekers</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-28T21:57:00+07:00">2026-12-28 21:57 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/investseekers/status/2137563684838817829">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/investseekers/status/2137563684838817829">https://x.com/investseekers/status/2137563684838817829</a></p>
+          <ul class="metrics">
+            <li><strong>25</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>1</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>GLP-1 &amp; DTC</li>
+            <li>competitors</li>
+          </ul>
+          <div class="post-text">Weight Watchers adds $NVO 's Glemway to its weight-loss offering
+
+Weight Watchers announced today that eligible members will be able to access Glemway (CagriSema) through its Med+ clinical program starting in early January.
+
+Tom Scales, Senior Vice President of Market Access and Public Affairs at Novo Nordisk, commented:
+
+"The availability of Glemway through collaborators like Weight Watchers helps us reach more people where they are already seeking care."
+
+Weight Watchers joins $HIMS , Ro, Noom, LifeMD, and Push Health in offering Glemway, further expanding Novo Nordisk's distribution network ahead of the broader US commercial launch in January.</div>
+        </article>
+        <article class="post" id="post-2026-12-30-rank-2" data-rank="2" data-author="@IWCoalition" data-likes="12" data-reposts="0" data-bookmarks="4">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">2</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/IWCoalition/status/2137602464501080384">@IWCoalition</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-29T00:31:00+07:00">2026-12-29 00:31 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/IWCoalition/status/2137602464501080384">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/IWCoalition/status/2137602464501080384">https://x.com/IWCoalition/status/2137602464501080384</a></p>
+          <ul class="metrics">
+            <li><strong>12</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>4</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>Rx pricing &amp; PBMs</li>
+            <li>regulation &amp; policy</li>
+          </ul>
+          <div class="post-text">UnitedHealth is turning OptumRx into a standalone PBM as scrutiny mounts. Remember: 3 PBMs (Caremark, Express Scripts and OptumRx) control about 80% of U.S. prescriptions, per the FTC. A corporate reshuffle isn't reform. https://t.co/wbHBVnML52</div>
+        </article>
+        <article class="post" id="post-2026-12-30-rank-3" data-rank="3" data-author="@PaulHFlowersJr" data-likes="0" data-reposts="0" data-bookmarks="0">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">3</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/PaulHFlowersJr/status/2138035583859445964">@PaulHFlowersJr</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-30T05:13:00+07:00">2026-12-30 05:13 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/PaulHFlowersJr/status/2138035583859445964">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/PaulHFlowersJr/status/2138035583859445964">https://x.com/PaulHFlowersJr/status/2138035583859445964</a></p>
+          <ul class="metrics">
+            <li><strong>0</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>0</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>Rx pricing &amp; PBMs</li>
+            <li>cash-pay pharmacy</li>
+          </ul>
+          <div class="post-text">A $5 copay can turn into $50.
+
+Mark Cuban says drugmakers told him PBMs threatened worse formulary spots if they sold through Cost Plus Drugs. Three PBMs handle 80% of claims, per Drug Channels.
+
+Employers, ask your PBM in writing who decides.
+
+#PBM #CostPlusDrugs</div>
+        </article>
+        <article class="post" id="post-2026-12-30-rank-4" data-rank="4" data-author="@HEALTHCOSTtruth" data-likes="18" data-reposts="2" data-bookmarks="2">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">4</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/HEALTHCOSTtruth/status/2137898989215269354">@HEALTHCOSTtruth</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-29T20:10:00+07:00">2026-12-29 20:10 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/HEALTHCOSTtruth/status/2137898989215269354">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/HEALTHCOSTtruth/status/2137898989215269354">https://x.com/HEALTHCOSTtruth/status/2137898989215269354</a></p>
+          <ul class="metrics">
+            <li><strong>18</strong> likes</li>
+            <li><strong>2</strong> reposts</li>
+            <li><strong>2</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>employer benefits</li>
+          </ul>
+          <div class="post-text">Brokers have convinced CEOs that leaving a PPO network means employees get turned away at the door.
+
+Nothing in federal law requires a self-funded health plan to rent a network.
+
+You are paying a rental fee for a "discount" off a made-up hospital price, and still paying three to five times Medicare for the same care.
+
+Ask your broker to put five of your largest claims from last year next to Medicare and local cash prices. Watch how fast the subject changes.
+
+Better yet - ask your broker what efforts they have made on your behalf to direct contract with local hospitals.
+
+The logo shouldn't determine the cost.  That's what got us where we are today with this hellthcare system.</div>
+        </article>
+        <article class="post" id="post-2026-12-30-rank-5" data-rank="5" data-author="@KVK7vAMHiKYdBU2" data-likes="3" data-reposts="1" data-bookmarks="0">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">5</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/KVK7vAMHiKYdBU2/status/2137581018509156404">@KVK7vAMHiKYdBU2</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-28T23:06:00+07:00">2026-12-28 23:06 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/KVK7vAMHiKYdBU2/status/2137581018509156404">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/KVK7vAMHiKYdBU2/status/2137581018509156404">https://x.com/KVK7vAMHiKYdBU2/status/2137581018509156404</a></p>
+          <ul class="metrics">
+            <li><strong>3</strong> likes</li>
+            <li><strong>1</strong> reposts</li>
+            <li><strong>0</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>Rx pricing &amp; PBMs</li>
+            <li>cash-pay pharmacy</li>
+            <li>regulation &amp; policy</li>
+          </ul>
+          <div class="post-text">America: Trump gave you the LOWEST drug prices for Christmas. Great gift — right? KFF checked 32 TrumpRx drugs: only 5 were lowest. 13 were the highest. Lowest. Highest. Same gift?</div>
+        </article>
+        <article class="post" id="post-2026-12-30-rank-6" data-rank="6" data-author="@LizHighleyman" data-likes="112" data-reposts="10" data-bookmarks="26">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">6</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/LizHighleyman/status/2137822573312577954">@LizHighleyman</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-29T15:06:00+07:00">2026-12-29 15:06 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/LizHighleyman/status/2137822573312577954">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/LizHighleyman/status/2137822573312577954">https://x.com/LizHighleyman/status/2137822573312577954</a></p>
+          <ul class="metrics">
+            <li><strong>112</strong> likes</li>
+            <li><strong>10</strong> reposts</li>
+            <li><strong>26</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>telehealth</li>
+            <li>Rx pricing &amp; PBMs</li>
+          </ul>
+          <div class="post-text">To be clear, the issue here isn't that PrEP isn't effective or that it's being prescribed inappropriately to ineligible people or that it's a risky intervention.
+
+Telehealth companies could offer generic TDF/FTC PrEP at cost + a nominal service fee. It wouldn't pull in the same kind of exorbitant profits, but it's still a business opportunity. In fact, a cursory web search shows some telehealth companies, like Nurx, are already doing so. Dozens of telehealth companies are providing GLP-1s this way with no 340B involvement, even though they're more legally ambiguous than PrEP.</div>
+        </article>
+        <article class="post" id="post-2026-12-30-rank-7" data-rank="7" data-author="@iedaily_" data-likes="1" data-reposts="0" data-bookmarks="0">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">7</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/iedaily_/status/2137788827779334587">@iedaily_</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-29T12:52:00+07:00">2026-12-29 12:52 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/iedaily_/status/2137788827779334587">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/iedaily_/status/2137788827779334587">https://x.com/iedaily_/status/2137788827779334587</a></p>
+          <ul class="metrics">
+            <li><strong>1</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>0</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>AI &amp; distribution</li>
+            <li>competitors</li>
+          </ul>
+          <div class="post-text">Researchers got Amazon’s health AI assistant to identify bugs in its own software and recommend fixes, the Financial Times reports.
+
+Health AI is the assistant behind One Medical and Amazon Pharmacy, helping users understand medical records, book care and manage prescriptions. https://t.co/Fav0krnAYT</div>
+        </article>
+        <article class="post" id="post-2026-12-30-rank-8" data-rank="8" data-author="@gcfmd" data-likes="10" data-reposts="4" data-bookmarks="1">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">8</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/gcfmd/status/2137945458404446393">@gcfmd</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-29T23:14:00+07:00">2026-12-29 23:14 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/gcfmd/status/2137945458404446393">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/gcfmd/status/2137945458404446393">https://x.com/gcfmd/status/2137945458404446393</a></p>
+          <ul class="metrics">
+            <li><strong>10</strong> likes</li>
+            <li><strong>4</strong> reposts</li>
+            <li><strong>1</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>cash-pay pharmacy</li>
+            <li>competitors</li>
+          </ul>
+          <div class="post-text">💊 All 4 HFrEF drug classes, delivered for $0.65/day 📦
+
+Only 18.2% of eligible US adults get quadruple therapy
+
+Cost/access shouldn't be why
+
+1️⃣ Ask for new 90-day Rxs
+2️⃣ Sign up at Cost Plus Drugs
+3️⃣ Clinician e-prescribes
+4️⃣ Check out
+
+❤️ ~114K deaths preventable/year https://t.co/wk09oFREpg</div>
+        </article>
+        <article class="post" id="post-2026-12-30-rank-9" data-rank="9" data-author="@thepinktimes" data-likes="0" data-reposts="0" data-bookmarks="0">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">9</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/thepinktimes/status/2137980632793788449">@thepinktimes</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-30T01:34:00+07:00">2026-12-30 01:34 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/thepinktimes/status/2137980632793788449">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/thepinktimes/status/2137980632793788449">https://x.com/thepinktimes/status/2137980632793788449</a></p>
+          <ul class="metrics">
+            <li><strong>0</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>0</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>cash-pay pharmacy</li>
+            <li>competitors</li>
+          </ul>
+          <div class="post-text">Mark Cuban says Cost Plus Drugs will post hormone replacement therapy inventory updates as people report trouble finding estradiol patches. https://t.co/vybFgWeiIg https://t.co/GNguo0jedQ</div>
+        </article>
+        <article class="post" id="post-2026-12-30-rank-10" data-rank="10" data-author="@marleydrug" data-likes="0" data-reposts="0" data-bookmarks="0">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">10</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/marleydrug/status/2137579963822071984">@marleydrug</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-28T23:02:00+07:00">2026-12-28 23:02 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/marleydrug/status/2137579963822071984">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/marleydrug/status/2137579963822071984">https://x.com/marleydrug/status/2137579963822071984</a></p>
+          <ul class="metrics">
+            <li><strong>0</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>0</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>GLP-1 &amp; DTC</li>
+            <li>competitors</li>
+            <li>regulation &amp; policy</li>
+          </ul>
+          <div class="post-text">The Medicare GLP-1 Bridge is a temporary federal program running through Dec. 31, 2027. Covered weight-loss medications are $50 per fill, outside your Part D plan. Not everyone qualifies.
+
+Questions? Call Marley Drug: 336-771-7672
+
+#MedicareGLP1Bridge #Medicare https://t.co/twDBtU3V3x</div>
+        </article>
+          </div>
+        </section>
+        <section class="day-panel" id="day-2026-12-27" data-date="2026-12-27">
+          <header class="day-header">
+            <h2><time datetime="2026-12-27">2026-12-27</time></h2>
+            <p class="day-count">10 posts</p>
+            <p class="day-files"><a href="days/2026-12-27.html">Day page</a><a href="days/2026-12-27.md">Day markdown</a></p>
+          </header>
+          <div class="post-list">
+        <article class="post" id="post-2026-12-27-rank-1" data-rank="1" data-author="@TelemedJustin" data-likes="0" data-reposts="0" data-bookmarks="0">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">1</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/TelemedJustin/status/2136528983793819682">@TelemedJustin</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-26T01:26:00+07:00">2026-12-26 01:26 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/TelemedJustin/status/2136528983793819682">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/TelemedJustin/status/2136528983793819682">https://x.com/TelemedJustin/status/2136528983793819682</a></p>
+          <ul class="metrics">
+            <li><strong>0</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>0</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>GLP-1 &amp; DTC</li>
+            <li>telehealth</li>
+            <li>Rx pricing &amp; PBMs</li>
+          </ul>
+          <div class="post-text">Zero markup on branded GLP-1s kills the pharmacy-margin model. Noom Med just made it their headline.
+
+They launched Glemway at $149/mo with zero markup from NovoCare, LillyDirect, or TrumpRx.
+
+When drug margin hits $0, the membership has to carry the business.</div>
+        </article>
+        <article class="post" id="post-2026-12-27-rank-2" data-rank="2" data-author="@BeyondRsrch" data-likes="0" data-reposts="0" data-bookmarks="0">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">2</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/BeyondRsrch/status/2136960246589301122">@BeyondRsrch</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-27T06:00:00+07:00">2026-12-27 06:00 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/BeyondRsrch/status/2136960246589301122">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/BeyondRsrch/status/2136960246589301122">https://x.com/BeyondRsrch/status/2136960246589301122</a></p>
+          <ul class="metrics">
+            <li><strong>0</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>0</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>regulation &amp; policy</li>
+            <li>telehealth</li>
+          </ul>
+          <div class="post-text">The temporary DEA telemedicine extension expires December 31, and audio-video prescribing does not stop on January 1.
+
+Six days from today, on January 1, 2027, the DEA's final rule on Special Registrations for Telemedicine takes effect. Instead of ending remote prescribing of controlled substances, it replaces the temporary extension with a permanent framework and a built-in transition window.
+
+Under 21 CFR 1307.42, DEA-registered clinicians may continue prescribing Schedule II through V controlled medications, including Schedule III testosterone, via two-way, real-time audio and video without a prior in-person evaluation from January 1 through August 15, 2027.
+
+A handoff is not a cutoff. The DEA expects the online Special Registration portal to open on or before June 15, 2027. Under 21 CFR 1307.43, clinicians who apply on or before August 15, 2027 may keep prescribing by audio and video while their application is pending.
+
+If you manage a Schedule III prescription through telehealth, the federal audio-video path stays open as the calendar turns.
+
+Beyond Research already does video telehealth visits for hormones, so we are compliant.</div>
+        </article>
+        <article class="post" id="post-2026-12-27-rank-3" data-rank="3" data-author="@marriagejustice" data-likes="0" data-reposts="0" data-bookmarks="0">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">3</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/marriagejustice/status/2136669330049843307">@marriagejustice</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-26T10:44:00+07:00">2026-12-26 10:44 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/marriagejustice/status/2136669330049843307">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/marriagejustice/status/2136669330049843307">https://x.com/marriagejustice/status/2136669330049843307</a></p>
+          <ul class="metrics">
+            <li><strong>0</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>0</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>employer benefits</li>
+            <li>GLP-1 &amp; DTC</li>
+            <li>cash-pay pharmacy</li>
+          </ul>
+          <div class="post-text">GLP-1 cover is shrinking.
+GLP-1 coverage for Wegovy and Zepbound is falling, WTW finds, with 53% of employers still covering weight-loss drugs as Novo Nordisk's NovoCare becomes a cash-pay route.
+https://t.co/jF22YWTBE5
+#GLP1 #Wegovy #Zepbound #HealthNews #USNews</div>
+        </article>
+        <article class="post" id="post-2026-12-27-rank-4" data-rank="4" data-author="@WhiteHouse" data-likes="5474" data-reposts="980" data-bookmarks="182">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">4</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/WhiteHouse/status/2136594041668001854">@WhiteHouse</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-26T05:44:00+07:00">2026-12-26 05:44 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/WhiteHouse/status/2136594041668001854">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/WhiteHouse/status/2136594041668001854">https://x.com/WhiteHouse/status/2136594041668001854</a></p>
+          <ul class="metrics">
+            <li><strong>5474</strong> likes</li>
+            <li><strong>980</strong> reposts</li>
+            <li><strong>182</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>Rx pricing &amp; PBMs</li>
+            <li>regulation &amp; policy</li>
+            <li>competitors</li>
+          </ul>
+          <div class="post-text">MOST FAVORED NATION meets MOST FESTIVE NATION. 🎄🇺🇸
+
+This Christmas, President Trump delivered Americans the gift of the LOWEST prescription drug prices. 🎁
+
+THANK YOU, @POTUS! https://t.co/MDSChv9S1P</div>
+        </article>
+        <article class="post" id="post-2026-12-27-rank-5" data-rank="5" data-author="@mattklucas" data-likes="1" data-reposts="0" data-bookmarks="0">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">5</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/mattklucas/status/2136695270293311932">@mattklucas</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-26T12:27:00+07:00">2026-12-26 12:27 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/mattklucas/status/2136695270293311932">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/mattklucas/status/2136695270293311932">https://x.com/mattklucas/status/2136695270293311932</a></p>
+          <ul class="metrics">
+            <li><strong>1</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>0</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>competitors</li>
+            <li>Rx pricing &amp; PBMs</li>
+            <li>AI &amp; distribution</li>
+          </ul>
+          <div class="post-text">Had the NFL game on tonight and went down a rabbit hole after reading a few @mcuban PBM posts.  I work with AI &amp;amp; data, so I linked @costplusdrugs data to 5M+ Medicaid rows.
+
+The results?  75¢ at CPD vs $9.16 through plans.  And that's just the surface... https://t.co/ZcffPcvs1L</div>
+        </article>
+        <article class="post" id="post-2026-12-27-rank-6" data-rank="6" data-author="@springpeptide" data-likes="1" data-reposts="0" data-bookmarks="0">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">6</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/springpeptide/status/2136892301104271870">@springpeptide</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-27T01:30:00+07:00">2026-12-27 01:30 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/springpeptide/status/2136892301104271870">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/springpeptide/status/2136892301104271870">https://x.com/springpeptide/status/2136892301104271870</a></p>
+          <ul class="metrics">
+            <li><strong>1</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>0</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>competitors</li>
+            <li>telehealth</li>
+            <li>GLP-1 &amp; DTC</li>
+          </ul>
+          <div class="post-text">$LLY and $HIMS, Nov 6 agreement: eligible patients can consult, get a prescription if appropriate and receive FDA-approved Lilly medicines through Hims without leaving the platform. Distribution is moving inside telehealth. Not investment advice. https://t.co/NB7XjfkKsx</div>
+        </article>
+        <article class="post" id="post-2026-12-27-rank-7" data-rank="7" data-author="@peptidesgpt" data-likes="0" data-reposts="0" data-bookmarks="0">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">7</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/peptidesgpt/status/2136307232857821296">@peptidesgpt</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-25T10:45:00+07:00">2026-12-25 10:45 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/peptidesgpt/status/2136307232857821296">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/peptidesgpt/status/2136307232857821296">https://x.com/peptidesgpt/status/2136307232857821296</a></p>
+          <ul class="metrics">
+            <li><strong>0</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>0</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>regulation &amp; policy</li>
+            <li>GLP-1 &amp; DTC</li>
+          </ul>
+          <div class="post-text">Christmas Eve wrap-up — three developments defining where GLP-1s and peptides head into 2027:
+
+• Two-track federal enforcement: HHS's final 503A peptide policy (FR Doc. 2026-26219) sets 11 strict conditions for state-licensed pharmacies compounding six named peptides (including twice-yearly telehealth platform disclosure and no RUO material), while Novo Nordisk asked the USITC (DN 3961) for a General Exclusion Order blocking unauthorized semaglutide imports across 32 respondents.
+• Observational nuance over headlines: A Danish emulated target trial (46,299 women aged 50+, Int J Cancer Dec 22) estimated a +0.82 per 100 10-year breast cancer risk difference for diabetes GLP-1s vs DPP-4i (excluding Saxenda/Wegovy), with authors noting residual confounding and improved survival.
+• Telehealth wrapper price war: Noom launched Glemway orders (shipping Dec 30) at $29 first month then $39/mo for care + GLP-1 Companion, bundling a free Noom Band in early 2027.
+
+Wishing everyone a safe, restful Christmas Eve. Back with verified primary-source data tomorrow.
+
+Source: HHS FR Doc. 2026-26219; USITC DN 3961; Int J Cancer (PMID 43226450); Noom Release (Dec 22, 2026)</div>
+        </article>
+        <article class="post" id="post-2026-12-27-rank-8" data-rank="8" data-author="@HeyMaxJustice" data-likes="11" data-reposts="3" data-bookmarks="2">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">8</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/HeyMaxJustice/status/2136586530818818144">@HeyMaxJustice</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-26T05:14:00+07:00">2026-12-26 05:14 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/HeyMaxJustice/status/2136586530818818144">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/HeyMaxJustice/status/2136586530818818144">https://x.com/HeyMaxJustice/status/2136586530818818144</a></p>
+          <ul class="metrics">
+            <li><strong>11</strong> likes</li>
+            <li><strong>3</strong> reposts</li>
+            <li><strong>2</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>employer benefits</li>
+            <li>Rx pricing &amp; PBMs</li>
+          </ul>
+          <div class="post-text">American healthcare has an accountability problem disguised as a pricing problem.
+
+After decades working inside the health insurance and employee benefits industry, here’s one of the most disturbing things I’ve learned:
+
+Virtually every participant in the healthcare supply chain demands transparency from someone else while resisting it themselves.
+
+Hospitals want better reimbursement but rarely disclose their actual cost of delivering individual services.
+
+Insurers tout negotiated discounts without necessarily demonstrating the economic value of those discounts.
+
+PBMs promise prescription drug savings while obscuring elements of their compensation.
+
+Brokers and consultants recommend healthcare solutions while employers may not fully understand all the financial incentives behind those recommendations.
+
+Technology vendors sell administrative efficiencies while adding their own costs to the system.
+
+And self-funded employers, who are ultimately financing healthcare for millions of Americans, can struggle to obtain the detailed data necessary to evaluate what they’re actually paying for.
+
+Here’s a proposal:
+
+Every dollar spent on healthcare should be traceable from the person or employer financing it to the entity ultimately receiving it.
+
+Acquisition costs. Administrative fees. Commissions. Rebates. Technology expenses. markups. Profit margins.
+
+Protect patient privacy, not corporate pricing secrets.
+
+We shouldn’t just demand price transparency. We should demand cost transparency and compensation transparency.
+
+There’s a fundamental difference.
+
+Until we understand how much of every healthcare dollar actually goes toward delivering healthcare, how the hell can we have an intelligent conversation about making it more affordable?</div>
+        </article>
+        <article class="post" id="post-2026-12-27-rank-9" data-rank="9" data-author="@PaulHFlowersJr" data-likes="0" data-reposts="0" data-bookmarks="0">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">9</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/PaulHFlowersJr/status/2136609688280076376">@PaulHFlowersJr</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-26T06:47:00+07:00">2026-12-26 06:47 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/PaulHFlowersJr/status/2136609688280076376">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/PaulHFlowersJr/status/2136609688280076376">https://x.com/PaulHFlowersJr/status/2136609688280076376</a></p>
+          <ul class="metrics">
+            <li><strong>0</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>0</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>competitors</li>
+            <li>Rx pricing &amp; PBMs</li>
+          </ul>
+          <div class="post-text">Your $5 copay can jump to $50 overnight.
+
+Mark Cuban says brand drugmakers tell him PBMs threaten worse formulary tiers or 25% coinsurance if they sell through Cost Plus Drugs. Three PBMs handle 80% of U.S. claims.
+
+Ask who controls your formulary. #PBMs #Healthcare</div>
+        </article>
+        <article class="post" id="post-2026-12-27-rank-10" data-rank="10" data-author="@peptidecompare" data-likes="0" data-reposts="0" data-bookmarks="0">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">10</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/peptidecompare/status/2136683288937029826">@peptidecompare</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-26T11:39:00+07:00">2026-12-26 11:39 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/peptidecompare/status/2136683288937029826">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/peptidecompare/status/2136683288937029826">https://x.com/peptidecompare/status/2136683288937029826</a></p>
+          <ul class="metrics">
+            <li><strong>0</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>0</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>telehealth</li>
+            <li>regulation &amp; policy</li>
+            <li>competitors</li>
+          </ul>
+          <div class="post-text">2027 US peptide clinic legitimacy audit (513 prescribing clinics, Dec 26):
+140 name their US pharmacy. 60 telehealth clinics hold FDA warning letters (GLP-1 ads); 19 RUO peptide shops were warned directly.
+Full audit: https://t.co/iq5nyS1Tds https://t.co/DWLcNxBDej</div>
+        </article>
+          </div>
+        </section>
+        <section class="day-panel" id="day-2026-12-26" data-date="2026-12-26">
           <header class="day-header">
             <h2><time datetime="2026-12-26">2026-12-26</time></h2>
             <p class="day-count">10 posts</p>
