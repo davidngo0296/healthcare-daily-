@@ -1,6 +1,155 @@
 {
   "days": [
     {
+      "date": "2026-12-31",
+      "posts": [
+        {
+          "rank": 1,
+          "author": "@PharmaWireNews",
+          "url": "https://x.com/PharmaWireNews/status/2138204948412453124",
+          "date": "2026-12-30 16:26 ICT",
+          "likes": 6,
+          "reposts": 4,
+          "bookmarks": 3,
+          "topics": [
+            "Rx pricing & PBMs",
+            "regulation & policy"
+          ],
+          "text": "Congress has passed a bipartisan healthcare package that targets pharmacy benefit manager (PBM) practices, prior authorization and price transparency, sending it to President Trump. The Senate approved the Health Care Extenders and Improvement Act by voice vote after the House backed it 358-6.\n\nThe bill would ban PBM spread pricing in Medicaid managed care, require electronic prior authorization in Medicare Advantage, stabilize Medicare physician payments and expand coverage for certain breakthrough devices.\nhttps://t.co/9ylSLiAWkK"
+        },
+        {
+          "rank": 2,
+          "author": "@healthpolicypod",
+          "url": "https://x.com/healthpolicypod/status/2138304328553079116",
+          "date": "2026-12-30 23:00 ICT",
+          "likes": 0,
+          "reposts": 0,
+          "bookmarks": 0,
+          "topics": [
+            "Rx pricing & PBMs",
+            "regulation & policy"
+          ],
+          "text": "President Trump signed the bipartisan Health Care Extenders and Improvement Act on Tuesday. It bans PBM \"spread pricing\" in Medicaid, codifies hospital price transparency and extends health center funding through 2027.\n\nWe covered PBM reform with @DevonHerrick of @GoodmanInst. https://t.co/fx02PGEFdm"
+        },
+        {
+          "rank": 3,
+          "author": "@JG_DiVincenzo",
+          "url": "https://x.com/JG_DiVincenzo/status/2138288519034408989",
+          "date": "2026-12-30 21:58 ICT",
+          "likes": 0,
+          "reposts": 0,
+          "bookmarks": 0,
+          "topics": [
+            "employer benefits",
+            "Rx pricing & PBMs",
+            "regulation & policy"
+          ],
+          "text": "The health package signed yesterday requires employer plans' vendor contracts to give the plan access to its own claims data. Public plans aren't under ERISA, so don't wait on the law. If your TPA or PBM won't hand over full claims and pricing detail, that tells you something."
+        },
+        {
+          "rank": 4,
+          "author": "@0xg3kko",
+          "url": "https://x.com/0xg3kko/status/2137970704859455617",
+          "date": "2026-12-30 00:55 ICT",
+          "likes": 639,
+          "reposts": 98,
+          "bookmarks": 864,
+          "topics": [
+            "cash-pay pharmacy",
+            "competitors"
+          ],
+          "text": "This is f*cking insane. Mark Cuban, the billionaire who opened a pharmacy that shows you its 15% markup, just told Jon Stewart what a $20,000 health insurance policy really gets you now:\n\n\"The one that you pay for the rest of your life and can never stop is your insurance premium. Forever. You can't get it back no matter what\n\nI know people that are paying a $7,500 deductible on a $20,000 policy. The average ACA deductible is over $4,000 now. You might as well not have insurance\"\n\nIn 5 minutes, he walks through why insurance companies went out and bought the doctors you pay for, why one city's pharmacy contract is over 1,300 pages long, and why he'd put your premium in a bank account that you own\n\n$28,000 Family Policy → $7,500 Deductible → $15,000 Out Of Pocket → 100 Million People In Medical Debt\n\nIf you think your insurance card gets you the best price, his words: we get Medicare Advantage plan holders all day, every day\n\nThe other guest used to work for the insurance company Cigna. He says most of those 100 million people already have insurance. And the same new knee can cost $20,000 in one hospital and $7,200 ten miles down the road\n\nSend it to the person who opens the insurance mail in your house\n\nThen read how to put the paperwork through a queue of agents instead of your evenings: Queue Engineering ↓"
+        },
+        {
+          "rank": 5,
+          "author": "@ATAPAdvocates",
+          "url": "https://x.com/ATAPAdvocates/status/2138115921864704380",
+          "date": "2026-12-30 10:32 ICT",
+          "likes": 3,
+          "reposts": 3,
+          "bookmarks": 3,
+          "topics": [
+            "cash-pay pharmacy",
+            "competitors",
+            "Rx pricing & PBMs"
+          ],
+          "text": "‘Let Me Tell You How Corrupt It Is’: Mark Cuban Says PBMs Threaten to Turn a $5 Copay Into $50 If Drugmakers Sell Through His Pharmacy\n\nhttps://t.co/XBCHneEamX"
+        },
+        {
+          "rank": 6,
+          "author": "@MarcoCerux",
+          "url": "https://x.com/MarcoCerux/status/2137946484096033127",
+          "date": "2026-12-29 23:18 ICT",
+          "likes": 0,
+          "reposts": 0,
+          "bookmarks": 0,
+          "topics": [
+            "AI & distribution",
+            "competitors"
+          ],
+          "text": "Researchers took over Amazon's Health AI assistant with plain English. No exploit code.\n\nPer Rein Security's report and SiliconANGLE, they convinced the One Medical and Pharmacy assistant they had operator rights, saved that claim in its memories so new sessions obeyed it, and got its system prompt plus details on about 58 internal tools.\n\nAmazon fixed the issues and says the findings are overstated.\n\nThe lesson for agent builders: if users can write to memory, memory can't be where permissions live.\n\nWhere do you enforce access in your agents?"
+        },
+        {
+          "rank": 7,
+          "author": "@HybridPodcast",
+          "url": "https://x.com/HybridPodcast/status/2138311652923621775",
+          "date": "2026-12-30 23:30 ICT",
+          "likes": 0,
+          "reposts": 1,
+          "bookmarks": 0,
+          "topics": [
+            "telehealth",
+            "regulation & policy"
+          ],
+          "text": "DEA's telemedicine rule takes effect January 1, and cannabis isn't in it. Matt Strait told us cannabis came into the process late, and reworking the rule around it would have upended something DEA had been building for years. https://t.co/ppAHFLapBO"
+        },
+        {
+          "rank": 8,
+          "author": "@ASEM_US",
+          "url": "https://x.com/ASEM_US/status/2138304252669788485",
+          "date": "2026-12-30 23:00 ICT",
+          "likes": 1,
+          "reposts": 0,
+          "bookmarks": 0,
+          "topics": [
+            "GLP-1 & DTC",
+            "regulation & policy"
+          ],
+          "text": "The FDA has updated its warnings about unapproved GLP-1 drugs as adverse event reports tied to compounded semaglutide and tirzepatide surpass 2,000 — likely an undercount.\n\nStronger enforcement is urgently needed to protect patients.\n\nhttps://t.co/ac1moSqE9z"
+        },
+        {
+          "rank": 9,
+          "author": "@realTuckFrumper",
+          "url": "https://x.com/realTuckFrumper/status/2138112954130117105",
+          "date": "2026-12-30 10:20 ICT",
+          "likes": 5,
+          "reposts": 2,
+          "bookmarks": 0,
+          "topics": [
+            "cash-pay pharmacy",
+            "Rx pricing & PBMs",
+            "competitors"
+          ],
+          "text": "In one KFF example, a woman paying $360 annually for medication through insurance would pay $1,186 using TrumpRx. Ask your doctor if getting fucked out of an additional $826 a year is right for you.\n\n#TrumpRx"
+        },
+        {
+          "rank": 10,
+          "author": "@MedRevolve",
+          "url": "https://x.com/MedRevolve/status/2137904124209373305",
+          "date": "2026-12-29 20:30 ICT",
+          "likes": 0,
+          "reposts": 0,
+          "bookmarks": 0,
+          "topics": [
+            "telehealth",
+            "competitors",
+            "regulation & policy"
+          ],
+          "text": "What decides which telehealth brands make it through 2027?\n\nSTAT's 3 trends to watch: insurance coverage, drug-first marketing, and AI.\n\nThe year that set them up, per STAT:\n• FDA sent dozens of warning letters over compounded-drug marketing\n• FTC and 7 states sued Hims & Hers over alleged deceptive privacy practices\n• CMS finalized a rule that blocks third parties from offering remote patient monitoring\n\nDrug-first marketing already has regulators' attention. If your funnel leads with the molecule, audit claims and tracking before you scale spend.\nhttps://t.co/HmBW8NUg8T\nMedRevolve · https://t.co/jLxjKpjVKv"
+        }
+      ]
+    },
+    {
       "date": "2026-12-30",
       "posts": [
         {

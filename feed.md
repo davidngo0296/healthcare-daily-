@@ -10,6 +10,7 @@ Newest day first. Each fenced block is the original post text, verbatim. The new
 
 ## Days
 
+- [2026-12-31](#2026-12-31)
 - [2026-12-30](#2026-12-30)
 - [2026-12-27](#2026-12-27)
 - [2026-12-26](#2026-12-26)
@@ -21,6 +22,220 @@ Newest day first. Each fenced block is the original post text, verbatim. The new
 - [2026-12-20](#2026-12-20)
 - [2026-12-19](#2026-12-19)
 - [2026-12-18](#2026-12-18)
+
+## 2026-12-31
+
+- HTML: https://davidngo0296.github.io/healthcare-daily-/days/2026-12-31.html
+- Markdown: https://davidngo0296.github.io/healthcare-daily-/days/2026-12-31.md
+- Posts: 10
+
+### Rank 1 · @PharmaWireNews
+
+- Author: @PharmaWireNews
+- Link: https://x.com/PharmaWireNews/status/2138204948412453124
+- Date (ICT): 2026-12-30 16:26 ICT
+- Likes: 6
+- Reposts: 4
+- Bookmarks: 3
+- Topics: Rx pricing & PBMs, regulation & policy
+
+#### Full post text
+
+```text
+Congress has passed a bipartisan healthcare package that targets pharmacy benefit manager (PBM) practices, prior authorization and price transparency, sending it to President Trump. The Senate approved the Health Care Extenders and Improvement Act by voice vote after the House backed it 358-6.
+
+The bill would ban PBM spread pricing in Medicaid managed care, require electronic prior authorization in Medicare Advantage, stabilize Medicare physician payments and expand coverage for certain breakthrough devices.
+https://t.co/9ylSLiAWkK
+```
+
+### Rank 2 · @healthpolicypod
+
+- Author: @healthpolicypod
+- Link: https://x.com/healthpolicypod/status/2138304328553079116
+- Date (ICT): 2026-12-30 23:00 ICT
+- Likes: 0
+- Reposts: 0
+- Bookmarks: 0
+- Topics: Rx pricing & PBMs, regulation & policy
+
+#### Full post text
+
+```text
+President Trump signed the bipartisan Health Care Extenders and Improvement Act on Tuesday. It bans PBM "spread pricing" in Medicaid, codifies hospital price transparency and extends health center funding through 2027.
+
+We covered PBM reform with @DevonHerrick of @GoodmanInst. https://t.co/fx02PGEFdm
+```
+
+### Rank 3 · @JG_DiVincenzo
+
+- Author: @JG_DiVincenzo
+- Link: https://x.com/JG_DiVincenzo/status/2138288519034408989
+- Date (ICT): 2026-12-30 21:58 ICT
+- Likes: 0
+- Reposts: 0
+- Bookmarks: 0
+- Topics: employer benefits, Rx pricing & PBMs, regulation & policy
+
+#### Full post text
+
+```text
+The health package signed yesterday requires employer plans' vendor contracts to give the plan access to its own claims data. Public plans aren't under ERISA, so don't wait on the law. If your TPA or PBM won't hand over full claims and pricing detail, that tells you something.
+```
+
+### Rank 4 · @0xg3kko
+
+- Author: @0xg3kko
+- Link: https://x.com/0xg3kko/status/2137970704859455617
+- Date (ICT): 2026-12-30 00:55 ICT
+- Likes: 639
+- Reposts: 98
+- Bookmarks: 864
+- Topics: cash-pay pharmacy, competitors
+
+#### Full post text
+
+```text
+This is f*cking insane. Mark Cuban, the billionaire who opened a pharmacy that shows you its 15% markup, just told Jon Stewart what a $20,000 health insurance policy really gets you now:
+
+"The one that you pay for the rest of your life and can never stop is your insurance premium. Forever. You can't get it back no matter what
+
+I know people that are paying a $7,500 deductible on a $20,000 policy. The average ACA deductible is over $4,000 now. You might as well not have insurance"
+
+In 5 minutes, he walks through why insurance companies went out and bought the doctors you pay for, why one city's pharmacy contract is over 1,300 pages long, and why he'd put your premium in a bank account that you own
+
+$28,000 Family Policy → $7,500 Deductible → $15,000 Out Of Pocket → 100 Million People In Medical Debt
+
+If you think your insurance card gets you the best price, his words: we get Medicare Advantage plan holders all day, every day
+
+The other guest used to work for the insurance company Cigna. He says most of those 100 million people already have insurance. And the same new knee can cost $20,000 in one hospital and $7,200 ten miles down the road
+
+Send it to the person who opens the insurance mail in your house
+
+Then read how to put the paperwork through a queue of agents instead of your evenings: Queue Engineering ↓
+```
+
+### Rank 5 · @ATAPAdvocates
+
+- Author: @ATAPAdvocates
+- Link: https://x.com/ATAPAdvocates/status/2138115921864704380
+- Date (ICT): 2026-12-30 10:32 ICT
+- Likes: 3
+- Reposts: 3
+- Bookmarks: 3
+- Topics: cash-pay pharmacy, competitors, Rx pricing & PBMs
+
+#### Full post text
+
+```text
+‘Let Me Tell You How Corrupt It Is’: Mark Cuban Says PBMs Threaten to Turn a $5 Copay Into $50 If Drugmakers Sell Through His Pharmacy
+
+https://t.co/XBCHneEamX
+```
+
+### Rank 6 · @MarcoCerux
+
+- Author: @MarcoCerux
+- Link: https://x.com/MarcoCerux/status/2137946484096033127
+- Date (ICT): 2026-12-29 23:18 ICT
+- Likes: 0
+- Reposts: 0
+- Bookmarks: 0
+- Topics: AI & distribution, competitors
+
+#### Full post text
+
+```text
+Researchers took over Amazon's Health AI assistant with plain English. No exploit code.
+
+Per Rein Security's report and SiliconANGLE, they convinced the One Medical and Pharmacy assistant they had operator rights, saved that claim in its memories so new sessions obeyed it, and got its system prompt plus details on about 58 internal tools.
+
+Amazon fixed the issues and says the findings are overstated.
+
+The lesson for agent builders: if users can write to memory, memory can't be where permissions live.
+
+Where do you enforce access in your agents?
+```
+
+### Rank 7 · @HybridPodcast
+
+- Author: @HybridPodcast
+- Link: https://x.com/HybridPodcast/status/2138311652923621775
+- Date (ICT): 2026-12-30 23:30 ICT
+- Likes: 0
+- Reposts: 1
+- Bookmarks: 0
+- Topics: telehealth, regulation & policy
+
+#### Full post text
+
+```text
+DEA's telemedicine rule takes effect January 1, and cannabis isn't in it. Matt Strait told us cannabis came into the process late, and reworking the rule around it would have upended something DEA had been building for years. https://t.co/ppAHFLapBO
+```
+
+### Rank 8 · @ASEM_US
+
+- Author: @ASEM_US
+- Link: https://x.com/ASEM_US/status/2138304252669788485
+- Date (ICT): 2026-12-30 23:00 ICT
+- Likes: 1
+- Reposts: 0
+- Bookmarks: 0
+- Topics: GLP-1 & DTC, regulation & policy
+
+#### Full post text
+
+```text
+The FDA has updated its warnings about unapproved GLP-1 drugs as adverse event reports tied to compounded semaglutide and tirzepatide surpass 2,000 — likely an undercount.
+
+Stronger enforcement is urgently needed to protect patients.
+
+https://t.co/ac1moSqE9z
+```
+
+### Rank 9 · @realTuckFrumper
+
+- Author: @realTuckFrumper
+- Link: https://x.com/realTuckFrumper/status/2138112954130117105
+- Date (ICT): 2026-12-30 10:20 ICT
+- Likes: 5
+- Reposts: 2
+- Bookmarks: 0
+- Topics: cash-pay pharmacy, Rx pricing & PBMs, competitors
+
+#### Full post text
+
+```text
+In one KFF example, a woman paying $360 annually for medication through insurance would pay $1,186 using TrumpRx. Ask your doctor if getting fucked out of an additional $826 a year is right for you.
+
+#TrumpRx
+```
+
+### Rank 10 · @MedRevolve
+
+- Author: @MedRevolve
+- Link: https://x.com/MedRevolve/status/2137904124209373305
+- Date (ICT): 2026-12-29 20:30 ICT
+- Likes: 0
+- Reposts: 0
+- Bookmarks: 0
+- Topics: telehealth, competitors, regulation & policy
+
+#### Full post text
+
+```text
+What decides which telehealth brands make it through 2027?
+
+STAT's 3 trends to watch: insurance coverage, drug-first marketing, and AI.
+
+The year that set them up, per STAT:
+• FDA sent dozens of warning letters over compounded-drug marketing
+• FTC and 7 states sued Hims & Hers over alleged deceptive privacy practices
+• CMS finalized a rule that blocks third parties from offering remote patient monitoring
+
+Drug-first marketing already has regulators' attention. If your funnel leads with the molecule, audit claims and tracking before you scale spend.
+https://t.co/HmBW8NUg8T
+MedRevolve · https://t.co/jLxjKpjVKv
+```
 
 ## 2026-12-30
 
