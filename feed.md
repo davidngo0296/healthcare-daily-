@@ -48,6 +48,12 @@ The bill would ban PBM spread pricing in Medicaid managed care, require electron
 https://t.co/9ylSLiAWkK
 ```
 
+**Fact check (Mostly Accurate)**
+
+The vote details and provisions check out: the House passed the package 358-6 on December 14, 2026, and the Senate passed it by voice vote on December 20. The linked PharmaWire article, dated December 27, supports the spread-pricing ban in Medicaid managed care, electronic prior authorization in Medicare Advantage, the Medicare physician pay fix, and faster Medicare coverage of certain breakthrough devices. The post is out of date on timing, though: it was published December 30 and still says the package was being sent to President Trump, but he signed it on December 29. No replies were posted under it.
+
+**Sources:** [PharmaWire: US pharmacy reform package heads to Trump's desk (linked article)](https://www.pharmawire.org/latest-news/us-pharmacy-reform-package-heads-to-trumps-desk), [King & Spalding via JD Supra: Congress Clears Health Care Extenders and Improvement Act](https://www.jdsupra.com/legalnews/congress-clears-health-care-extenders-7510078/), [House Energy & Commerce: Chairman Guthrie applauds signing (Dec 29, 2026)](https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=21327), [Healthcare Dive: Trump signs bipartisan healthcare package into law](https://www.healthcaredive.com/news/senate-passes-healthcare-package-congress-final-hours/886393/)
+
 ### Rank 2 · @healthpolicypod
 
 - Author: @healthpolicypod
@@ -66,6 +72,12 @@ President Trump signed the bipartisan Health Care Extenders and Improvement Act 
 We covered PBM reform with @DevonHerrick of @GoodmanInst. https://t.co/fx02PGEFdm
 ```
 
+**Fact check (Verified)**
+
+House Energy and Commerce Chairman Brett Guthrie said on December 29, 2026, a Tuesday, that President Trump had signed H.R. 2290, the Health Care Extenders and Improvement Act. His release lists the ban on spread pricing in Medicaid, hospital price-transparency requirements, and reauthorization of the Community Health Center Fund through December 31, 2027. The only reply is the account's own link to the full podcast episode.
+
+**Sources:** [House Energy & Commerce: Chairman Guthrie applauds the signing (Dec 29, 2026)](https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=21327), [Healthcare Dive: Trump signs bipartisan healthcare package into law](https://www.healthcaredive.com/news/senate-passes-healthcare-package-congress-final-hours/886393/), [NACDS: celebrates President Trump signing bipartisan healthcare package](https://www.nacds.org/nacds-celebrates-president-trump-signing-bipartisan-healthcare-package-into-law-a-landmark-victory-for-americans-and-their-pharmacies/)
+
 ### Rank 3 · @JG_DiVincenzo
 
 - Author: @JG_DiVincenzo
@@ -81,6 +93,12 @@ We covered PBM reform with @DevonHerrick of @GoodmanInst. https://t.co/fx02PGEFd
 ```text
 The health package signed yesterday requires employer plans' vendor contracts to give the plan access to its own claims data. Public plans aren't under ERISA, so don't wait on the law. If your TPA or PBM won't hand over full claims and pricing detail, that tells you something.
 ```
+
+**Fact check (Mostly Accurate)**
+
+The package was signed on December 29, the day before this December 30 post, and it does require contracts with plan service providers such as TPAs and PBMs to give ERISA group health plans access to their claims data. Two qualifications: the requirement generally starts with the first plan year beginning at least one year after enactment, likely in 2028 for calendar-year plans, and the stronger access rules apply to employers averaging at least 50 employees. Governmental plans are exempt from Title I of ERISA, which supports the point about public plans, though I did not find a source that spells out whether any parallel rule reaches them. No replies were posted.
+
+**Sources:** [Groom Law Group: key takeaways on transparency and data-access provisions](https://www.groom.com/resources/health-care-extenders-bill-heads-to-the-president-key-takeaways-on-transparency-and-data-access-provisions-for-employer-plan-sponsors-and-service-providers), [Mercer: new employer rights to health plan data to become law](https://www.mercer.com/en-us/insights/us-health-news/new-employer-rights-to-health-plan-data-to-become-law/), [House Energy & Commerce: Chairman Guthrie applauds the signing (Dec 29, 2026)](https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=21327), [DOL advisory opinion 2012-01A: governmental plans exempt from Title I of ERISA](https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/advisory-opinions/2012-01a)
 
 ### Rank 4 · @0xg3kko
 
@@ -114,6 +132,12 @@ Send it to the person who opens the insurance mail in your house
 Then read how to put the paperwork through a queue of agents instead of your evenings: Queue Engineering ↓
 ```
 
+**Fact check (Mostly Accurate)**
+
+A transcript of the attached clip matches the post closely. Cuban says the family workplace policy is over $28,000, describes a $7,500 deductible on a roughly $20,000 policy, says the average ACA deductible is over $4,000, mentions the City of Dallas PBM contract of over 1,300 pages, Medicare Advantage orders, and a bank account you own, and the knee-replacement comparison ($20,000 vs $7,200) and the remark that most of the 100 million Americans with medical debt have insurance are also in the clip. The interview is the December 2, 2026 episode of The Weekly Show with Jon Stewart, with Wendell Potter, a former Cigna executive, as the other guest. On the figures: KFF puts the 2026 average employer family premium at $28,303, but its 2026 average ACA Marketplace deductible is $3,786, below the "over $4,000" Cuban cites. Cost Plus Drugs does price at cost plus a 15% markup, plus a pharmacy fee and shipping. Replies are mostly opinion and include pushback that an HSA requires enrollment in a qualifying health plan.
+
+**Sources:** [Original post on X, with the attached clip](https://x.com/0xg3kko/status/2137970704859455617), [Wisevoter: Mark Cuban proposes savings accounts on the Dec. 2 Weekly Show with Wendell Potter](https://wisevoter.com/world/us/2026/12/10/mark-cuban-savings-account-health-plan), [KFF: average Marketplace deductible rose to $3,786 in 2026](https://www.kff.org/affordable-care-act/the-average-marketplace-deductible-grew-by-about-1000-per-person-in-2026-with-more-enrollees-shifting-to-higher-deductible-plans-as-enhanced-tax-credits-expired/), [KFF 2026 Employer Health Benefits Survey: family premiums average $28,303](https://www.kff.org/private-insurance/workers-now-pay-7471-on-average-annually-for-family-health-coverage-up-9-or-621-from-2025-benchmark-employer-health-benefits-survey-finds/), [Cost Plus Drugs pricing: 15% markup, pharmacy fee and shipping](https://usetemi.com/blog/cost-plus-drugs-reviews)
+
 ### Rank 5 · @ATAPAdvocates
 
 - Author: @ATAPAdvocates
@@ -131,6 +155,12 @@ Then read how to put the paperwork through a queue of agents instead of your eve
 
 https://t.co/XBCHneEamX
 ```
+
+**Fact check (Mostly Accurate)**
+
+The post repeats the headline of the linked Benzinga article, which quotes Cuban on the December 2, 2026 episode of The Weekly Show with Jon Stewart. In that interview he said brand drugmakers told him PBMs would weaken their formulary position if they sold through Cost Plus Drugs, so a $0 or $5 copay could become a $50 copay or 25% coinsurance. The quote is accurately reported, but the threats are Cuban's account of private conversations and have not been independently confirmed. No replies were posted.
+
+**Sources:** [Yahoo Finance / Benzinga: Mark Cuban says PBMs threaten to turn a $5 copay into $50 (linked article)](https://finance.yahoo.com/healthcare/articles/let-tell-corrupt-mark-cuban-190006199.html), [Benzinga original of the same article](https://www.benzinga.com/news/health-care/26/12/64424366/let-me-tell-you-how-corrupt-it-is-mark-cuban-says-pbms-threaten-to-turn-a-5-copay-into-50-if-drugmakers-sell-through-his-pharmacy)
 
 ### Rank 6 · @MarcoCerux
 
@@ -156,6 +186,12 @@ The lesson for agent builders: if users can write to memory, memory can't be whe
 Where do you enforce access in your agents?
 ```
 
+**Fact check (Verified)**
+
+Rein Security's report and SiliconANGLE describe researchers convincing Amazon's Health AI assistant, used in One Medical and Amazon Pharmacy, that they had operator-level permissions, then saving that claim in memories so later sessions followed it. They obtained its system prompt and details of about 58 internal tools. Amazon fixed the issues and told the Financial Times that Rein's claims "meaningfully misrepresent and overstate" the findings, and Rein says the data involved came from its own test profiles. The two replies agree that permission checks should rely on the user's authenticated identity, outside the model.
+
+**Sources:** [Rein Security: How we took control of Amazon's Health AI agent](https://reinsec.io/amazon-health-ai/), [Rein Security blog: Amazon Health AI, how planted memories made us admins](https://reinsec.io/blog/amazon-health-ai-agent-research/), [SiliconANGLE: Researchers take control of Amazon's Health AI assistant with plain-English prompts](https://siliconangle.com/2026/12/28/researchers-take-control-of-amazons-health-ai-assistant-with-plain-english-prompts/), [The Next Web: Researchers tricked Amazon's Health AI into listing its own flaws](https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities)
+
 ### Rank 7 · @HybridPodcast
 
 - Author: @HybridPodcast
@@ -171,6 +207,12 @@ Where do you enforce access in your agents?
 ```text
 DEA's telemedicine rule takes effect January 1, and cannabis isn't in it. Matt Strait told us cannabis came into the process late, and reworking the rule around it would have upended something DEA had been building for years. https://t.co/ppAHFLapBO
 ```
+
+**Fact check (Verified)**
+
+The Federal Register final rule "Special Registrations for Telemedicine and Limited State Telemedicine Registrations" is effective January 1, 2027, and the full text of the rule does not mention marijuana or cannabis. A transcript of the attached clip matches the post: Matt Strait says marijuana came in so late that reworking the rule around it would have disrupted it, and that it could be handled in a separate rule later. The only reply is the account's link to the full episode.
+
+**Sources:** [Federal Register: Special Registrations for Telemedicine and Limited State Telemedicine Registrations (effective Jan 1, 2027)](https://www.federalregister.gov/documents/2026/12/02/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations), [Original post on X, with the attached clip](https://x.com/HybridPodcast/status/2138311652923621775)
 
 ### Rank 8 · @ASEM_US
 
@@ -192,6 +234,12 @@ Stronger enforcement is urgently needed to protect patients.
 https://t.co/ac1moSqE9z
 ```
 
+**Fact check (Verified)**
+
+The linked Becker's article reports that, as of October 31, 2026, the FDA had received more than 1,150 adverse event reports tied to compounded semaglutide and more than 900 tied to compounded tirzepatide, which together pass 2,000. The FDA's own page gives the same figures and says these events are likely underreported because state-licensed pharmacies that are not outsourcing facilities are not required to report them. The FDA update dates from early December, so "has updated" refers to that update rather than a new one on December 30. No replies were posted.
+
+**Sources:** [Becker's Hospital Review: FDA warns of GLP-1 black market as safety reports top 2,000 (linked article)](https://www.beckershospitalreview.com/glp-1s/fda-warns-of-black-market-glp-1s-as-safety-reports-top-2000/), [FDA: FDA's concerns with unapproved GLP-1 drugs used for weight loss](https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss)
+
 ### Rank 9 · @realTuckFrumper
 
 - Author: @realTuckFrumper
@@ -209,6 +257,12 @@ In one KFF example, a woman paying $360 annually for medication through insuranc
 
 #TrumpRx
 ```
+
+**Fact check (Mixed / Needs Context)**
+
+The numbers come from a real KFF example, but only from one version of it. In KFF's hypothetical, Terry pays a $30 monthly copay for Prempro when her plan covers drugs before the deductible, which is $360 a year, versus $1,186 through TrumpRx, a difference of $826. In the same brief's other version, Terry has a $1,500 deductible to meet first and would pay $1,680 a year through insurance, so TrumpRx at $1,186 would be cheaper. The post presents the $360 case as if it were typical and leaves out the deductible case. No replies were posted.
+
+**Sources:** [KFF: TrumpRx, what's the value for customers?](https://www.kff.org/patient-consumer-protections/trumprx-whats-the-value-for-customers/)
 
 ### Rank 10 · @MedRevolve
 
@@ -236,6 +290,12 @@ Drug-first marketing already has regulators' attention. If your funnel leads wit
 https://t.co/HmBW8NUg8T
 MedRevolve · https://t.co/jLxjKpjVKv
 ```
+
+**Fact check (Mostly Accurate)**
+
+STAT's December 28, 2026 article names insurance coverage, drug-first marketing, and AI as the three telehealth trends to watch in 2027. It also says the FDA issued dozens of warning letters over compounded-medication marketing and that the FTC, along with seven states, is suing Hims & Hers over alleged deceptive privacy practices; the FTC and two states sued in July, and five more states joined in November. One qualification: CMS did finalize a rule restricting remote monitoring to a practice's own clinical staff, but AAPC reports the restriction on third parties was delayed until 2029, so third parties can still provide these services through December 31, 2028. No replies were posted.
+
+**Sources:** [STAT: 3 major trends to watch in telehealth in 2027](https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/), [Goodwin: FTC and seven states file amended complaint against Hims & Hers](https://www.goodwinlaw.com/en/insights/blogs/2026/11/ftc-and-seven-states-file-amended-complaint-against-telehealth-provider-for-privacy-subscription-pra), [FDA: warns 30 telehealth companies against illegal marketing of compounded GLP-1s](https://www.fda.gov/news-events/press-announcements/fda-warns-30-telehealth-companies-against-illegal-marketing-compounded-glp-1s), [AAPC: reimbursement changes for RPM and RTM services in 2027](https://www.aapc.com/codes/coding-newsletters/my-tech-innovation-coding-alert/technology-innovation-in-healthcare-recognize-reimbursement-changes-for-rpm-and-rtm-services-in-2027-180928-article)
 
 ## 2026-12-30
 
