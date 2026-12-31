@@ -25,6 +25,7 @@ import re
 import sys
 from datetime import datetime
 from pathlib import Path
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_PATH = ROOT / "data.json"
@@ -416,6 +417,51 @@ html.js .day-panel.is-selected { display: block; }
   overflow-wrap: anywhere;
   line-height: 1.6;
 }
+.fact-check {
+  margin: 0.9rem 0 0;
+  padding: 0.85rem 1rem;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow-wrap: anywhere;
+}
+.fact-check-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.65rem;
+}
+.fact-check-label { font-weight: 700; }
+.fact-check-verdict {
+  display: inline-block;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  padding: 0.1rem 0.6rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+.verdict-verified { color: #145c2e; background: #dcf5e3; }
+.verdict-mostly-accurate { color: #174a8b; background: #dceafe; }
+.verdict-mixed { color: #704b00; background: #fff0b8; }
+.verdict-unverified { color: #444444; background: #e8e8e8; }
+.verdict-false { color: #9b1c1c; background: #fde2e2; }
+.fact-check-summary {
+  margin: 0.65rem 0 0;
+  white-space: pre-wrap;
+  line-height: 1.6;
+}
+.fact-check-sources {
+  margin: 0.65rem 0 0;
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+@media (prefers-color-scheme: dark) {
+  .verdict-verified { color: #a6edb8; background: #173b24; }
+  .verdict-mostly-accurate { color: #b3d4ff; background: #1b3152; }
+  .verdict-mixed { color: #ffe08a; background: #44350e; }
+  .verdict-unverified { color: #dddddd; background: #3b3b3b; }
+  .verdict-false { color: #ffb8b8; background: #4d1d1d; }
+}
 .pager {
   display: flex;
   flex-wrap: wrap;
@@ -613,8 +659,107 @@ def load_days(path: Path) -> list[dict]:
             topics = post.get("topics")
             if not isinstance(topics, list) or not all(isinstance(item, str) for item in topics):
                 fail(f"{where}.topics must be an array of strings")
+            if post.get("factCheck") is not None:
+                validate_fact_check(post["factCheck"], f"{where}.factCheck")
     days.sort(key=lambda day: day["date"], reverse=True)
     return days
+
+
+FACT_CHECK_VERDICTS = {
+    "Verified": "verified",
+    "Mostly Accurate": "mostly-accurate",
+    "Mixed / Needs Context": "mixed",
+    "Unverified": "unverified",
+    "False / Misleading": "false",
+}
+
+
+def validate_fact_check(fact_check: object, where: str) -> None:
+    if not isinstance(fact_check, dict):
+        fail(f"{where} must be an object")
+    verdict = fact_check.get("verdict")
+    if not isinstance(verdict, str) or verdict not in FACT_CHECK_VERDICTS:
+        fail(f"{where}.verdict must be one of: {', '.join(FACT_CHECK_VERDICTS)}")
+    if not isinstance(fact_check.get("summary"), str):
+        fail(f"{where}.summary must be a string")
+    sources = fact_check.get("sources")
+    if not isinstance(sources, list):
+        fail(f"{where}.sources must be an array")
+    for index, source in enumerate(sources):
+        location = f"{where}.sources[{index}]"
+        if not isinstance(source, dict):
+            fail(f"{location} must be an object")
+        for field in ("label", "url"):
+            if not isinstance(source.get(field), str) or not source[field]:
+                fail(f"{location}.{field} must be a non-empty string")
+        url = source["url"]
+        try:
+            parsed = urlsplit(url)
+        except ValueError:
+            fail(f"{location}.url must be an HTTP or HTTPS URL")
+        if parsed.scheme not in ("http", "https") or not parsed.netloc:
+            fail(f"{location}.url must be an HTTP or HTTPS URL")
+
+
+def render_fact_check(post: dict) -> str:
+    if post.get("factCheck") is None:
+        return ""
+    fact_check = post["factCheck"]
+    verdict = fact_check["verdict"]
+    sources = fact_check["sources"]
+    links = ", ".join(
+        f'<a href="{esc_attr(source["url"])}" target="_blank" rel="noopener noreferrer">{esc_text(source["label"])}</a>'
+        for source in sources
+    )
+    sources_html = ""
+    if links:
+        sources_html = (
+            '\n            <p class="fact-check-sources"><strong>Sources:</strong> ' + links + "</p>"
+        )
+    return f"""
+          <aside class="fact-check" aria-label="Fact check">
+            <div class="fact-check-head">
+              <span class="fact-check-label">Fact check</span>
+              <span class="fact-check-verdict verdict-{FACT_CHECK_VERDICTS[verdict]}">{esc_text(verdict)}</span>
+            </div>
+            <p class="fact-check-summary">{esc_text(fact_check["summary"])}</p>{sources_html}
+          </aside>"""
+
+
+def esc_markdown(value: str) -> str:
+    # Prevent fact-check text from being interpreted as raw HTML.
+    return value.replace("<", "&lt;").replace(">", "&gt;")
+
+
+def render_fact_check_markdown(post: dict) -> str:
+    if post.get("factCheck") is None:
+        return ""
+    fact_check = post["factCheck"]
+    links = []
+    for source in fact_check["sources"]:
+        label = esc_markdown(source["label"])
+        for char in ("\\", "[", "]"):
+            label = label.replace(char, "\\" + char)
+        url = source["url"]
+        for old, new in (
+            (" ", "%20"),
+            ('\n', "%0A"),
+            ("\r", "%0D"),
+            ("(", "%28"),
+            (")", "%29"),
+            ("<", "%3C"),
+            (">", "%3E"),
+        ):
+            url = url.replace(old, new)
+        links.append(f"[{label}]({url})")
+    result = f'''
+**Fact check ({fact_check["verdict"]})**
+
+{esc_markdown(fact_check["summary"])}
+'''
+    if links:
+        result += "\n**Sources:** " + ", ".join(links) + "\n"
+    return result
 
 
 def post_count_label(count: int) -> str:
@@ -660,7 +805,7 @@ def render_post(post: dict, day: str) -> str:
             <li><strong>{post["reposts"]}</strong> reposts</li>
             <li><strong>{post["bookmarks"]}</strong> bookmarks</li>
           </ul>{topic_html}
-          <div class="post-text">{esc_text(post["text"])}</div>
+          <div class="post-text">{esc_text(post["text"])}</div>{render_fact_check(post)}
         </article>"""
 
 
@@ -961,7 +1106,7 @@ def render_post_markdown(post: dict) -> str:
 #### Full post text
 
 {md_fence(post["text"])}
-"""
+{render_fact_check_markdown(post)}"""
 
 
 def render_feed(days: list[dict]) -> str:
