@@ -1,6 +1,289 @@
 {
   "days": [
     {
+      "date": "2027-01-01",
+      "posts": [
+        {
+          "rank": 1,
+          "author": "@JCanNuSH",
+          "url": "https://x.com/JCanNuSH/status/2138625611400671742",
+          "date": "2026-12-31 20:17 ICT",
+          "likes": 44,
+          "reposts": 4,
+          "bookmarks": 12,
+          "topics": [
+            "GLP-1 & DTC",
+            "Rx pricing & PBMs",
+            "competitors"
+          ],
+          "text": "🔔 Lilly is offering a $100 discount for their Zepbound Self-Pay options thru March\n▪️Only applies to patients who haven’t purchased a Zepbound vial or KwikPen in the last 3 months.\n▪️$100 off your first two fills of either 2.5 or 5mg, making those $199 and $299 respectively.\n▪️Ends March 31, 2027\n▪️ALSO making the three lowest doses of Foundayo $149-199 a month through March. 2.5mg will be $149 (normally $199) and 5.5mg will be $199 (normally $299)\n\nThis does NOT help existing customers, who may be temped away with Glemway’s $299 pricing vs $449 for Zep 7.5mg+ (or $399 for 5mg). \n\nLet’s get a real price cut for your long term Self-Pay customers, Lilly. \n\nhttps://t.co/XXOKOALFv2",
+          "factCheck": {
+            "verdict": "Verified",
+            "summary": "Lilly's announcement confirms $100 off each of the first two monthly self-pay Zepbound fills from January 1 to March 31, 2027, for new patients or those without a self-pay fill in at least three months, and limited-time Foundayo prices of $149 (2.5 mg) and $199 (5.5 mg) through March 31. Glemway's $299 all-dose self-pay price and Zepbound's $449 top-dose price also check out. Replies largely agree it targets new starts rather than existing self-pay patients; no factual pushback.",
+            "sources": [
+              {
+                "label": "Chain Drug Review: Lilly announces $100 Zepbound discounts",
+                "url": "https://chaindrugreview.com/lilly-announces-100-discounts-encourages-healthy-resolutions/"
+              },
+              {
+                "label": "Midgard Finance: FDA approves Glemway with $299 self-pay offer",
+                "url": "https://www.midgardfinance.com/blog/2026/12/18/glemway-price-weight-loss/"
+              }
+            ]
+          }
+        },
+        {
+          "rank": 2,
+          "author": "@TimMaguire25",
+          "url": "https://x.com/TimMaguire25/status/2138099674208702839",
+          "date": "2026-12-30 09:27 ICT",
+          "likes": 11,
+          "reposts": 1,
+          "bookmarks": 4,
+          "topics": [
+            "GLP-1 & DTC",
+            "competitors",
+            "Rx pricing & PBMs"
+          ],
+          "text": "Novo Nordisk's new obesity drug lost its head-to-head trial against tirzepatide. Novo priced it below tirzepatide anyway.\n\nThe numbers\nGlemway, the drug tested as CagriSema, was approved December 17. It costs $299 a month at every dose for people paying cash, after a $149 first fill. Wegovy costs $349 and Zepbound $449 at its higher doses. In the 84-week head-to-head trial, people lost 20.2% of their weight on Glemway versus 23.6% on tirzepatide, and Glemway missed its goal of showing it was no worse.\n\nThe case for the price\nAgainst semaglutide alone, Glemway clearly does more: 20.4% versus 14.9%. For someone paying out of pocket, a drug that beats Wegovy and costs $50 less is a simple pitch. It reaches telehealth platforms this week, before insurers have decided anything.\n\nThe case against\nAbout 80% of patients had stomach side effects in the main trial, compared with 40% on placebo. Insurers that pay for one obesity drug will likely pick on efficacy, and tirzepatide wins that comparison.\n\nMy take\nNovo is pricing to the patient's wallet, not to its efficacy rank. In a cash-pay market, that may be the smarter call.\n\nWould you choose the cheaper drug or the stronger one if you were paying yourself?",
+          "factCheck": {
+            "verdict": "Mostly Accurate",
+            "summary": "Approval on December 17, the $149 first fill then $299 a month at every dose, Wegovy at $349 and Zepbound at $449 for top doses, and telehealth availability in late December are confirmed. In REDEFINE 4 (84 weeks), Glemway missed non-inferiority to tirzepatide, 20.2% vs 23.6% on a treatment-regimen basis (23.0% vs 25.5% on the efficacy estimand), and about 80% vs 40% had GI side effects in REDEFINE 1. The $149 first fill applies only to the two lowest doses, and the 14.9% semaglutide comparison was not confirmed in the sources checked; one reply argues the head-to-head trial's flexible dosing complicates the comparison.",
+            "sources": [
+              {
+                "label": "Midgard Finance: FDA approves Glemway with $299 self-pay offer",
+                "url": "https://www.midgardfinance.com/blog/2026/12/18/glemway-price-weight-loss/"
+              },
+              {
+                "label": "AInvest: Glemway approved, priced below Wegovy for cash payers",
+                "url": "https://www.ainvest.com/news/glemway-is-approved-novo-priced-it-below-wegovy-for-cash-payers-2612/"
+              }
+            ]
+          }
+        },
+        {
+          "rank": 3,
+          "author": "@CMerandi",
+          "url": "https://x.com/CMerandi/status/2138247078304153984",
+          "date": "2026-12-30 19:13 ICT",
+          "likes": 499,
+          "reposts": 221,
+          "bookmarks": 63,
+          "topics": [
+            "regulation & policy",
+            "telehealth"
+          ],
+          "text": "This is a video of a hospice director who’s appalled by the DEA’s new telehealth regulations\n\nHospice nurses are expressing concerns about delays in getting morphine and other medications to dying patients.\n\nImagine your loved one actively dying on a Friday night and the hospice nurse has to jump through additional hoops just to get that person comfortable.\n\nNever forget the role addiction organizations have played in lobbying for greater restrictions on opioid prescribing!!!! \n\nWho’s conducting oversight of the DEA? Why haven’t the members of Congress responsible for DEA oversight adequately addressed these concerns? @SenWhitehouse are you’re going to do something?\n\nHow much more suffering are we going to subject Americans to before a DEA oversight hearing is called?\n\nEven dying Americans cannot escape the government’s war on pain medication.",
+          "factCheck": {
+            "verdict": "Mixed / Needs Context",
+            "summary": "DEA's final Special Registration for Telemedicine rule is real and took effect January 1, 2027, and the hospice physicians' group AAHPM says its new registration, video-visit and prescribing requirements could delay treatment, especially at hospice admission. But the rule also creates an Advanced Telemedicine Prescribing Registration explicitly meant for specialists such as hospice physicians, and it governs remote prescribing without an in-person evaluation rather than in-person hospice care. The video's specific claims were not independently checked; replies mostly ask what the rule actually changes.",
+            "sources": [
+              {
+                "label": "DEA press release: Special Registration for Telemedicine final rule (Dec 2, 2026)",
+                "url": "https://www.dea.gov/press-releases/2026/12/02/dea-finalizes-special-registration-for-telemedicine-establishing"
+              },
+              {
+                "label": "AAHPM: DEA telemedicine prescribing final rule and hospice",
+                "url": "https://aahpm.org/advocacy/health-policy/dea-telemedicine-prescribing-final-rule/"
+              }
+            ]
+          }
+        },
+        {
+          "rank": 4,
+          "author": "@Jrolz1",
+          "url": "https://x.com/Jrolz1/status/2138290032079262079",
+          "date": "2026-12-30 22:04 ICT",
+          "likes": 14,
+          "reposts": 1,
+          "bookmarks": 12,
+          "topics": [
+            "competitors",
+            "GLP-1 & DTC",
+            "telehealth"
+          ],
+          "text": "Am I worried about Amazon getting into GLP-1 care? Depends what the pitch is.\n\nIf it's \"you can do this online,\" yeah, I'd be worried.\n\nAmazon One Medical already offers cash-pay weight management visits. It starts at $39 to message a provider or $59 for video. Those are visit fees. Medication is separate.\n\nI actually like Amazon being in this market. It gives more people a familiar place to start.\n\nWhere I disagree is the idea that the patient will automatically stay with the biggest name.\n\nSay someone has a question before their next appointment. Can they reach a person who knows their case? Can you tell them what next month costs without making them call three different numbers?\n\nIf you do that well, you've got a pitch I'd listen to. If all you've got is a signup link, Amazon would worry me plenty.",
+          "factCheck": {
+            "verdict": "Verified",
+            "summary": "Amazon confirms One Medical offers cash-pay, on-demand weight-loss care via $39 direct messaging or $59 video visits, now in 48 states and DC, with GLP-1 medication priced separately through Amazon Pharmacy. The rest of the post is opinion on retention and service. One reply adds that smaller players should compete on post-checkout support rather than visit price.",
+            "sources": [
+              {
+                "label": "About Amazon: One Medical weight management care in 48 states + DC",
+                "url": "https://www.aboutamazon.com/news/retail/amazon-glp1-management-program"
+              }
+            ]
+          }
+        },
+        {
+          "rank": 5,
+          "author": "@jorjittoo",
+          "url": "https://x.com/jorjittoo/status/2138236154709213258",
+          "date": "2026-12-30 18:30 ICT",
+          "likes": 30,
+          "reposts": 0,
+          "bookmarks": 1,
+          "topics": [
+            "competitors",
+            "telehealth"
+          ],
+          "text": "Hims & Hers reported monthly revenue per average subscriber of $105 in Q3 2026, up from $81 a year earlier\n\nBut the calculation includes revenue from one-time buyers who aren't counted as subscribers\n\nExcluding those purchases, the figure would be approximately $95\n\n$HIMS\n\nAlways read how a company defines its KPIs",
+          "factCheck": {
+            "verdict": "Verified",
+            "summary": "Hims & Hers reported Q3 2026 monthly revenue per average subscriber of $105, up from $81, and the company's 10-Q (as summarized by Stock Titan) says the metric includes sales to one-time buyers and would be about $10 lower without them, consistent with the post's ~$95. Replies agree; some note $95 still reflects growth.",
+            "sources": [
+              {
+                "label": "Stock Titan: Hims & Hers Q3 2026 earnings and 10-Q subscriber metrics",
+                "url": "https://www.stocktitan.net/articles/hims-hers-q3-2026-earnings-subscribers-fall-to-2-79-million"
+              }
+            ]
+          }
+        },
+        {
+          "rank": 6,
+          "author": "@mcuban",
+          "url": "https://x.com/mcuban/status/2138081218306396178",
+          "date": "2026-12-30 08:14 ICT",
+          "likes": 594,
+          "reposts": 64,
+          "bookmarks": 164,
+          "topics": [
+            "regulation & policy",
+            "Rx pricing & PBMs"
+          ],
+          "text": "Ok MFA advocates.  Let's try to make this work.  Here are the challenges we need to overcome.  Pls tell me where I'm wrong.  I'm still figuring out a lot of the process details. \n\nReduced Claims processing  administrative costs  are  key cost reduction advantages of MFA.  \n\nThe foundation of this advantage is that all claims processing would move to MAC (Medicare admin Contractors ) correct ? \n\nThere are 7 operating contracts that cover the nation's 12 regions.  \n\nWhen we move to MFA, we would have to stick to using these contractors, because that's what the Medicare law says and no where in the MFA legislation does it mention how to deal with MACs.  \n\nThe challenge is that these 7 MACs are owned and operated by 7 BCBS insurance companies. \n\nThe CEOs for 6 of which are paid quite a bit of money, and the CEO of BCBS of SC is suing to prevent their names and salaries from being made public\n\nMy concern is that if we have these big BCBS conglomerates running the administration of Claims for all of MFA, at some point it could be a Trojan horse for them to introduce various kinds of friction and cost \n\nTo be clear, these contracts are very buttoned up. But, if the entire claims processing infrastructure owned  by insurance CEOs getting paid a fortune, it's inevitable something will happen. \n\nMy suggestions are for \n1. Check to see if the ins companies can be made to divest the MACs\n2. See if the feds can take over these companies (not saying it should. But we should know if its possible legally, economically  and operationally. \n3. Who would run these MACs.  Can you retain all the employees given hiring and pay limits ? \n4. If we continue to use them as contractors,  how do we button up the contracts even further and open up bidding to encourage more bidders ? \n5. What happens if there is a public option or the age for Medicare is reduced ? Can they handle the volumes ? \nCan audits handle the volumes? There have been some desk audit questions. \n6. Could there be \"opt in \" providers that commit to work for MFA rates and can use the lower cost claims processing or is there a better way ? \n\nMy 2c as an entrepreneur, if we can go to the expected standardized claims, with NCD and LCD continued for denials.  There is a chance that expanding the claims processing system to a growing number of  providers, the cost benefits could accurately to them and doctors and give MFA proponents a foundation of actual costs to determine what it would actually cost to implement.  \n\nSorry for any typos  \n\nThoughts ? \nSuggestions ? \nComments ?",
+          "factCheck": {
+            "verdict": "Mixed / Needs Context",
+            "summary": "Seven companies do hold the Part A/B Medicare Administrative Contractor (MAC) contracts across the jurisdictions, and several are Blue-plan affiliated (Palmetto GBA is tied to BlueCross BlueShield of South Carolina; First Coast and Novitas share one parent, GuideWell). But saying the 7 MACs are owned by 7 different BCBS companies overstates it, since some share parents. On salaries, an anonymous group of SC insurance executives sued on Dec 11 to block release of their pay data after records requests about BCBS of South Carolina; the filing does not name the company or the plaintiffs. Replies are mostly suggestions rather than corrections.",
+            "sources": [
+              {
+                "label": "RACmonitor: Who is whom among the MACs",
+                "url": "https://racmonitor.medlearn.com/who-is-whom-among-the-macs/"
+              },
+              {
+                "label": "GuideWell Source: parent of First Coast and Novitas (MACs)",
+                "url": "https://www.guidewellsource.com/about.html"
+              },
+              {
+                "label": "Find-A-Code: Palmetto GBA contractor record (BCBS of South Carolina)",
+                "url": "https://www.findacode.com/medicare/coverage/medicare-contractor.php?id=88"
+              },
+              {
+                "label": "Insurance Journal: SC insurance execs ask court to block compensation release",
+                "url": "https://www.insurancejournal.com/news/southeast/2026/12/22/896841.htm"
+              }
+            ]
+          }
+        },
+        {
+          "rank": 7,
+          "author": "@JimHendley4NC",
+          "url": "https://x.com/JimHendley4NC/status/2138697863165043051",
+          "date": "2027-01-01 01:04 ICT",
+          "likes": 15,
+          "reposts": 4,
+          "bookmarks": 0,
+          "topics": [
+            "Rx pricing & PBMs",
+            "regulation & policy"
+          ],
+          "text": "Starting Friday, North Carolina makes insurers count at least 90% of drug-company rebates before calculating what many patients owe for prescriptions.\n\nDrugmakers pay these rebates to middlemen called pharmacy benefit managers. Three of them, CVS Caremark, Express Scripts and Optum Rx, control roughly 80% of that market nationwide, according to the Paragon Health Institute, as WRAL reported last night.\nUntil now, patients could end up paying a percentage of a drug's higher price even though their insurer ultimately pays less. Here's a simplified example. A medicine lists for $500 and the rebate is $200. At 20% coinsurance, you'd pay $100 without the rebate. Under the new rule, your share is calculated on $320, so you pay $64.\n\nThis is part of the SCRIPT Act, sponsored by Republican Sen. Benton Sawrey of Johnston County. The legislature passed it unanimously, and Gov. Josh Stein signed it in 2025. The law also protects independent pharmacies and stops those middlemen from forcing patients to use only mail order.\n\nKnow what your plan does before your next refill. Fixed copays don't have to go down, and many self-funded employer plans aren't covered by state insurance rules. If you pay a percentage or are working toward a deductible, ask your insurer how the change applies.\nIf somebody negotiates a discount on the medicine I'm taking, I'd like a little of that discount to make it all the way to me. Funny how that still qualifies as reform.\n\nDoes your North Carolina hometown still have a local pharmacy where the pharmacist knows you by name?",
+          "factCheck": {
+            "verdict": "Verified",
+            "summary": "WRAL confirms that from January 1, 2027, North Carolina's SCRIPT Act (Senate Bill 479, sponsored by Sen. Benton Sawrey, passed unanimously, signed by Gov. Josh Stein in July 2025) requires covered insurers to subtract at least 90% of manufacturer rebates when calculating deductibles and coinsurance, bars forced mail-order and adds protections for independent pharmacies. The ~80% PBM market-share figure is attributed to Paragon Health Institute. WRAL adds that self-funded employer plans fall outside state rules but are subject to a separate federal rebate law passed in February 2026.",
+            "sources": [
+              {
+                "label": "WRAL: New NC law could lower prescription drug costs in 2027",
+                "url": "https://www.wral.com/news/nccapitol/new-nc-law-lower-prescription-drug-costs-who-could-benefit-december-2026/"
+              }
+            ]
+          }
+        },
+        {
+          "rank": 8,
+          "author": "@InNomeniDei",
+          "url": "https://x.com/InNomeniDei/status/2138490323529552296",
+          "date": "2026-12-31 11:19 ICT",
+          "likes": 18,
+          "reposts": 0,
+          "bookmarks": 0,
+          "topics": [
+            "cash-pay pharmacy",
+            "competitors"
+          ],
+          "text": "$7.85 for thirty 50mg Sildenafil (Viagra) from Amazon Pharmacy, arrives at 8am. \n\nWe live in the greatest time, gents. https://t.co/YfMDdUuG0w",
+          "factCheck": {
+            "verdict": "Unverified",
+            "summary": "This is a personal price report backed by a screenshot; the exact $7.85 price for 30 sildenafil 50 mg tablets could not be independently confirmed. Published price checks show Amazon Pharmacy's cash price for generic sildenafil in a similarly low range (for example, about $3.44 for a 6-day supply of 100 mg with Prime in November 2026), so the figure is plausible. Replies raise no price corrections; one user notes being screened out by the intake questionnaire.",
+            "sources": [
+              {
+                "label": "EDMedGuides: Amazon Pharmacy sildenafil cost 2026",
+                "url": "https://edmedguides.com/guides/amazon-pharmacy-ed-meds/"
+              }
+            ]
+          }
+        },
+        {
+          "rank": 9,
+          "author": "@kurtsaltrichter",
+          "url": "https://x.com/kurtsaltrichter/status/2138611165538267351",
+          "date": "2026-12-31 19:20 ICT",
+          "likes": 13,
+          "reposts": 3,
+          "bookmarks": 0,
+          "topics": [
+            "employer benefits"
+          ],
+          "text": "A family health plan now costs an average of $28,303 a year, up 28% since 2021:\n\nEmployers cover $20,833 of that on average, and workers chip in $7,471, up 9% this year.\n\nAt firms with fewer than 200 workers, employees pay $9,687, or $2,847 more than at bigger companies.\n\nThat gap makes it harder for smaller businesses to compete with big employers for the same hires.\n\nWages are up 27% since 2021, roughly in step with premiums. For an owner, the average worker on a family plan costs the paycheck plus roughly $20,800 a year.\n\nData: KFF Employer Health Benefits Survey",
+          "factCheck": {
+            "verdict": "Mostly Accurate",
+            "summary": "KFF's 2026 Employer Health Benefits Survey confirms average family premiums of $28,303, worker contributions of $7,471 (up 9%, or $621), $9,687 at firms under 200 workers, and that premiums rose 28% and wages 27% since 2021. The employer share of $20,833 is simple subtraction from those figures. The $2,847 small-vs-large firm gap was not confirmed in the KFF release text checked.",
+            "sources": [
+              {
+                "label": "KFF: 2026 Employer Health Benefits Survey release",
+                "url": "https://www.kff.org/private-insurance/workers-now-pay-7471-on-average-annually-for-family-health-coverage-up-9-or-621-from-2025-benchmark-employer-health-benefits-survey-finds/"
+              }
+            ]
+          }
+        },
+        {
+          "rank": 10,
+          "author": "@TheHealthcareg",
+          "url": "https://x.com/TheHealthcareg/status/2138324912012235153",
+          "date": "2026-12-31 00:22 ICT",
+          "likes": 18,
+          "reposts": 6,
+          "bookmarks": 6,
+          "topics": [
+            "regulation & policy",
+            "Rx pricing & PBMs"
+          ],
+          "text": "Ok so Your HEALTHCARE costs GO UP  in 2 days. \n\n-Here's what's different on January 1:\nOn Medicare:\n-Part B goes up to $209.40 \n-Part B deductible rises to $292\n-Hospital deductible rises to $1,776\n-The drug out-of-pocket cap goes from $2,100 to $2,400\n\nGood news: Medicare's negotiated prices kick in for 15 more drugs, including Ozempic and Wegovy.\nOn ACA plans:\nThe out-of-pocket max goes up to $12,000 for one person and $24,000 for a family.\nHappy New Year, I guess 🙃\nNurse tip: check your plan's new numbers before your first appointment in January, not after the bill shows up.",
+          "factCheck": {
+            "verdict": "Verified",
+            "summary": "2027 figures check out: Part B premium $209.40, Part B deductible $292, Part A hospital deductible $1,776, Part D out-of-pocket cap rising from $2,100 to $2,400, negotiated Medicare prices for 15 drugs (including semaglutide: Ozempic, Rybelsus, Wegovy) starting January 1, and ACA out-of-pocket maximums of $12,000 / $24,000. A reply correctly notes out-of-pocket maximums are caps, not deductibles.",
+            "sources": [
+              {
+                "label": "MedicarePlanning: 2027 Part A & B premiums and deductibles",
+                "url": "https://www.medicareplanning.com/2027-medicare-part-a-b-premiums-deductibles/"
+              },
+              {
+                "label": "MedicarePartDPlans: 2027 Part D out-of-pocket cap $2,400",
+                "url": "https://www.medicarepartdplans.org/medicare-part-d-plans/medicare-part-d-plans-2027/medicare-part-d-out-of-pocket-maximum-2027/"
+              },
+              {
+                "label": "MedMind: Medicare negotiated prices for 15 drugs start Jan 1, 2027",
+                "url": "https://medmind.com/health-data/medicare-negotiated-prices"
+              },
+              {
+                "label": "Deductible Basics: 2027 ACA out-of-pocket maximum $12K / $24K",
+                "url": "https://deductiblebasics.org/out-of-pocket-maximum-2027"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-31",
       "posts": [
         {

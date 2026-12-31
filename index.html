@@ -460,6 +460,8 @@ a:focus-visible, select:focus-visible {
   .post, .panel { box-shadow: none; }
 }
 
+    html.js[data-day="2027-01-01"] .day-panel { display: none; }
+    html.js[data-day="2027-01-01"] #day-2027-01-01 { display: block; }
     html.js[data-day="2026-12-31"] .day-panel { display: none; }
     html.js[data-day="2026-12-31"] #day-2026-12-31 { display: block; }
     html.js[data-day="2026-12-30"] .day-panel { display: none; }
@@ -511,7 +513,8 @@ a:focus-visible, select:focus-visible {
             <div class="picker">
               <label for="day-picker">Select a day</label>
               <select id="day-picker">
-              <option value="2026-12-31" selected>2026-12-31 · 10 posts</option>
+              <option value="2027-01-01" selected>2027-01-01 · 10 posts</option>
+              <option value="2026-12-31">2026-12-31 · 10 posts</option>
               <option value="2026-12-30">2026-12-30 · 10 posts</option>
               <option value="2026-12-27">2026-12-27 · 10 posts</option>
               <option value="2026-12-26">2026-12-26 · 10 posts</option>
@@ -527,7 +530,8 @@ a:focus-visible, select:focus-visible {
             </div>
           <nav class="day-nav" aria-label="Archived days">
             <ul>
-            <li><a href="#day-2026-12-31" data-day-link="2026-12-31" aria-current="date">2026-12-31 · 10 posts</a></li>
+            <li><a href="#day-2027-01-01" data-day-link="2027-01-01" aria-current="date">2027-01-01 · 10 posts</a></li>
+            <li><a href="#day-2026-12-31" data-day-link="2026-12-31">2026-12-31 · 10 posts</a></li>
             <li><a href="#day-2026-12-30" data-day-link="2026-12-30">2026-12-30 · 10 posts</a></li>
             <li><a href="#day-2026-12-27" data-day-link="2026-12-27">2026-12-27 · 10 posts</a></li>
             <li><a href="#day-2026-12-26" data-day-link="2026-12-26">2026-12-26 · 10 posts</a></li>
@@ -541,10 +545,24 @@ a:focus-visible, select:focus-visible {
             <li><a href="#day-2026-12-18" data-day-link="2026-12-18">2026-12-18 · 10 posts</a></li>
             </ul>
           </nav>
-        <p class="legend">12 days archived.</p>
+        <p class="legend">13 days archived.</p>
       </section>
       <section class="panel" aria-labelledby="cal-heading">
         <h2 id="cal-heading">Calendar</h2>
+          <table class="calendar">
+            <caption>January 2027</caption>
+            <thead>
+              <tr><th scope="col"><abbr title="Sunday">Su</abbr></th><th scope="col"><abbr title="Monday">Mo</abbr></th><th scope="col"><abbr title="Tuesday">Tu</abbr></th><th scope="col"><abbr title="Wednesday">We</abbr></th><th scope="col"><abbr title="Thursday">Th</abbr></th><th scope="col"><abbr title="Friday">Fr</abbr></th><th scope="col"><abbr title="Saturday">Sa</abbr></th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="is-out"></td><td class="is-out"></td><td class="is-out"></td><td class="is-out"></td><td class="is-out"></td><td><a class="cal-day has-posts" href="#day-2027-01-01" data-day-link="2027-01-01" aria-current="date" aria-label="January 1, 2027, has a top 10 list">1</a></td><td><span class="cal-day">2</span></td></tr>
+              <tr><td><span class="cal-day">3</span></td><td><span class="cal-day">4</span></td><td><span class="cal-day">5</span></td><td><span class="cal-day">6</span></td><td><span class="cal-day">7</span></td><td><span class="cal-day">8</span></td><td><span class="cal-day">9</span></td></tr>
+              <tr><td><span class="cal-day">10</span></td><td><span class="cal-day">11</span></td><td><span class="cal-day">12</span></td><td><span class="cal-day">13</span></td><td><span class="cal-day">14</span></td><td><span class="cal-day">15</span></td><td><span class="cal-day">16</span></td></tr>
+              <tr><td><span class="cal-day">17</span></td><td><span class="cal-day">18</span></td><td><span class="cal-day">19</span></td><td><span class="cal-day">20</span></td><td><span class="cal-day">21</span></td><td><span class="cal-day">22</span></td><td><span class="cal-day">23</span></td></tr>
+              <tr><td><span class="cal-day">24</span></td><td><span class="cal-day">25</span></td><td><span class="cal-day">26</span></td><td><span class="cal-day">27</span></td><td><span class="cal-day">28</span></td><td><span class="cal-day">29</span></td><td><span class="cal-day">30</span></td></tr>
+              <tr><td><span class="cal-day">31</span></td><td class="is-out"></td><td class="is-out"></td><td class="is-out"></td><td class="is-out"></td><td class="is-out"></td><td class="is-out"></td></tr>
+            </tbody>
+          </table>
           <table class="calendar">
             <caption>December 2026</caption>
             <thead>
@@ -555,7 +573,7 @@ a:focus-visible, select:focus-visible {
               <tr><td><span class="cal-day">6</span></td><td><span class="cal-day">7</span></td><td><span class="cal-day">8</span></td><td><span class="cal-day">9</span></td><td><span class="cal-day">10</span></td><td><span class="cal-day">11</span></td><td><span class="cal-day">12</span></td></tr>
               <tr><td><span class="cal-day">13</span></td><td><span class="cal-day">14</span></td><td><span class="cal-day">15</span></td><td><span class="cal-day">16</span></td><td><span class="cal-day">17</span></td><td><a class="cal-day has-posts" href="#day-2026-12-18" data-day-link="2026-12-18" aria-label="December 18, 2026, has a top 10 list">18</a></td><td><a class="cal-day has-posts" href="#day-2026-12-19" data-day-link="2026-12-19" aria-label="December 19, 2026, has a top 10 list">19</a></td></tr>
               <tr><td><a class="cal-day has-posts" href="#day-2026-12-20" data-day-link="2026-12-20" aria-label="December 20, 2026, has a top 10 list">20</a></td><td><a class="cal-day has-posts" href="#day-2026-12-21" data-day-link="2026-12-21" aria-label="December 21, 2026, has a top 10 list">21</a></td><td><a class="cal-day has-posts" href="#day-2026-12-22" data-day-link="2026-12-22" aria-label="December 22, 2026, has a top 10 list">22</a></td><td><a class="cal-day has-posts" href="#day-2026-12-23" data-day-link="2026-12-23" aria-label="December 23, 2026, has a top 10 list">23</a></td><td><a class="cal-day has-posts" href="#day-2026-12-24" data-day-link="2026-12-24" aria-label="December 24, 2026, has a top 10 list">24</a></td><td><a class="cal-day has-posts" href="#day-2026-12-25" data-day-link="2026-12-25" aria-label="December 25, 2026, has a top 10 list">25</a></td><td><a class="cal-day has-posts" href="#day-2026-12-26" data-day-link="2026-12-26" aria-label="December 26, 2026, has a top 10 list">26</a></td></tr>
-              <tr><td><a class="cal-day has-posts" href="#day-2026-12-27" data-day-link="2026-12-27" aria-label="December 27, 2026, has a top 10 list">27</a></td><td><span class="cal-day">28</span></td><td><span class="cal-day">29</span></td><td><a class="cal-day has-posts" href="#day-2026-12-30" data-day-link="2026-12-30" aria-label="December 30, 2026, has a top 10 list">30</a></td><td><a class="cal-day has-posts" href="#day-2026-12-31" data-day-link="2026-12-31" aria-current="date" aria-label="December 31, 2026, has a top 10 list">31</a></td><td class="is-out"></td><td class="is-out"></td></tr>
+              <tr><td><a class="cal-day has-posts" href="#day-2026-12-27" data-day-link="2026-12-27" aria-label="December 27, 2026, has a top 10 list">27</a></td><td><span class="cal-day">28</span></td><td><span class="cal-day">29</span></td><td><a class="cal-day has-posts" href="#day-2026-12-30" data-day-link="2026-12-30" aria-label="December 30, 2026, has a top 10 list">30</a></td><td><a class="cal-day has-posts" href="#day-2026-12-31" data-day-link="2026-12-31" aria-label="December 31, 2026, has a top 10 list">31</a></td><td class="is-out"></td><td class="is-out"></td></tr>
             </tbody>
           </table>
         <p class="legend"><span class="swatch" aria-hidden="true"></span> Date with a list</p>
@@ -568,7 +586,442 @@ a:focus-visible, select:focus-visible {
         </style>
         <p class="noscript-note">Every archived day is expanded below, newest first, with the full text of each post.</p>
       </noscript>
-        <section class="day-panel is-selected" id="day-2026-12-31" data-date="2026-12-31">
+        <section class="day-panel is-selected" id="day-2027-01-01" data-date="2027-01-01">
+          <header class="day-header">
+            <h2><time datetime="2027-01-01">2027-01-01</time></h2>
+            <p class="day-count">10 posts</p>
+            <p class="day-files"><a href="days/2027-01-01.html">Day page</a><a href="days/2027-01-01.md">Day markdown</a></p>
+          </header>
+          <div class="post-list">
+        <article class="post" id="post-2027-01-01-rank-1" data-rank="1" data-author="@JCanNuSH" data-likes="44" data-reposts="4" data-bookmarks="12">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">1</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/JCanNuSH/status/2138625611400671742">@JCanNuSH</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-31T20:17:00+07:00">2026-12-31 20:17 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/JCanNuSH/status/2138625611400671742">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/JCanNuSH/status/2138625611400671742">https://x.com/JCanNuSH/status/2138625611400671742</a></p>
+          <ul class="metrics">
+            <li><strong>44</strong> likes</li>
+            <li><strong>4</strong> reposts</li>
+            <li><strong>12</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>GLP-1 &amp; DTC</li>
+            <li>Rx pricing &amp; PBMs</li>
+            <li>competitors</li>
+          </ul>
+          <div class="post-text">🔔 Lilly is offering a $100 discount for their Zepbound Self-Pay options thru March
+▪️Only applies to patients who haven’t purchased a Zepbound vial or KwikPen in the last 3 months.
+▪️$100 off your first two fills of either 2.5 or 5mg, making those $199 and $299 respectively.
+▪️Ends March 31, 2027
+▪️ALSO making the three lowest doses of Foundayo $149-199 a month through March. 2.5mg will be $149 (normally $199) and 5.5mg will be $199 (normally $299)
+
+This does NOT help existing customers, who may be temped away with Glemway’s $299 pricing vs $449 for Zep 7.5mg+ (or $399 for 5mg). 
+
+Let’s get a real price cut for your long term Self-Pay customers, Lilly. 
+
+https://t.co/XXOKOALFv2</div>
+          <aside class="fact-check" aria-label="Fact check">
+            <div class="fact-check-head">
+              <span class="fact-check-label">Fact check</span>
+              <span class="fact-check-verdict verdict-verified">Verified</span>
+            </div>
+            <p class="fact-check-summary">Lilly's announcement confirms $100 off each of the first two monthly self-pay Zepbound fills from January 1 to March 31, 2027, for new patients or those without a self-pay fill in at least three months, and limited-time Foundayo prices of $149 (2.5 mg) and $199 (5.5 mg) through March 31. Glemway's $299 all-dose self-pay price and Zepbound's $449 top-dose price also check out. Replies largely agree it targets new starts rather than existing self-pay patients; no factual pushback.</p>
+            <p class="fact-check-sources"><strong>Sources:</strong> <a href="https://chaindrugreview.com/lilly-announces-100-discounts-encourages-healthy-resolutions/" target="_blank" rel="noopener noreferrer">Chain Drug Review: Lilly announces $100 Zepbound discounts</a>, <a href="https://www.midgardfinance.com/blog/2026/12/18/glemway-price-weight-loss/" target="_blank" rel="noopener noreferrer">Midgard Finance: FDA approves Glemway with $299 self-pay offer</a></p>
+          </aside>
+        </article>
+        <article class="post" id="post-2027-01-01-rank-2" data-rank="2" data-author="@TimMaguire25" data-likes="11" data-reposts="1" data-bookmarks="4">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">2</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/TimMaguire25/status/2138099674208702839">@TimMaguire25</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-30T09:27:00+07:00">2026-12-30 09:27 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/TimMaguire25/status/2138099674208702839">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/TimMaguire25/status/2138099674208702839">https://x.com/TimMaguire25/status/2138099674208702839</a></p>
+          <ul class="metrics">
+            <li><strong>11</strong> likes</li>
+            <li><strong>1</strong> reposts</li>
+            <li><strong>4</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>GLP-1 &amp; DTC</li>
+            <li>competitors</li>
+            <li>Rx pricing &amp; PBMs</li>
+          </ul>
+          <div class="post-text">Novo Nordisk's new obesity drug lost its head-to-head trial against tirzepatide. Novo priced it below tirzepatide anyway.
+
+The numbers
+Glemway, the drug tested as CagriSema, was approved December 17. It costs $299 a month at every dose for people paying cash, after a $149 first fill. Wegovy costs $349 and Zepbound $449 at its higher doses. In the 84-week head-to-head trial, people lost 20.2% of their weight on Glemway versus 23.6% on tirzepatide, and Glemway missed its goal of showing it was no worse.
+
+The case for the price
+Against semaglutide alone, Glemway clearly does more: 20.4% versus 14.9%. For someone paying out of pocket, a drug that beats Wegovy and costs $50 less is a simple pitch. It reaches telehealth platforms this week, before insurers have decided anything.
+
+The case against
+About 80% of patients had stomach side effects in the main trial, compared with 40% on placebo. Insurers that pay for one obesity drug will likely pick on efficacy, and tirzepatide wins that comparison.
+
+My take
+Novo is pricing to the patient's wallet, not to its efficacy rank. In a cash-pay market, that may be the smarter call.
+
+Would you choose the cheaper drug or the stronger one if you were paying yourself?</div>
+          <aside class="fact-check" aria-label="Fact check">
+            <div class="fact-check-head">
+              <span class="fact-check-label">Fact check</span>
+              <span class="fact-check-verdict verdict-mostly-accurate">Mostly Accurate</span>
+            </div>
+            <p class="fact-check-summary">Approval on December 17, the $149 first fill then $299 a month at every dose, Wegovy at $349 and Zepbound at $449 for top doses, and telehealth availability in late December are confirmed. In REDEFINE 4 (84 weeks), Glemway missed non-inferiority to tirzepatide, 20.2% vs 23.6% on a treatment-regimen basis (23.0% vs 25.5% on the efficacy estimand), and about 80% vs 40% had GI side effects in REDEFINE 1. The $149 first fill applies only to the two lowest doses, and the 14.9% semaglutide comparison was not confirmed in the sources checked; one reply argues the head-to-head trial's flexible dosing complicates the comparison.</p>
+            <p class="fact-check-sources"><strong>Sources:</strong> <a href="https://www.midgardfinance.com/blog/2026/12/18/glemway-price-weight-loss/" target="_blank" rel="noopener noreferrer">Midgard Finance: FDA approves Glemway with $299 self-pay offer</a>, <a href="https://www.ainvest.com/news/glemway-is-approved-novo-priced-it-below-wegovy-for-cash-payers-2612/" target="_blank" rel="noopener noreferrer">AInvest: Glemway approved, priced below Wegovy for cash payers</a></p>
+          </aside>
+        </article>
+        <article class="post" id="post-2027-01-01-rank-3" data-rank="3" data-author="@CMerandi" data-likes="499" data-reposts="221" data-bookmarks="63">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">3</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/CMerandi/status/2138247078304153984">@CMerandi</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-30T19:13:00+07:00">2026-12-30 19:13 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/CMerandi/status/2138247078304153984">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/CMerandi/status/2138247078304153984">https://x.com/CMerandi/status/2138247078304153984</a></p>
+          <ul class="metrics">
+            <li><strong>499</strong> likes</li>
+            <li><strong>221</strong> reposts</li>
+            <li><strong>63</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>regulation &amp; policy</li>
+            <li>telehealth</li>
+          </ul>
+          <div class="post-text">This is a video of a hospice director who’s appalled by the DEA’s new telehealth regulations
+
+Hospice nurses are expressing concerns about delays in getting morphine and other medications to dying patients.
+
+Imagine your loved one actively dying on a Friday night and the hospice nurse has to jump through additional hoops just to get that person comfortable.
+
+Never forget the role addiction organizations have played in lobbying for greater restrictions on opioid prescribing!!!! 
+
+Who’s conducting oversight of the DEA? Why haven’t the members of Congress responsible for DEA oversight adequately addressed these concerns? @SenWhitehouse are you’re going to do something?
+
+How much more suffering are we going to subject Americans to before a DEA oversight hearing is called?
+
+Even dying Americans cannot escape the government’s war on pain medication.</div>
+          <aside class="fact-check" aria-label="Fact check">
+            <div class="fact-check-head">
+              <span class="fact-check-label">Fact check</span>
+              <span class="fact-check-verdict verdict-mixed">Mixed / Needs Context</span>
+            </div>
+            <p class="fact-check-summary">DEA's final Special Registration for Telemedicine rule is real and took effect January 1, 2027, and the hospice physicians' group AAHPM says its new registration, video-visit and prescribing requirements could delay treatment, especially at hospice admission. But the rule also creates an Advanced Telemedicine Prescribing Registration explicitly meant for specialists such as hospice physicians, and it governs remote prescribing without an in-person evaluation rather than in-person hospice care. The video's specific claims were not independently checked; replies mostly ask what the rule actually changes.</p>
+            <p class="fact-check-sources"><strong>Sources:</strong> <a href="https://www.dea.gov/press-releases/2026/12/02/dea-finalizes-special-registration-for-telemedicine-establishing" target="_blank" rel="noopener noreferrer">DEA press release: Special Registration for Telemedicine final rule (Dec 2, 2026)</a>, <a href="https://aahpm.org/advocacy/health-policy/dea-telemedicine-prescribing-final-rule/" target="_blank" rel="noopener noreferrer">AAHPM: DEA telemedicine prescribing final rule and hospice</a></p>
+          </aside>
+        </article>
+        <article class="post" id="post-2027-01-01-rank-4" data-rank="4" data-author="@Jrolz1" data-likes="14" data-reposts="1" data-bookmarks="12">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">4</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/Jrolz1/status/2138290032079262079">@Jrolz1</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-30T22:04:00+07:00">2026-12-30 22:04 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/Jrolz1/status/2138290032079262079">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/Jrolz1/status/2138290032079262079">https://x.com/Jrolz1/status/2138290032079262079</a></p>
+          <ul class="metrics">
+            <li><strong>14</strong> likes</li>
+            <li><strong>1</strong> reposts</li>
+            <li><strong>12</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>competitors</li>
+            <li>GLP-1 &amp; DTC</li>
+            <li>telehealth</li>
+          </ul>
+          <div class="post-text">Am I worried about Amazon getting into GLP-1 care? Depends what the pitch is.
+
+If it's "you can do this online," yeah, I'd be worried.
+
+Amazon One Medical already offers cash-pay weight management visits. It starts at $39 to message a provider or $59 for video. Those are visit fees. Medication is separate.
+
+I actually like Amazon being in this market. It gives more people a familiar place to start.
+
+Where I disagree is the idea that the patient will automatically stay with the biggest name.
+
+Say someone has a question before their next appointment. Can they reach a person who knows their case? Can you tell them what next month costs without making them call three different numbers?
+
+If you do that well, you've got a pitch I'd listen to. If all you've got is a signup link, Amazon would worry me plenty.</div>
+          <aside class="fact-check" aria-label="Fact check">
+            <div class="fact-check-head">
+              <span class="fact-check-label">Fact check</span>
+              <span class="fact-check-verdict verdict-verified">Verified</span>
+            </div>
+            <p class="fact-check-summary">Amazon confirms One Medical offers cash-pay, on-demand weight-loss care via $39 direct messaging or $59 video visits, now in 48 states and DC, with GLP-1 medication priced separately through Amazon Pharmacy. The rest of the post is opinion on retention and service. One reply adds that smaller players should compete on post-checkout support rather than visit price.</p>
+            <p class="fact-check-sources"><strong>Sources:</strong> <a href="https://www.aboutamazon.com/news/retail/amazon-glp1-management-program" target="_blank" rel="noopener noreferrer">About Amazon: One Medical weight management care in 48 states + DC</a></p>
+          </aside>
+        </article>
+        <article class="post" id="post-2027-01-01-rank-5" data-rank="5" data-author="@jorjittoo" data-likes="30" data-reposts="0" data-bookmarks="1">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">5</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/jorjittoo/status/2138236154709213258">@jorjittoo</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-30T18:30:00+07:00">2026-12-30 18:30 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/jorjittoo/status/2138236154709213258">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/jorjittoo/status/2138236154709213258">https://x.com/jorjittoo/status/2138236154709213258</a></p>
+          <ul class="metrics">
+            <li><strong>30</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>1</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>competitors</li>
+            <li>telehealth</li>
+          </ul>
+          <div class="post-text">Hims &amp; Hers reported monthly revenue per average subscriber of $105 in Q3 2026, up from $81 a year earlier
+
+But the calculation includes revenue from one-time buyers who aren't counted as subscribers
+
+Excluding those purchases, the figure would be approximately $95
+
+$HIMS
+
+Always read how a company defines its KPIs</div>
+          <aside class="fact-check" aria-label="Fact check">
+            <div class="fact-check-head">
+              <span class="fact-check-label">Fact check</span>
+              <span class="fact-check-verdict verdict-verified">Verified</span>
+            </div>
+            <p class="fact-check-summary">Hims &amp; Hers reported Q3 2026 monthly revenue per average subscriber of $105, up from $81, and the company's 10-Q (as summarized by Stock Titan) says the metric includes sales to one-time buyers and would be about $10 lower without them, consistent with the post's ~$95. Replies agree; some note $95 still reflects growth.</p>
+            <p class="fact-check-sources"><strong>Sources:</strong> <a href="https://www.stocktitan.net/articles/hims-hers-q3-2026-earnings-subscribers-fall-to-2-79-million" target="_blank" rel="noopener noreferrer">Stock Titan: Hims &amp; Hers Q3 2026 earnings and 10-Q subscriber metrics</a></p>
+          </aside>
+        </article>
+        <article class="post" id="post-2027-01-01-rank-6" data-rank="6" data-author="@mcuban" data-likes="594" data-reposts="64" data-bookmarks="164">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">6</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/mcuban/status/2138081218306396178">@mcuban</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-30T08:14:00+07:00">2026-12-30 08:14 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/mcuban/status/2138081218306396178">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/mcuban/status/2138081218306396178">https://x.com/mcuban/status/2138081218306396178</a></p>
+          <ul class="metrics">
+            <li><strong>594</strong> likes</li>
+            <li><strong>64</strong> reposts</li>
+            <li><strong>164</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>regulation &amp; policy</li>
+            <li>Rx pricing &amp; PBMs</li>
+          </ul>
+          <div class="post-text">Ok MFA advocates.  Let's try to make this work.  Here are the challenges we need to overcome.  Pls tell me where I'm wrong.  I'm still figuring out a lot of the process details. 
+
+Reduced Claims processing  administrative costs  are  key cost reduction advantages of MFA.  
+
+The foundation of this advantage is that all claims processing would move to MAC (Medicare admin Contractors ) correct ? 
+
+There are 7 operating contracts that cover the nation's 12 regions.  
+
+When we move to MFA, we would have to stick to using these contractors, because that's what the Medicare law says and no where in the MFA legislation does it mention how to deal with MACs.  
+
+The challenge is that these 7 MACs are owned and operated by 7 BCBS insurance companies. 
+
+The CEOs for 6 of which are paid quite a bit of money, and the CEO of BCBS of SC is suing to prevent their names and salaries from being made public
+
+My concern is that if we have these big BCBS conglomerates running the administration of Claims for all of MFA, at some point it could be a Trojan horse for them to introduce various kinds of friction and cost 
+
+To be clear, these contracts are very buttoned up. But, if the entire claims processing infrastructure owned  by insurance CEOs getting paid a fortune, it's inevitable something will happen. 
+
+My suggestions are for 
+1. Check to see if the ins companies can be made to divest the MACs
+2. See if the feds can take over these companies (not saying it should. But we should know if its possible legally, economically  and operationally. 
+3. Who would run these MACs.  Can you retain all the employees given hiring and pay limits ? 
+4. If we continue to use them as contractors,  how do we button up the contracts even further and open up bidding to encourage more bidders ? 
+5. What happens if there is a public option or the age for Medicare is reduced ? Can they handle the volumes ? 
+Can audits handle the volumes? There have been some desk audit questions. 
+6. Could there be "opt in " providers that commit to work for MFA rates and can use the lower cost claims processing or is there a better way ? 
+
+My 2c as an entrepreneur, if we can go to the expected standardized claims, with NCD and LCD continued for denials.  There is a chance that expanding the claims processing system to a growing number of  providers, the cost benefits could accurately to them and doctors and give MFA proponents a foundation of actual costs to determine what it would actually cost to implement.  
+
+Sorry for any typos  
+
+Thoughts ? 
+Suggestions ? 
+Comments ?</div>
+          <aside class="fact-check" aria-label="Fact check">
+            <div class="fact-check-head">
+              <span class="fact-check-label">Fact check</span>
+              <span class="fact-check-verdict verdict-mixed">Mixed / Needs Context</span>
+            </div>
+            <p class="fact-check-summary">Seven companies do hold the Part A/B Medicare Administrative Contractor (MAC) contracts across the jurisdictions, and several are Blue-plan affiliated (Palmetto GBA is tied to BlueCross BlueShield of South Carolina; First Coast and Novitas share one parent, GuideWell). But saying the 7 MACs are owned by 7 different BCBS companies overstates it, since some share parents. On salaries, an anonymous group of SC insurance executives sued on Dec 11 to block release of their pay data after records requests about BCBS of South Carolina; the filing does not name the company or the plaintiffs. Replies are mostly suggestions rather than corrections.</p>
+            <p class="fact-check-sources"><strong>Sources:</strong> <a href="https://racmonitor.medlearn.com/who-is-whom-among-the-macs/" target="_blank" rel="noopener noreferrer">RACmonitor: Who is whom among the MACs</a>, <a href="https://www.guidewellsource.com/about.html" target="_blank" rel="noopener noreferrer">GuideWell Source: parent of First Coast and Novitas (MACs)</a>, <a href="https://www.findacode.com/medicare/coverage/medicare-contractor.php?id=88" target="_blank" rel="noopener noreferrer">Find-A-Code: Palmetto GBA contractor record (BCBS of South Carolina)</a>, <a href="https://www.insurancejournal.com/news/southeast/2026/12/22/896841.htm" target="_blank" rel="noopener noreferrer">Insurance Journal: SC insurance execs ask court to block compensation release</a></p>
+          </aside>
+        </article>
+        <article class="post" id="post-2027-01-01-rank-7" data-rank="7" data-author="@JimHendley4NC" data-likes="15" data-reposts="4" data-bookmarks="0">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">7</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/JimHendley4NC/status/2138697863165043051">@JimHendley4NC</a></h3>
+              <p class="posted">Posted <time datetime="2027-01-01T01:04:00+07:00">2027-01-01 01:04 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/JimHendley4NC/status/2138697863165043051">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/JimHendley4NC/status/2138697863165043051">https://x.com/JimHendley4NC/status/2138697863165043051</a></p>
+          <ul class="metrics">
+            <li><strong>15</strong> likes</li>
+            <li><strong>4</strong> reposts</li>
+            <li><strong>0</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>Rx pricing &amp; PBMs</li>
+            <li>regulation &amp; policy</li>
+          </ul>
+          <div class="post-text">Starting Friday, North Carolina makes insurers count at least 90% of drug-company rebates before calculating what many patients owe for prescriptions.
+
+Drugmakers pay these rebates to middlemen called pharmacy benefit managers. Three of them, CVS Caremark, Express Scripts and Optum Rx, control roughly 80% of that market nationwide, according to the Paragon Health Institute, as WRAL reported last night.
+Until now, patients could end up paying a percentage of a drug's higher price even though their insurer ultimately pays less. Here's a simplified example. A medicine lists for $500 and the rebate is $200. At 20% coinsurance, you'd pay $100 without the rebate. Under the new rule, your share is calculated on $320, so you pay $64.
+
+This is part of the SCRIPT Act, sponsored by Republican Sen. Benton Sawrey of Johnston County. The legislature passed it unanimously, and Gov. Josh Stein signed it in 2025. The law also protects independent pharmacies and stops those middlemen from forcing patients to use only mail order.
+
+Know what your plan does before your next refill. Fixed copays don't have to go down, and many self-funded employer plans aren't covered by state insurance rules. If you pay a percentage or are working toward a deductible, ask your insurer how the change applies.
+If somebody negotiates a discount on the medicine I'm taking, I'd like a little of that discount to make it all the way to me. Funny how that still qualifies as reform.
+
+Does your North Carolina hometown still have a local pharmacy where the pharmacist knows you by name?</div>
+          <aside class="fact-check" aria-label="Fact check">
+            <div class="fact-check-head">
+              <span class="fact-check-label">Fact check</span>
+              <span class="fact-check-verdict verdict-verified">Verified</span>
+            </div>
+            <p class="fact-check-summary">WRAL confirms that from January 1, 2027, North Carolina's SCRIPT Act (Senate Bill 479, sponsored by Sen. Benton Sawrey, passed unanimously, signed by Gov. Josh Stein in July 2025) requires covered insurers to subtract at least 90% of manufacturer rebates when calculating deductibles and coinsurance, bars forced mail-order and adds protections for independent pharmacies. The ~80% PBM market-share figure is attributed to Paragon Health Institute. WRAL adds that self-funded employer plans fall outside state rules but are subject to a separate federal rebate law passed in February 2026.</p>
+            <p class="fact-check-sources"><strong>Sources:</strong> <a href="https://www.wral.com/news/nccapitol/new-nc-law-lower-prescription-drug-costs-who-could-benefit-december-2026/" target="_blank" rel="noopener noreferrer">WRAL: New NC law could lower prescription drug costs in 2027</a></p>
+          </aside>
+        </article>
+        <article class="post" id="post-2027-01-01-rank-8" data-rank="8" data-author="@InNomeniDei" data-likes="18" data-reposts="0" data-bookmarks="0">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">8</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/InNomeniDei/status/2138490323529552296">@InNomeniDei</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-31T11:19:00+07:00">2026-12-31 11:19 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/InNomeniDei/status/2138490323529552296">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/InNomeniDei/status/2138490323529552296">https://x.com/InNomeniDei/status/2138490323529552296</a></p>
+          <ul class="metrics">
+            <li><strong>18</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>0</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>cash-pay pharmacy</li>
+            <li>competitors</li>
+          </ul>
+          <div class="post-text">$7.85 for thirty 50mg Sildenafil (Viagra) from Amazon Pharmacy, arrives at 8am. 
+
+We live in the greatest time, gents. https://t.co/YfMDdUuG0w</div>
+          <aside class="fact-check" aria-label="Fact check">
+            <div class="fact-check-head">
+              <span class="fact-check-label">Fact check</span>
+              <span class="fact-check-verdict verdict-unverified">Unverified</span>
+            </div>
+            <p class="fact-check-summary">This is a personal price report backed by a screenshot; the exact $7.85 price for 30 sildenafil 50 mg tablets could not be independently confirmed. Published price checks show Amazon Pharmacy's cash price for generic sildenafil in a similarly low range (for example, about $3.44 for a 6-day supply of 100 mg with Prime in November 2026), so the figure is plausible. Replies raise no price corrections; one user notes being screened out by the intake questionnaire.</p>
+            <p class="fact-check-sources"><strong>Sources:</strong> <a href="https://edmedguides.com/guides/amazon-pharmacy-ed-meds/" target="_blank" rel="noopener noreferrer">EDMedGuides: Amazon Pharmacy sildenafil cost 2026</a></p>
+          </aside>
+        </article>
+        <article class="post" id="post-2027-01-01-rank-9" data-rank="9" data-author="@kurtsaltrichter" data-likes="13" data-reposts="3" data-bookmarks="0">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">9</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/kurtsaltrichter/status/2138611165538267351">@kurtsaltrichter</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-31T19:20:00+07:00">2026-12-31 19:20 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/kurtsaltrichter/status/2138611165538267351">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/kurtsaltrichter/status/2138611165538267351">https://x.com/kurtsaltrichter/status/2138611165538267351</a></p>
+          <ul class="metrics">
+            <li><strong>13</strong> likes</li>
+            <li><strong>3</strong> reposts</li>
+            <li><strong>0</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>employer benefits</li>
+          </ul>
+          <div class="post-text">A family health plan now costs an average of $28,303 a year, up 28% since 2021:
+
+Employers cover $20,833 of that on average, and workers chip in $7,471, up 9% this year.
+
+At firms with fewer than 200 workers, employees pay $9,687, or $2,847 more than at bigger companies.
+
+That gap makes it harder for smaller businesses to compete with big employers for the same hires.
+
+Wages are up 27% since 2021, roughly in step with premiums. For an owner, the average worker on a family plan costs the paycheck plus roughly $20,800 a year.
+
+Data: KFF Employer Health Benefits Survey</div>
+          <aside class="fact-check" aria-label="Fact check">
+            <div class="fact-check-head">
+              <span class="fact-check-label">Fact check</span>
+              <span class="fact-check-verdict verdict-mostly-accurate">Mostly Accurate</span>
+            </div>
+            <p class="fact-check-summary">KFF's 2026 Employer Health Benefits Survey confirms average family premiums of $28,303, worker contributions of $7,471 (up 9%, or $621), $9,687 at firms under 200 workers, and that premiums rose 28% and wages 27% since 2021. The employer share of $20,833 is simple subtraction from those figures. The $2,847 small-vs-large firm gap was not confirmed in the KFF release text checked.</p>
+            <p class="fact-check-sources"><strong>Sources:</strong> <a href="https://www.kff.org/private-insurance/workers-now-pay-7471-on-average-annually-for-family-health-coverage-up-9-or-621-from-2025-benchmark-employer-health-benefits-survey-finds/" target="_blank" rel="noopener noreferrer">KFF: 2026 Employer Health Benefits Survey release</a></p>
+          </aside>
+        </article>
+        <article class="post" id="post-2027-01-01-rank-10" data-rank="10" data-author="@TheHealthcareg" data-likes="18" data-reposts="6" data-bookmarks="6">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">10</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/TheHealthcareg/status/2138324912012235153">@TheHealthcareg</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-31T00:22:00+07:00">2026-12-31 00:22 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/TheHealthcareg/status/2138324912012235153">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/TheHealthcareg/status/2138324912012235153">https://x.com/TheHealthcareg/status/2138324912012235153</a></p>
+          <ul class="metrics">
+            <li><strong>18</strong> likes</li>
+            <li><strong>6</strong> reposts</li>
+            <li><strong>6</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>regulation &amp; policy</li>
+            <li>Rx pricing &amp; PBMs</li>
+          </ul>
+          <div class="post-text">Ok so Your HEALTHCARE costs GO UP  in 2 days. 
+
+-Here's what's different on January 1:
+On Medicare:
+-Part B goes up to $209.40 
+-Part B deductible rises to $292
+-Hospital deductible rises to $1,776
+-The drug out-of-pocket cap goes from $2,100 to $2,400
+
+Good news: Medicare's negotiated prices kick in for 15 more drugs, including Ozempic and Wegovy.
+On ACA plans:
+The out-of-pocket max goes up to $12,000 for one person and $24,000 for a family.
+Happy New Year, I guess 🙃
+Nurse tip: check your plan's new numbers before your first appointment in January, not after the bill shows up.</div>
+          <aside class="fact-check" aria-label="Fact check">
+            <div class="fact-check-head">
+              <span class="fact-check-label">Fact check</span>
+              <span class="fact-check-verdict verdict-verified">Verified</span>
+            </div>
+            <p class="fact-check-summary">2027 figures check out: Part B premium $209.40, Part B deductible $292, Part A hospital deductible $1,776, Part D out-of-pocket cap rising from $2,100 to $2,400, negotiated Medicare prices for 15 drugs (including semaglutide: Ozempic, Rybelsus, Wegovy) starting January 1, and ACA out-of-pocket maximums of $12,000 / $24,000. A reply correctly notes out-of-pocket maximums are caps, not deductibles.</p>
+            <p class="fact-check-sources"><strong>Sources:</strong> <a href="https://www.medicareplanning.com/2027-medicare-part-a-b-premiums-deductibles/" target="_blank" rel="noopener noreferrer">MedicarePlanning: 2027 Part A &amp; B premiums and deductibles</a>, <a href="https://www.medicarepartdplans.org/medicare-part-d-plans/medicare-part-d-plans-2027/medicare-part-d-out-of-pocket-maximum-2027/" target="_blank" rel="noopener noreferrer">MedicarePartDPlans: 2027 Part D out-of-pocket cap $2,400</a>, <a href="https://medmind.com/health-data/medicare-negotiated-prices" target="_blank" rel="noopener noreferrer">MedMind: Medicare negotiated prices for 15 drugs start Jan 1, 2027</a>, <a href="https://deductiblebasics.org/out-of-pocket-maximum-2027" target="_blank" rel="noopener noreferrer">Deductible Basics: 2027 ACA out-of-pocket maximum $12K / $24K</a></p>
+          </aside>
+        </article>
+          </div>
+        </section>
+        <section class="day-panel" id="day-2026-12-31" data-date="2026-12-31">
           <header class="day-header">
             <h2><time datetime="2026-12-31">2026-12-31</time></h2>
             <p class="day-count">10 posts</p>
