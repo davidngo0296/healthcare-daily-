@@ -10,6 +10,7 @@ Newest day first. Each fenced block is the original post text, verbatim. The new
 
 ## Days
 
+- [2027-01-02](#2027-01-02)
 - [2027-01-01](#2027-01-01)
 - [2026-12-31](#2026-12-31)
 - [2026-12-30](#2026-12-30)
@@ -23,6 +24,283 @@ Newest day first. Each fenced block is the original post text, verbatim. The new
 - [2026-12-20](#2026-12-20)
 - [2026-12-19](#2026-12-19)
 - [2026-12-18](#2026-12-18)
+
+## 2027-01-02
+
+- HTML: https://davidngo0296.github.io/healthcare-daily-/days/2027-01-02.html
+- Markdown: https://davidngo0296.github.io/healthcare-daily-/days/2027-01-02.md
+- Posts: 9
+
+### Rank 1 · @whwire
+
+- Author: @whwire
+- Link: https://x.com/whwire/status/2138983602385813511
+- Date (ICT): 2027-01-01 20:00 ICT
+- Likes: 200
+- Reposts: 84
+- Bookmarks: 81
+- Topics: regulation & policy, telehealth
+
+#### Full post text
+
+```text
+Nine federal changes for consumers and businesses take effect today, Jan. 1, 2027.
+
+- Medicaid: States generally must implement a community engagement requirement for certain Medicaid applicants and beneficiaries no later than Jan. 1, 2027, unless granted a good faith effort exemption, per the Centers for Medicare & Medicaid Services (CMS). Affected individuals must work or take part in educational or community service activities for at least 80 hours a month. CMS's rule also lists other ways to comply, including half-time enrollment in an educational program.
+
+- Medicare: For services furnished starting Jan. 1, 2027, the Medicare Part A inpatient hospital deductible is $1,776, per CMS. Daily coinsurance is $444 for the 61st through 90th day of hospitalization in a benefit period and $222 for the 21st through 100th day of extended care in a skilled nursing facility.
+
+- Telemedicine: The Drug Enforcement Administration's final rule creating special registrations for prescribing controlled substances via telemedicine takes effect Jan. 1. One registration authorizes qualified practitioners to prescribe schedule III-V controlled substances via telemedicine; an advanced registration covers schedule II-V for qualified specialized practitioners, such as psychiatrists and hospice care physicians. The DEA says its temporary prescribing authority remains in effect until the end of Aug. 15, 2027.
+
+- Consumer credit and leases: The exemption threshold for consumer credit transactions under the Truth in Lending Act rises from $73,400 to $76,300, per the Federal Reserve Board and the Consumer Financial Protection Bureau (CFPB). The exemption threshold for consumer leases rises by the same amount under a separate joint rule from the two agencies.
+
+- Credit reports: Consumer reporting agencies may charge consumers a maximum of $16.50 for a disclosure of their file in 2027, per the CFPB. Consumers retain the right to request a free file disclosure once every 12 months from nationwide consumer reporting agencies and nationwide specialty consumer reporting agencies.
+
+- TRICARE: A five-year extension of the TRICARE Childbirth and Breastfeeding Support Demonstration runs from Jan. 1, 2027, through Dec. 31, 2031, per the Department of Defense. During that time, beneficiaries in the United States and overseas can access certified labor doulas, certified lactation consultants and certified lactation counselors.
+
+- Nicaragua trade: Imported Nicaraguan goods that do not originate under the CAFTA-DR trade agreement become subject to a 10% tariff at 12:01 a.m. ET on Jan. 1, 2027, per the Office of the U.S. Trade Representative. The tariff was zero during 2026 and is scheduled to rise to 15% on Jan. 1, 2028.
+
+- Renewable fuel: The 2027 compliance year under the Environmental Protection Agency's (EPA) Renewable Fuel Standard starts Jan. 1. The EPA set standards for cellulosic biofuel, biomass-based diesel, advanced biofuel and total renewable fuel.
+
+- Supermarket refrigeration: The EPA set an interim global warming potential limit of 1,400 for supermarket refrigeration systems starting Jan. 1, 2027. A limit of 150 or 300, depending on the system, follows on Jan. 1, 2032.
+
+Sources:
+Medicaid: https://t.co/6uMXVZv5hT
+Medicare: https://t.co/JooANfUTUo
+Telemedicine: https://t.co/0uBwQqd9xJ
+Consumer credit: https://t.co/eRFZeHy2iR
+Consumer leases: https://t.co/BPHvbCzPqu
+Credit reports: https://t.co/NKUL9ItAA0
+TRICARE: https://t.co/iFvnyjes1C
+TRICARE extension dates: https://t.co/jyi73f1ikM
+Nicaragua: https://t.co/XMpTUMGabk
+Renewable fuel: https://t.co/nb7740Cgg9
+Supermarket refrigeration: https://t.co/9tiw9J2x06
+```
+
+**Fact check (Verified)**
+
+DEA's December 2 press release confirms its special-registration final rule takes effect January 1, 2027, with a Telemedicine Prescribing Registration for Schedule III-V and an Advanced registration for Schedule II-V covering specialists such as psychiatrists and hospice physicians. A December 28 correction left the dates unchanged, and the temporary telemedicine flexibilities run through August 15, 2027. CMS confirms the 2027 Part A deductible of $1,776 and daily coinsurance of $444 (days 61-90) and $222 (SNF days 21-100). One reply notes DEA expects its online application to open around mid-June, leaving a short window before August 15.
+
+**Sources:** [DEA: Special Registration for Telemedicine final rule](https://www.dea.gov/press-releases/2026/12/02/dea-finalizes-special-registration-for-telemedicine-establishing), [DPS Law: DEA telemedicine rules from Jan 1, 2027 (correction, Aug 15 date)](https://dpslaw.com/insights/dea-telemedicine-prescribing-after-dec-31-2026), [CMS: 2027 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles)
+
+### Rank 2 · @himshouse
+
+- Author: @himshouse
+- Link: https://x.com/himshouse/status/2139027153073418442
+- Date (ICT): 2027-01-01 22:53 ICT
+- Likes: 115
+- Reposts: 7
+- Bookmarks: 5
+- Topics: GLP-1 & DTC, competitors, telehealth
+
+#### Full post text
+
+```text
+$HIMS - ZEPBOUND NEW YEAR PROMO IS NOW LIVE https://t.co/0dAEWevQhk https://t.co/NhGAaMLqE2
+```
+
+**Fact check (Verified)**
+
+Hims' Zepbound KwikPen page shows the limited-time offer from January 1 to March 31, 2027: $100 off each of the first two fills at 2.5 mg ($199) or 5 mg ($299), for new patients or those without a recent self-pay fill. Lilly's release confirms the savings apply through LillyDirect, retail pharmacies and certain telehealth platforms. On Hims, medication also requires an active Care+ Weight Loss plan ($39 for the first month, then $149/month). Replies are supportive; one notes every telehealth brand will likely run the same promo.
+
+**Sources:** [Hims: Zepbound KwikPen offer terms](https://www.hims.com/shop/wl-start-zepbound-vial-fmp), [Lilly (PR Newswire): New Year Zepbound savings offer](https://www.prnewswire.com/news-releases/this-new-year-lilly-introduces-new-zepbound-tirzepatide-savings-offer-to-support-healthy-weight-resolutions-302976750.html)
+
+### Rank 3 · @erretthealth
+
+- Author: @erretthealth
+- Link: https://x.com/erretthealth/status/2138398285824147958
+- Date (ICT): 2026-12-31 05:14 ICT
+- Likes: 26
+- Reposts: 1
+- Bookmarks: 10
+- Topics: AI & distribution, telehealth, competitors
+
+#### Full post text
+
+```text
+You can talk to a clinician in Claude and Chat GPT now
+
+Feel like many telehealth brands are about to get cooked
+```
+
+**Fact check (Mostly Accurate)**
+
+Third-party services already let patients start a doctor visit from inside AI assistants: FutureClinic says a visit started in ChatGPT (via Codex) or Claude costs $40, with a licensed physician replying by message and able to prescribe. This comes from a third-party clinic, not a clinician service built by OpenAI or Anthropic. Whether it threatens telehealth brands is the author's opinion. Replies push back on the $40 price and on privacy/HIPAA concerns.
+
+**Sources:** [FutureClinic: cost of a doctor through ChatGPT or Claude](https://futureclinic.com/blog/cost-of-a-doctor-through-chatgpt-or-claude)
+
+### Rank 4 · @ZReitano
+
+- Author: @ZReitano
+- Link: https://x.com/ZReitano/status/2137686895081463869
+- Date (ICT): 2026-12-29 06:07 ICT
+- Likes: 81
+- Reposts: 5
+- Bookmarks: 21
+- Topics: employer benefits, GLP-1 & DTC, Rx pricing & PBMs
+
+#### Full post text
+
+```text
+I'm reading a lot of articles about rising employer health insurance costs, the total cost of GLP-1s, and employers dropping GLP-1 coverage.
+
+The math just doesn't math. 
+
+GLP-1s are a convenient scapegoat. Yes, they aren't cheap, but they're taking a disproportionate share of the blame.
+
+US health spending rose $404B in 2025 (from $5.31T to $5.71T). What drove the increase:
+
+- Hospitals: $161B (40%)
+- Physicians and clinics: $81B (20%)
+- Retail prescription drugs: $49B (12%)
+
+Net drug prices actually fell 0.5%. Hospital prices rose 3.3%.
+
+GLP-1s are a real line item. You hear about employers and municipalities spending tens or hundreds of millions on them. But that absolute number is misleading. In 2025, all retail prescription drugs in the US were $524B out of $5.7T in total health spending, about 9%. So even if GLP-1s are 20-25% of drug spend, they're 20-25% of ~9%. That's roughly 2% of the total. Even if GLP-1s were half of all drug spending growth, that's ~6% of the increase.
+
+So when employers say costs will rise ~11% next year and point at GLP-1s, the math doesn't back it up. GLP-1s are a slice of that increase, not the driver (and I'd argue a positive ROI one, but that's for another time).
+
+GLP-1s just aren't driving up overall healthcare costs that much. 
+
+If you want to know why the bill is going up, I'd start with the other ~98% of healthcare spending.
+```
+
+**Fact check (Mostly Accurate)**
+
+CMS data confirm 2025 US health spending of about $5.7 trillion, hospital spending up 9.7% to $1.8 trillion, retail prescription drugs at $523.8 billion (about 9% of the total), hospital prices up 3.3%, and retail drug prices down 0.5%. CMS also names GLP-1 use and intensity as the largest driver of retail drug growth, so GLP-1s are a real share of the increase. A reply from health economist Michael Chernew puts GLP-1s at 1.7 percentage points of 9.2% commercial spending growth in FY2025, more than the post's rough estimate. The conclusion that GLP-1s are not the main driver is a reasonable reading but depends on the payer mix.
+
+**Sources:** [CMS: NHE 2025 highlights](https://www.cms.gov/files/document/highlights.pdf), [Fierce Healthcare: US healthcare spending reached $5.7T in 2025](https://www.fiercehealthcare.com/regulatory/us-healthcare-spending-reached-57t-2025-cms-study-shows)
+
+### Rank 5 · @costplusdrugs
+
+- Author: @costplusdrugs
+- Link: https://x.com/costplusdrugs/status/2138766313891692782
+- Date (ICT): 2027-01-01 05:36 ICT
+- Likes: 10
+- Reposts: 0
+- Bookmarks: 1
+- Topics: cash-pay pharmacy, Rx pricing & PBMs, competitors
+
+#### Full post text
+
+```text
+Before the ball drops, we're dropping another price! 🎉
+
+We're sending off 2026 with a 28% price drop on Vancomycin 250mg (generic for Vancocin HCl), bringing the price of 30 capsules down to $29.49!
+
+https://t.co/bKYMpF35Ai
+
+Here's to another year of lower prescription prices https://t.co/eiZYEzvFjb
+```
+
+**Fact check (Mostly Accurate)**
+
+Cost Plus Drugs' product page lists 30 vancomycin 250 mg capsules at $29.49 (manufacturing $21.30 + 15% markup $3.19 + $5.00 pharmacy labor), plus shipping, against a listed retail price of $1,103.10 elsewhere. The 28% cut from the earlier price could not be confirmed independently. No replies.
+
+**Sources:** [Cost Plus Drugs: Vancomycin 250mg capsule](https://www.costplusdrugs.com/medications/vancomycin-250mg-capsule/)
+
+### Rank 6 · @himshouse
+
+- Author: @himshouse
+- Link: https://x.com/himshouse/status/2137619904782336230
+- Date (ICT): 2026-12-29 01:41 ICT
+- Likes: 252
+- Reposts: 9
+- Bookmarks: 8
+- Topics: competitors, GLP-1 & DTC, telehealth
+
+#### Full post text
+
+```text
+🚨 $HIMS JUST HAD ITS BEST APP STORE DAY IN 5 MONTHS
+
+- #13 in Medical, its highest ranking since July
+- Hims + Hers now running 102 ads for Zepbound + Glemway
+- Card sales up ~2% so far in Dec vs Nov
+
+Here's our updated Q4 revenue prediction + full data tracker:
+
+(link below) https://t.co/LyS69Gkfmv
+```
+
+**Fact check (Unverified)**
+
+The App Store ranking, the 102-ad count and the card-sales trend come from the account's own tracking and could not be checked against a public source. Hims does sell branded Zepbound through its weight-loss program. Replies discuss retention and demand, with no factual pushback.
+
+**Sources:** [Hims: Zepbound KwikPen product page](https://www.hims.com/shop/wl-start-zepbound-vial-fmp)
+
+### Rank 7 · @BustBigPharma
+
+- Author: @BustBigPharma
+- Link: https://x.com/BustBigPharma/status/2138896514197995999
+- Date (ICT): 2027-01-01 14:14 ICT
+- Likes: 3472
+- Reposts: 624
+- Bookmarks: 212
+- Topics: regulation & policy, Rx pricing & PBMs
+
+#### Full post text
+
+```text
+President @realDonaldTrump : "I've decided that I have to break the (pharmaceutical) system. Because it's the most powerful lobby in the world - the drug companies.
+
+They have tremendous power over the Senate, over the House and over the governors. They spend billions of dollars. https://t.co/NtZDyCT8ob
+```
+
+**Fact check (Mixed / Needs Context)**
+
+This is an undated reshare of a video clip. The same quote appeared on X on December 27 and as early as late October 2026, so it is not new remarks from January 1. When and where it was said was not confirmed in the sources checked. Trump has long called the drug lobby one of the most powerful, for example in May 2025. Replies are mostly partisan commentary, with no factual pushback.
+
+**Sources:** [RealClearPolitics: Trump says the drug lobby is the strongest (May 2025)](https://www.realclearpolitics.com/executive-orders/video/trump-the-drug-lobby-is-the-strongest-in-the-country----except-maybe-lawyers-2025-05-12)
+
+### Rank 8 · @CMerandi
+
+- Author: @CMerandi
+- Link: https://x.com/CMerandi/status/2137499043714453853
+- Date (ICT): 2026-12-28 17:40 ICT
+- Likes: 28
+- Reposts: 7
+- Bookmarks: 0
+- Topics: regulation & policy
+
+#### Full post text
+
+```text
+If you don’t plan on prescribing controlled substances and no longer need your DEA registration, stop renewing it. 
+
+The DEA relies on over $600 million annually in registration fees.
+
+https://t.co/z3o38RGFnJ
+```
+
+**Fact check (Mostly Accurate)**
+
+A DOJ inspector general report says DEA's Diversion Control Program is fully funded by registrant fees, collected over $1.8 billion from January 2022 to December 2024 (about $600 million a year), and that practitioners pay over 94% of it. The practitioner fee is $888 per three-year registration. Whether to drop a registration is advice that depends on each prescriber's practice. No replies.
+
+**Sources:** [DOJ OIG report 26-069 (Diversion Control Program fees)](https://www.oversight.gov/sites/default/files/documents/reports/2026-07/26-069_non508.pdf)
+
+### Rank 9 · @martinvars
+
+- Author: @martinvars
+- Link: https://x.com/martinvars/status/2137562781029167399
+- Date (ICT): 2026-12-28 21:54 ICT
+- Likes: 16
+- Reposts: 2
+- Bookmarks: 12
+- Topics: AI & distribution, telehealth
+
+#### Full post text
+
+```text
+If you are an MD I would like you to review and criticize https://t.co/CVJqNCGBD1 a web site we built at @certumaai to try to see how our own AI works against any other AI handling Telehealth visits. We used real Telehealth visits to train it. But what we show the public is all models but our own models. This is very good for frontier labs and AI builders. It is remarkable what an outlier Neon 4 is, better than any Anthropic or OpenAI models at being a doctor.
+```
+
+**Fact check (Mostly Accurate)**
+
+VisitBench's leaderboard ranks Gemini 4 Neon first, alone in its group (74.0 ±4.2), about 3 points ahead of the next models, including Claude and GPT variants. The site says margins are about 4-6 points and warns the ranking is not a guide to medical care. Its public benchmark uses 947 synthetic patients written by language models, not real visits. The claim about training on real telehealth visits applies only to the builder's own model, which is not shown. Replies are limited, including a methodology question.
+
+**Sources:** [VisitBench ranking](https://visitbench.com/), [VisitBench: method, limits and corrections](https://visitbench.com/method/)
 
 ## 2027-01-01
 
