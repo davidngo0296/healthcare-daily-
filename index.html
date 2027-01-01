@@ -460,6 +460,8 @@ a:focus-visible, select:focus-visible {
   .post, .panel { box-shadow: none; }
 }
 
+    html.js[data-day="2027-01-02"] .day-panel { display: none; }
+    html.js[data-day="2027-01-02"] #day-2027-01-02 { display: block; }
     html.js[data-day="2027-01-01"] .day-panel { display: none; }
     html.js[data-day="2027-01-01"] #day-2027-01-01 { display: block; }
     html.js[data-day="2026-12-31"] .day-panel { display: none; }
@@ -513,7 +515,8 @@ a:focus-visible, select:focus-visible {
             <div class="picker">
               <label for="day-picker">Select a day</label>
               <select id="day-picker">
-              <option value="2027-01-01" selected>2027-01-01 · 10 posts</option>
+              <option value="2027-01-02" selected>2027-01-02 · 9 posts</option>
+              <option value="2027-01-01">2027-01-01 · 10 posts</option>
               <option value="2026-12-31">2026-12-31 · 10 posts</option>
               <option value="2026-12-30">2026-12-30 · 10 posts</option>
               <option value="2026-12-27">2026-12-27 · 10 posts</option>
@@ -530,7 +533,8 @@ a:focus-visible, select:focus-visible {
             </div>
           <nav class="day-nav" aria-label="Archived days">
             <ul>
-            <li><a href="#day-2027-01-01" data-day-link="2027-01-01" aria-current="date">2027-01-01 · 10 posts</a></li>
+            <li><a href="#day-2027-01-02" data-day-link="2027-01-02" aria-current="date">2027-01-02 · 9 posts</a></li>
+            <li><a href="#day-2027-01-01" data-day-link="2027-01-01">2027-01-01 · 10 posts</a></li>
             <li><a href="#day-2026-12-31" data-day-link="2026-12-31">2026-12-31 · 10 posts</a></li>
             <li><a href="#day-2026-12-30" data-day-link="2026-12-30">2026-12-30 · 10 posts</a></li>
             <li><a href="#day-2026-12-27" data-day-link="2026-12-27">2026-12-27 · 10 posts</a></li>
@@ -545,7 +549,7 @@ a:focus-visible, select:focus-visible {
             <li><a href="#day-2026-12-18" data-day-link="2026-12-18">2026-12-18 · 10 posts</a></li>
             </ul>
           </nav>
-        <p class="legend">13 days archived.</p>
+        <p class="legend">14 days archived.</p>
       </section>
       <section class="panel" aria-labelledby="cal-heading">
         <h2 id="cal-heading">Calendar</h2>
@@ -555,7 +559,7 @@ a:focus-visible, select:focus-visible {
               <tr><th scope="col"><abbr title="Sunday">Su</abbr></th><th scope="col"><abbr title="Monday">Mo</abbr></th><th scope="col"><abbr title="Tuesday">Tu</abbr></th><th scope="col"><abbr title="Wednesday">We</abbr></th><th scope="col"><abbr title="Thursday">Th</abbr></th><th scope="col"><abbr title="Friday">Fr</abbr></th><th scope="col"><abbr title="Saturday">Sa</abbr></th></tr>
             </thead>
             <tbody>
-              <tr><td class="is-out"></td><td class="is-out"></td><td class="is-out"></td><td class="is-out"></td><td class="is-out"></td><td><a class="cal-day has-posts" href="#day-2027-01-01" data-day-link="2027-01-01" aria-current="date" aria-label="January 1, 2027, has a top 10 list">1</a></td><td><span class="cal-day">2</span></td></tr>
+              <tr><td class="is-out"></td><td class="is-out"></td><td class="is-out"></td><td class="is-out"></td><td class="is-out"></td><td><a class="cal-day has-posts" href="#day-2027-01-01" data-day-link="2027-01-01" aria-label="January 1, 2027, has a top 10 list">1</a></td><td><a class="cal-day has-posts" href="#day-2027-01-02" data-day-link="2027-01-02" aria-current="date" aria-label="January 2, 2027, has a top 10 list">2</a></td></tr>
               <tr><td><span class="cal-day">3</span></td><td><span class="cal-day">4</span></td><td><span class="cal-day">5</span></td><td><span class="cal-day">6</span></td><td><span class="cal-day">7</span></td><td><span class="cal-day">8</span></td><td><span class="cal-day">9</span></td></tr>
               <tr><td><span class="cal-day">10</span></td><td><span class="cal-day">11</span></td><td><span class="cal-day">12</span></td><td><span class="cal-day">13</span></td><td><span class="cal-day">14</span></td><td><span class="cal-day">15</span></td><td><span class="cal-day">16</span></td></tr>
               <tr><td><span class="cal-day">17</span></td><td><span class="cal-day">18</span></td><td><span class="cal-day">19</span></td><td><span class="cal-day">20</span></td><td><span class="cal-day">21</span></td><td><span class="cal-day">22</span></td><td><span class="cal-day">23</span></td></tr>
@@ -586,7 +590,347 @@ a:focus-visible, select:focus-visible {
         </style>
         <p class="noscript-note">Every archived day is expanded below, newest first, with the full text of each post.</p>
       </noscript>
-        <section class="day-panel is-selected" id="day-2027-01-01" data-date="2027-01-01">
+        <section class="day-panel is-selected" id="day-2027-01-02" data-date="2027-01-02">
+          <header class="day-header">
+            <h2><time datetime="2027-01-02">2027-01-02</time></h2>
+            <p class="day-count">9 posts</p>
+            <p class="day-files"><a href="days/2027-01-02.html">Day page</a><a href="days/2027-01-02.md">Day markdown</a></p>
+          </header>
+          <div class="post-list">
+        <article class="post" id="post-2027-01-02-rank-1" data-rank="1" data-author="@whwire" data-likes="200" data-reposts="84" data-bookmarks="81">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">1</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/whwire/status/2138983602385813511">@whwire</a></h3>
+              <p class="posted">Posted <time datetime="2027-01-01T20:00:00+07:00">2027-01-01 20:00 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/whwire/status/2138983602385813511">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/whwire/status/2138983602385813511">https://x.com/whwire/status/2138983602385813511</a></p>
+          <ul class="metrics">
+            <li><strong>200</strong> likes</li>
+            <li><strong>84</strong> reposts</li>
+            <li><strong>81</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>regulation &amp; policy</li>
+            <li>telehealth</li>
+          </ul>
+          <div class="post-text">Nine federal changes for consumers and businesses take effect today, Jan. 1, 2027.
+
+- Medicaid: States generally must implement a community engagement requirement for certain Medicaid applicants and beneficiaries no later than Jan. 1, 2027, unless granted a good faith effort exemption, per the Centers for Medicare &amp; Medicaid Services (CMS). Affected individuals must work or take part in educational or community service activities for at least 80 hours a month. CMS's rule also lists other ways to comply, including half-time enrollment in an educational program.
+
+- Medicare: For services furnished starting Jan. 1, 2027, the Medicare Part A inpatient hospital deductible is $1,776, per CMS. Daily coinsurance is $444 for the 61st through 90th day of hospitalization in a benefit period and $222 for the 21st through 100th day of extended care in a skilled nursing facility.
+
+- Telemedicine: The Drug Enforcement Administration's final rule creating special registrations for prescribing controlled substances via telemedicine takes effect Jan. 1. One registration authorizes qualified practitioners to prescribe schedule III-V controlled substances via telemedicine; an advanced registration covers schedule II-V for qualified specialized practitioners, such as psychiatrists and hospice care physicians. The DEA says its temporary prescribing authority remains in effect until the end of Aug. 15, 2027.
+
+- Consumer credit and leases: The exemption threshold for consumer credit transactions under the Truth in Lending Act rises from $73,400 to $76,300, per the Federal Reserve Board and the Consumer Financial Protection Bureau (CFPB). The exemption threshold for consumer leases rises by the same amount under a separate joint rule from the two agencies.
+
+- Credit reports: Consumer reporting agencies may charge consumers a maximum of $16.50 for a disclosure of their file in 2027, per the CFPB. Consumers retain the right to request a free file disclosure once every 12 months from nationwide consumer reporting agencies and nationwide specialty consumer reporting agencies.
+
+- TRICARE: A five-year extension of the TRICARE Childbirth and Breastfeeding Support Demonstration runs from Jan. 1, 2027, through Dec. 31, 2031, per the Department of Defense. During that time, beneficiaries in the United States and overseas can access certified labor doulas, certified lactation consultants and certified lactation counselors.
+
+- Nicaragua trade: Imported Nicaraguan goods that do not originate under the CAFTA-DR trade agreement become subject to a 10% tariff at 12:01 a.m. ET on Jan. 1, 2027, per the Office of the U.S. Trade Representative. The tariff was zero during 2026 and is scheduled to rise to 15% on Jan. 1, 2028.
+
+- Renewable fuel: The 2027 compliance year under the Environmental Protection Agency's (EPA) Renewable Fuel Standard starts Jan. 1. The EPA set standards for cellulosic biofuel, biomass-based diesel, advanced biofuel and total renewable fuel.
+
+- Supermarket refrigeration: The EPA set an interim global warming potential limit of 1,400 for supermarket refrigeration systems starting Jan. 1, 2027. A limit of 150 or 300, depending on the system, follows on Jan. 1, 2032.
+
+Sources:
+Medicaid: https://t.co/6uMXVZv5hT
+Medicare: https://t.co/JooANfUTUo
+Telemedicine: https://t.co/0uBwQqd9xJ
+Consumer credit: https://t.co/eRFZeHy2iR
+Consumer leases: https://t.co/BPHvbCzPqu
+Credit reports: https://t.co/NKUL9ItAA0
+TRICARE: https://t.co/iFvnyjes1C
+TRICARE extension dates: https://t.co/jyi73f1ikM
+Nicaragua: https://t.co/XMpTUMGabk
+Renewable fuel: https://t.co/nb7740Cgg9
+Supermarket refrigeration: https://t.co/9tiw9J2x06</div>
+          <aside class="fact-check" aria-label="Fact check">
+            <div class="fact-check-head">
+              <span class="fact-check-label">Fact check</span>
+              <span class="fact-check-verdict verdict-verified">Verified</span>
+            </div>
+            <p class="fact-check-summary">DEA's December 2 press release confirms its special-registration final rule takes effect January 1, 2027, with a Telemedicine Prescribing Registration for Schedule III-V and an Advanced registration for Schedule II-V covering specialists such as psychiatrists and hospice physicians. A December 28 correction left the dates unchanged, and the temporary telemedicine flexibilities run through August 15, 2027. CMS confirms the 2027 Part A deductible of $1,776 and daily coinsurance of $444 (days 61-90) and $222 (SNF days 21-100). One reply notes DEA expects its online application to open around mid-June, leaving a short window before August 15.</p>
+            <p class="fact-check-sources"><strong>Sources:</strong> <a href="https://www.dea.gov/press-releases/2026/12/02/dea-finalizes-special-registration-for-telemedicine-establishing" target="_blank" rel="noopener noreferrer">DEA: Special Registration for Telemedicine final rule</a>, <a href="https://dpslaw.com/insights/dea-telemedicine-prescribing-after-dec-31-2026" target="_blank" rel="noopener noreferrer">DPS Law: DEA telemedicine rules from Jan 1, 2027 (correction, Aug 15 date)</a>, <a href="https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles" target="_blank" rel="noopener noreferrer">CMS: 2027 Medicare Parts A &amp; B premiums and deductibles</a></p>
+          </aside>
+        </article>
+        <article class="post" id="post-2027-01-02-rank-2" data-rank="2" data-author="@himshouse" data-likes="115" data-reposts="7" data-bookmarks="5">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">2</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/himshouse/status/2139027153073418442">@himshouse</a></h3>
+              <p class="posted">Posted <time datetime="2027-01-01T22:53:00+07:00">2027-01-01 22:53 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/himshouse/status/2139027153073418442">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/himshouse/status/2139027153073418442">https://x.com/himshouse/status/2139027153073418442</a></p>
+          <ul class="metrics">
+            <li><strong>115</strong> likes</li>
+            <li><strong>7</strong> reposts</li>
+            <li><strong>5</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>GLP-1 &amp; DTC</li>
+            <li>competitors</li>
+            <li>telehealth</li>
+          </ul>
+          <div class="post-text">$HIMS - ZEPBOUND NEW YEAR PROMO IS NOW LIVE https://t.co/0dAEWevQhk https://t.co/NhGAaMLqE2</div>
+          <aside class="fact-check" aria-label="Fact check">
+            <div class="fact-check-head">
+              <span class="fact-check-label">Fact check</span>
+              <span class="fact-check-verdict verdict-verified">Verified</span>
+            </div>
+            <p class="fact-check-summary">Hims' Zepbound KwikPen page shows the limited-time offer from January 1 to March 31, 2027: $100 off each of the first two fills at 2.5 mg ($199) or 5 mg ($299), for new patients or those without a recent self-pay fill. Lilly's release confirms the savings apply through LillyDirect, retail pharmacies and certain telehealth platforms. On Hims, medication also requires an active Care+ Weight Loss plan ($39 for the first month, then $149/month). Replies are supportive; one notes every telehealth brand will likely run the same promo.</p>
+            <p class="fact-check-sources"><strong>Sources:</strong> <a href="https://www.hims.com/shop/wl-start-zepbound-vial-fmp" target="_blank" rel="noopener noreferrer">Hims: Zepbound KwikPen offer terms</a>, <a href="https://www.prnewswire.com/news-releases/this-new-year-lilly-introduces-new-zepbound-tirzepatide-savings-offer-to-support-healthy-weight-resolutions-302976750.html" target="_blank" rel="noopener noreferrer">Lilly (PR Newswire): New Year Zepbound savings offer</a></p>
+          </aside>
+        </article>
+        <article class="post" id="post-2027-01-02-rank-3" data-rank="3" data-author="@erretthealth" data-likes="26" data-reposts="1" data-bookmarks="10">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">3</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/erretthealth/status/2138398285824147958">@erretthealth</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-31T05:14:00+07:00">2026-12-31 05:14 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/erretthealth/status/2138398285824147958">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/erretthealth/status/2138398285824147958">https://x.com/erretthealth/status/2138398285824147958</a></p>
+          <ul class="metrics">
+            <li><strong>26</strong> likes</li>
+            <li><strong>1</strong> reposts</li>
+            <li><strong>10</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>AI &amp; distribution</li>
+            <li>telehealth</li>
+            <li>competitors</li>
+          </ul>
+          <div class="post-text">You can talk to a clinician in Claude and Chat GPT now
+
+Feel like many telehealth brands are about to get cooked</div>
+          <aside class="fact-check" aria-label="Fact check">
+            <div class="fact-check-head">
+              <span class="fact-check-label">Fact check</span>
+              <span class="fact-check-verdict verdict-mostly-accurate">Mostly Accurate</span>
+            </div>
+            <p class="fact-check-summary">Third-party services already let patients start a doctor visit from inside AI assistants: FutureClinic says a visit started in ChatGPT (via Codex) or Claude costs $40, with a licensed physician replying by message and able to prescribe. This comes from a third-party clinic, not a clinician service built by OpenAI or Anthropic. Whether it threatens telehealth brands is the author's opinion. Replies push back on the $40 price and on privacy/HIPAA concerns.</p>
+            <p class="fact-check-sources"><strong>Sources:</strong> <a href="https://futureclinic.com/blog/cost-of-a-doctor-through-chatgpt-or-claude" target="_blank" rel="noopener noreferrer">FutureClinic: cost of a doctor through ChatGPT or Claude</a></p>
+          </aside>
+        </article>
+        <article class="post" id="post-2027-01-02-rank-4" data-rank="4" data-author="@ZReitano" data-likes="81" data-reposts="5" data-bookmarks="21">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">4</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/ZReitano/status/2137686895081463869">@ZReitano</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-29T06:07:00+07:00">2026-12-29 06:07 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/ZReitano/status/2137686895081463869">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/ZReitano/status/2137686895081463869">https://x.com/ZReitano/status/2137686895081463869</a></p>
+          <ul class="metrics">
+            <li><strong>81</strong> likes</li>
+            <li><strong>5</strong> reposts</li>
+            <li><strong>21</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>employer benefits</li>
+            <li>GLP-1 &amp; DTC</li>
+            <li>Rx pricing &amp; PBMs</li>
+          </ul>
+          <div class="post-text">I'm reading a lot of articles about rising employer health insurance costs, the total cost of GLP-1s, and employers dropping GLP-1 coverage.
+
+The math just doesn't math. 
+
+GLP-1s are a convenient scapegoat. Yes, they aren't cheap, but they're taking a disproportionate share of</div>
+          <aside class="fact-check" aria-label="Fact check">
+            <div class="fact-check-head">
+              <span class="fact-check-label">Fact check</span>
+              <span class="fact-check-verdict verdict-mostly-accurate">Mostly Accurate</span>
+            </div>
+            <p class="fact-check-summary">CMS data confirm 2025 US health spending of about $5.7 trillion, hospital spending up 9.7% to $1.8 trillion, retail prescription drugs at $523.8 billion (about 9% of the total), hospital prices up 3.3%, and retail drug prices down 0.5%. CMS also names GLP-1 use and intensity as the largest driver of retail drug growth, so GLP-1s are a real share of the increase. A reply from health economist Michael Chernew puts GLP-1s at 1.7 percentage points of 9.2% commercial spending growth in FY2025, more than the post's rough estimate. The conclusion that GLP-1s are not the main driver is a reasonable reading but depends on the payer mix.</p>
+            <p class="fact-check-sources"><strong>Sources:</strong> <a href="https://www.cms.gov/files/document/highlights.pdf" target="_blank" rel="noopener noreferrer">CMS: NHE 2025 highlights</a>, <a href="https://www.fiercehealthcare.com/regulatory/us-healthcare-spending-reached-57t-2025-cms-study-shows" target="_blank" rel="noopener noreferrer">Fierce Healthcare: US healthcare spending reached $5.7T in 2025</a></p>
+          </aside>
+        </article>
+        <article class="post" id="post-2027-01-02-rank-5" data-rank="5" data-author="@costplusdrugs" data-likes="10" data-reposts="0" data-bookmarks="1">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">5</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/costplusdrugs/status/2138766313891692782">@costplusdrugs</a></h3>
+              <p class="posted">Posted <time datetime="2027-01-01T05:36:00+07:00">2027-01-01 05:36 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/costplusdrugs/status/2138766313891692782">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/costplusdrugs/status/2138766313891692782">https://x.com/costplusdrugs/status/2138766313891692782</a></p>
+          <ul class="metrics">
+            <li><strong>10</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>1</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>cash-pay pharmacy</li>
+            <li>Rx pricing &amp; PBMs</li>
+            <li>competitors</li>
+          </ul>
+          <div class="post-text">Before the ball drops, we're dropping another price! 🎉
+
+We're sending off 2026 with a 28% price drop on Vancomycin 250mg (generic for Vancocin HCl), bringing the price of 30 capsules down to $29.49!
+
+https://t.co/bKYMpF35Ai
+
+Here's to another year of lower prescription prices https://t.co/eiZYEzvFjb</div>
+          <aside class="fact-check" aria-label="Fact check">
+            <div class="fact-check-head">
+              <span class="fact-check-label">Fact check</span>
+              <span class="fact-check-verdict verdict-mostly-accurate">Mostly Accurate</span>
+            </div>
+            <p class="fact-check-summary">Cost Plus Drugs' product page lists 30 vancomycin 250 mg capsules at $29.49 (manufacturing $21.30 + 15% markup $3.19 + $5.00 pharmacy labor), plus shipping, against a listed retail price of $1,103.10 elsewhere. The 28% cut from the earlier price could not be confirmed independently. No replies.</p>
+            <p class="fact-check-sources"><strong>Sources:</strong> <a href="https://www.costplusdrugs.com/medications/vancomycin-250mg-capsule/" target="_blank" rel="noopener noreferrer">Cost Plus Drugs: Vancomycin 250mg capsule</a></p>
+          </aside>
+        </article>
+        <article class="post" id="post-2027-01-02-rank-6" data-rank="6" data-author="@himshouse" data-likes="252" data-reposts="9" data-bookmarks="8">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">6</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/himshouse/status/2137619904782336230">@himshouse</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-29T01:41:00+07:00">2026-12-29 01:41 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/himshouse/status/2137619904782336230">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/himshouse/status/2137619904782336230">https://x.com/himshouse/status/2137619904782336230</a></p>
+          <ul class="metrics">
+            <li><strong>252</strong> likes</li>
+            <li><strong>9</strong> reposts</li>
+            <li><strong>8</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>competitors</li>
+            <li>GLP-1 &amp; DTC</li>
+            <li>telehealth</li>
+          </ul>
+          <div class="post-text">🚨 $HIMS JUST HAD ITS BEST APP STORE DAY IN 5 MONTHS
+
+- #13 in Medical, its highest ranking since July
+- Hims + Hers now running 102 ads for Zepbound + Glemway
+- Card sales up ~2% so far in Dec vs Nov
+
+Here's our updated Q4 revenue prediction + full data tracker:
+
+(link below) https://t.co/LyS69Gkfmv</div>
+          <aside class="fact-check" aria-label="Fact check">
+            <div class="fact-check-head">
+              <span class="fact-check-label">Fact check</span>
+              <span class="fact-check-verdict verdict-unverified">Unverified</span>
+            </div>
+            <p class="fact-check-summary">The App Store ranking, the 102-ad count and the card-sales trend come from the account's own tracking and could not be checked against a public source. Hims does sell branded Zepbound through its weight-loss program. Replies discuss retention and demand, with no factual pushback.</p>
+            <p class="fact-check-sources"><strong>Sources:</strong> <a href="https://www.hims.com/shop/wl-start-zepbound-vial-fmp" target="_blank" rel="noopener noreferrer">Hims: Zepbound KwikPen product page</a></p>
+          </aside>
+        </article>
+        <article class="post" id="post-2027-01-02-rank-7" data-rank="7" data-author="@BustBigPharma" data-likes="3472" data-reposts="624" data-bookmarks="212">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">7</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/BustBigPharma/status/2138896514197995999">@BustBigPharma</a></h3>
+              <p class="posted">Posted <time datetime="2027-01-01T14:14:00+07:00">2027-01-01 14:14 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/BustBigPharma/status/2138896514197995999">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/BustBigPharma/status/2138896514197995999">https://x.com/BustBigPharma/status/2138896514197995999</a></p>
+          <ul class="metrics">
+            <li><strong>3472</strong> likes</li>
+            <li><strong>624</strong> reposts</li>
+            <li><strong>212</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>regulation &amp; policy</li>
+            <li>Rx pricing &amp; PBMs</li>
+          </ul>
+          <div class="post-text">President @realDonaldTrump : "I've decided that I have to break the (pharmaceutical) system. Because it's the most powerful lobby in the world - the drug companies.
+
+They have tremendous power over the Senate, over the House and over the governors. They spend billions of dollars. https://t.co/NtZDyCT8ob</div>
+          <aside class="fact-check" aria-label="Fact check">
+            <div class="fact-check-head">
+              <span class="fact-check-label">Fact check</span>
+              <span class="fact-check-verdict verdict-mixed">Mixed / Needs Context</span>
+            </div>
+            <p class="fact-check-summary">This is an undated reshare of a video clip. The same quote appeared on X on December 27 and as early as late October 2026, so it is not new remarks from January 1. When and where it was said was not confirmed in the sources checked. Trump has long called the drug lobby one of the most powerful, for example in May 2025. Replies are mostly partisan commentary, with no factual pushback.</p>
+            <p class="fact-check-sources"><strong>Sources:</strong> <a href="https://www.realclearpolitics.com/executive-orders/video/trump-the-drug-lobby-is-the-strongest-in-the-country----except-maybe-lawyers-2025-05-12" target="_blank" rel="noopener noreferrer">RealClearPolitics: Trump says the drug lobby is the strongest (May 2025)</a></p>
+          </aside>
+        </article>
+        <article class="post" id="post-2027-01-02-rank-8" data-rank="8" data-author="@CMerandi" data-likes="28" data-reposts="7" data-bookmarks="0">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">8</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/CMerandi/status/2137499043714453853">@CMerandi</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-28T17:40:00+07:00">2026-12-28 17:40 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/CMerandi/status/2137499043714453853">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/CMerandi/status/2137499043714453853">https://x.com/CMerandi/status/2137499043714453853</a></p>
+          <ul class="metrics">
+            <li><strong>28</strong> likes</li>
+            <li><strong>7</strong> reposts</li>
+            <li><strong>0</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>regulation &amp; policy</li>
+          </ul>
+          <div class="post-text">If you don’t plan on prescribing controlled substances and no longer need your DEA registration, stop renewing it. 
+
+The DEA relies on over $600 million annually in registration fees.
+
+https://t.co/z3o38RGFnJ</div>
+          <aside class="fact-check" aria-label="Fact check">
+            <div class="fact-check-head">
+              <span class="fact-check-label">Fact check</span>
+              <span class="fact-check-verdict verdict-mostly-accurate">Mostly Accurate</span>
+            </div>
+            <p class="fact-check-summary">A DOJ inspector general report says DEA's Diversion Control Program is fully funded by registrant fees, collected over $1.8 billion from January 2022 to December 2024 (about $600 million a year), and that practitioners pay over 94% of it. The practitioner fee is $888 per three-year registration. Whether to drop a registration is advice that depends on each prescriber's practice. No replies.</p>
+            <p class="fact-check-sources"><strong>Sources:</strong> <a href="https://www.oversight.gov/sites/default/files/documents/reports/2026-07/26-069_non508.pdf" target="_blank" rel="noopener noreferrer">DOJ OIG report 26-069 (Diversion Control Program fees)</a></p>
+          </aside>
+        </article>
+        <article class="post" id="post-2027-01-02-rank-9" data-rank="9" data-author="@martinvars" data-likes="16" data-reposts="2" data-bookmarks="12">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">9</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/martinvars/status/2137562781029167399">@martinvars</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-28T21:54:00+07:00">2026-12-28 21:54 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/martinvars/status/2137562781029167399">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/martinvars/status/2137562781029167399">https://x.com/martinvars/status/2137562781029167399</a></p>
+          <ul class="metrics">
+            <li><strong>16</strong> likes</li>
+            <li><strong>2</strong> reposts</li>
+            <li><strong>12</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>AI &amp; distribution</li>
+            <li>telehealth</li>
+          </ul>
+          <div class="post-text">If you are an MD I would like you to review and criticize https://t.co/CVJqNCGBD1 a web site we built at @certumaai to try to see how our own AI works against any other AI handling Telehealth visits. We used real Telehealth visits to train it. But what we show the public is all models but our own models. This is very good for frontier labs and AI builders. It is remarkable what an outlier Neon 4 is, better than any Anthropic or OpenAI models at being a doctor.</div>
+          <aside class="fact-check" aria-label="Fact check">
+            <div class="fact-check-head">
+              <span class="fact-check-label">Fact check</span>
+              <span class="fact-check-verdict verdict-mostly-accurate">Mostly Accurate</span>
+            </div>
+            <p class="fact-check-summary">VisitBench's leaderboard ranks Gemini 4 Neon first, alone in its group (74.0 ±4.2), about 3 points ahead of the next models, including Claude and GPT variants. The site says margins are about 4-6 points and warns the ranking is not a guide to medical care. Its public benchmark uses 947 synthetic patients written by language models, not real visits. The claim about training on real telehealth visits applies only to the builder's own model, which is not shown. Replies are limited, including a methodology question.</p>
+            <p class="fact-check-sources"><strong>Sources:</strong> <a href="https://visitbench.com/" target="_blank" rel="noopener noreferrer">VisitBench ranking</a>, <a href="https://visitbench.com/method/" target="_blank" rel="noopener noreferrer">VisitBench: method, limits and corrections</a></p>
+          </aside>
+        </article>
+          </div>
+        </section>
+        <section class="day-panel" id="day-2027-01-01" data-date="2027-01-01">
           <header class="day-header">
             <h2><time datetime="2027-01-01">2027-01-01</time></h2>
             <p class="day-count">10 posts</p>
